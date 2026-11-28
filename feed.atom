@@ -2,10 +2,105 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-11-28T05:28:16.512Z</updated>
+    <updated>2026-11-28T16:28:44.352Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[p5.js と GLSL で海を描こう ─ 数学が苦手な人のためのシェーダー入門]]></title>
+        <id>https://zenn.dev/kkeeth/books/p5js-glsl-ocean</id>
+        <link href="https://zenn.dev/kkeeth/books/p5js-glsl-ocean"/>
+        <updated>2026-11-28T10:53:19.000Z</updated>
+        <summary type="html"><![CDATA[p5.js で GLSL シェーダーを動かし，最終的には「3D の海がうねり，夕日がきらめく」リアルタイムアニメーションを作るまでを，ステップバイステップで解説する入門書です．
+
+「リアルタイムグラフィックスの数学」のようなシェーダーの本に興味はあるけど，数式がずらっと並んでいるとちょっと…という人に向けて書きました．
+
+* 数式はできるだけ「グラフ」と「色」で確認しながら進めます
+* 各章のコードはコピペでそのまま動きます（p5.js Web Editor で OK）
+* 前半で 2D の海のイラスト，後半で 3D の海を作ります
+* ステップ6（2D の海の完成）までは無料で読めます
+
+ベクトルや三角関数は「使いながら覚える」スタイルなので，高校数学をすっかり忘れてしまった人でも大丈夫です🌊]]></summary>
+        <author>
+            <name>Kiyohito KEETH Kuwahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[p5.js と GLSL で海を描こう ─ 数学が苦手な人のためのシェーダー入門]]></title>
+        <id>https://zenn.dev/kkeeth/books/p5js-glsl-ocean</id>
+        <link href="https://zenn.dev/kkeeth/books/p5js-glsl-ocean"/>
+        <updated>2026-11-28T10:53:19.000Z</updated>
+        <summary type="html"><![CDATA[p5.js で GLSL シェーダーを動かし，最終的には「3D の海がうねり，夕日がきらめく」リアルタイムアニメーションを作るまでを，ステップバイステップで解説する入門書です．
+
+「リアルタイムグラフィックスの数学」のようなシェーダーの本に興味はあるけど，数式がずらっと並んでいるとちょっと…という人に向けて書きました．
+
+* 数式はできるだけ「グラフ」と「色」で確認しながら進めます
+* 各章のコードはコピペでそのまま動きます（p5.js Web Editor で OK）
+* 前半で 2D の海のイラスト，後半で 3D の海を作ります
+* ステップ6（2D の海の完成）までは無料で読めます
+
+ベクトルや三角関数は「使いながら覚える」スタイルなので，高校数学をすっかり忘れてしまった人でも大丈夫です🌊]]></summary>
+        <author>
+            <name>Kiyohito KEETH Kuwahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【連載まとめ③】AI で動物の動画を作る｜3DCG で動きを作る編（第13回〜第16回）]]></title>
+        <id>https://zenn.dev/claire_ai/books/doubutsu-rensai-matome-3</id>
+        <link href="https://zenn.dev/claire_ai/books/doubutsu-rensai-matome-3"/>
+        <updated>2026-11-28T10:00:52.000Z</updated>
+        <summary type="html"><![CDATA[AI で実写のような犬と猫の動画を作ろうとした連載の第13回〜第16回。動きを3DCG・計算・無料の素材で作って AI に渡そうとした4つの場面の失敗と数字をまとめた本です。]]></summary>
+        <author>
+            <name>クレア</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[自社エンジンのHD-2Dライティング — 昼夜サイクル、Blender直結ライト、セルシェーディング]]></title>
+        <id>https://qiita.com/AZRES/items/b9668bcf530edd568d92</id>
+        <link href="https://qiita.com/AZRES/items/b9668bcf530edd568d92"/>
+        <updated>2026-11-28T08:28:26.000Z</updated>
+        <summary type="html"><![CDATA[はじめに
+
+同じ街、同じカメラ:10時→18時30分→22時。街灯はBlenderで配置したKHR_lights。
+ブラジルのスタートアップ、I-3 Inova Simples の i3azres です。
+前回の記事では
+C# + Silk.NET で自作エンジンを作って...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Texturing – 写真から3DモデルのUVに沿ったテクスチャをローカル生成できるBlenderアドオン]]></title>
+        <id>https://modelinghappy.com/?p=72037</id>
+        <link href="https://modelinghappy.com/archives/72037"/>
+        <updated>2026-11-28T06:05:35.000Z</updated>
+        <summary type="html"><![CDATA[AI Texturing AI Texturingは、UV展開済みの3Dモデルと参考画像を用意するだけで、モデルの形状やUVに合わせたテクスチャを生成できるBlender用アドオンです。 正面・背面・左右の最大4枚の画像
+The post AI Texturing – 写真から3DモデルのUVに沿ったテクスチャをローカル生成できるBlenderアドオン first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BlenderでシームなしのUV展開は、前のUVの切れ目を使っていた]]></title>
+        <id>https://zenn.dev/eight_blog/articles/f71ab49e2d6695</id>
+        <link href="https://zenn.dev/eight_blog/articles/f71ab49e2d6695"/>
+        <updated>2026-11-28T05:46:59.000Z</updated>
+        <summary type="html"><![CDATA[Blender で UV 展開をし直しても「前と同じおかしな形になる」「同じ形なのに、人によって展開結果が違う」ことがあります。測ってみると、シームを1本も入れずに展開したとき、Blender は今付いている UV の島の切れ目を、切れ目として使っていました。展開の結果が、前の UV に左右されるということです。 Blender 5.3.0 で、立方体と円柱（32角）を作り、シームを入れずに「アングルベースで展開」（bpy.ops.uv.unwrap(method="ANGLE_BASED")）を実行しました。違うのは展開する前の UV だけです。 立方体は、前の UV が十字ならそのま...]]></summary>
+        <author>
+            <name>eight</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blender人気アドオンが全品35%OFF｜SUPER HIVEサイバーセール開始！（実際に使ったおすすめ＆厳選まとめ2026年冬号）]]></title>
+        <id>https://modelinghappy.com/?p=71879</id>
+        <link href="https://modelinghappy.com/archives/71879"/>
+        <updated>2026-11-28T05:00:38.000Z</updated>
+        <summary type="html"><![CDATA[公式サイト SUPER HIVE  Blender用アドオンやアセットを販売しているSUPER HIVE（旧Blendermarket）で、2026年11月28日〜12月3日まで今年一番の値下げ幅の全品35％OFFのサイ
+The post Blender人気アドオンが全品35%OFF｜SUPER HIVEサイバーセール開始！（実際に使ったおすすめ＆厳選まとめ2026年冬号） first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[AI Texturing | 写真などから3DモデルのUVに合わせたテクスチャをローカルAI生成！PBRマップ作成にも対応したBlenderアドオン！独自に学習した「TexPro LoRA」を採用！]]></title>
         <id>https://3dnchu.com/?p=1070299</id>
@@ -5083,69 +5178,6 @@ The post Devil Designer – 型紙の作成から縫い合わせ、クロスシ�
         <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
         <author>
             <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【アドオン紹介】Baryta – 鮮やかな色と深い黒を保ちながら製品レンダーを仕上げられるアドオン！]]></title>
-        <id>https://cgbox.jp/?p=65885</id>
-        <link href="https://cgbox.jp/2026/10/30/news-addon-baryta/"/>
-        <updated>2026-10-30T03:52:28.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「Baryta」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Baryta 「Baryta」は、製品レンダー向けに設計されたカラーマネジメント用のBlenderアドオンで […]]]></summary>
-        <author>
-            <name>kasahara</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【アドオン紹介】Buildings Generator – 建物を細部までプロシージャル生成できる建築ジェネレーター！]]></title>
-        <id>https://cgbox.jp/?p=65881</id>
-        <link href="https://cgbox.jp/2026/10/30/news-addon-buildings-generator/"/>
-        <updated>2026-10-30T03:47:10.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「Buildings Generator」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Buildings Generator 「Buildings Generator」 […]]]></summary>
-        <author>
-            <name>kasahara</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[アティック、岡山市進出1年で13名体制に－首都圏10社が参加した岡山市視察ツアーレポート - スペシャルコンテンツ]]></title>
-        <id>https://cgworld.jp/special-feature/2610-okayama.html</id>
-        <link href="https://cgworld.jp/special-feature/2610-okayama.html"/>
-        <updated>2026-10-30T03:34:10.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ワンダーシェアーソフトウェア、動画編集ソフト「Filmora 16」をリリース！　AI×プロフェッショナル編集機能により映像制作効率を劇的に向上 - ニュース]]></title>
-        <id>https://cgworld.jp/flashnews/01-202610-filmora16.html</id>
-        <link href="https://cgworld.jp/flashnews/01-202610-filmora16.html"/>
-        <updated>2026-10-30T03:19:49.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Houdini Copernicusで浮世絵の世界を映像へ再構築｜江戸東京博物館『巨大プロジェクションマッピング』 - 特集]]></title>
-        <id>https://cgworld.jp/article/337-edotokyo.html</id>
-        <link href="https://cgworld.jp/article/337-edotokyo.html"/>
-        <updated>2026-10-30T02:30:00.000Z</updated>
-        <summary type="html"><![CDATA[「江戸東京博物館 巨大プロジェクションマッピング」のメイキングを紹介。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Blender 5でaction.fcurvesが無いと言われたときの書き直し方]]></title>
-        <id>https://zenn.dev/haruto_miyakawa/articles/blender5-action-fcurves-attributeerror</id>
-        <link href="https://zenn.dev/haruto_miyakawa/articles/blender5-action-fcurves-attributeerror"/>
-        <updated>2026-10-29T23:00:07.000Z</updated>
-        <summary type="html"><![CDATA[自分で作っているアプリの短い紹介動画を、Blender（無料で使える 3D のソフト）で作っていました。部屋に置いたキャラの絵を、途中で出したり消したりしたくなりました。
-手でやると大変なので、Python のスクリプト（手でやる操作を、代わりにやってくれる短いプログラム）を Claude Code に書いてもらいました。ところが Blender 5 では、途中で止まってしまいました。
-AttributeError: 'Action' object has no attribute 'fcurves'
-その場では、別の書き方でよけて先に進みました。ところが、記事にするために同じ条件で確か...]]></summary>
-        <author>
-            <name>haruto</name>
         </author>
     </entry>
 </feed>

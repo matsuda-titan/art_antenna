@@ -12,6 +12,21 @@
       "siteUrl": "https://cgbox.jp",
       "articles": [
         {
+          "id": "https://cgbox.jp/?p=66054",
+          "author": "kasahara",
+          "description": "こんばんは！ 今回はアドオンの「AI Texturing」を紹介します。 こちらのリンクがアドオンの商品ページになります。 AI Texturing 「AI Texturing」は、1枚または複数の写真から、既存の3Dモ […]",
+          "link": "https://cgbox.jp/2026/11/29/news-addon-ai-texturing/",
+          "publishedOn": "2026-11-29T05:48:32.000Z",
+          "wordCount": 1982,
+          "title": "【アドオン紹介】AI Texturing – 写真から3Dモデルに合わせたPBRテクスチャをAI生成できるアドオン！",
+          "enclosure": {
+            "url": "https://cgbox.jp/wp-content/uploads/2026/11/hannko-smaller.mp4",
+            "length": "0",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cgbox.jp/wp-content/uploads/2026/11/image_processing20261127-2-3q8gol.png"
+        },
+        {
           "id": "https://cgbox.jp/?p=66016",
           "author": "kasahara",
           "description": "こんばんは！ 今回はアドオンの「Perspectra 」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Perspectra 「Perspectra 」は、写真や動画からカメラの位置・動き・レンズの歪み […]",
@@ -2298,16 +2313,6 @@
           "wordCount": 3087,
           "title": "BGEN Hair – 髪の作成から三つ編み、ヘアカードへの変換、揺れのシミュレーションまで対応するBlender用アドオン",
           "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/10/20261031_bgen_hair_01.jpg"
-        },
-        {
-          "id": "https://modelinghappy.com/?p=71326",
-          "author": "modelinghappy",
-          "description": "Image to 3D Image to 3Dは、Milad_Kambariさんが開発した、画像からテクスチャ付き3Dモデルを生成できるBlender用アドオンです。 自分のパソコンのGPUを使用してローカル環境で処理す\nThe post Image to 3D – 画像1枚から3Dモデルを生成できるBlender用アドオン！買い切り・追加料金なしで何度でも生成可能 first appeared on 3DCG最新情報サイト MODELING HAPPY.",
-          "link": "https://modelinghappy.com/archives/71326",
-          "publishedOn": "2026-10-31T01:01:39.000Z",
-          "wordCount": 3105,
-          "title": "Image to 3D – 画像1枚から3Dモデルを生成できるBlender用アドオン！買い切り・追加料金なしで何度でも生成可能",
-          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/10/20261031_image_to_3d_00.jpg"
         }
       ]
     },
@@ -3061,21 +3066,6 @@
             "type": "false"
           },
           "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--21sLp0s3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590Blender%25E3%2580%2591%25E7%25B0%25A1%25E5%258D%2598%25E3%2581%25AA%25E9%2587%2591%25E5%25B9%25B3%25E7%25B3%2596%25E3%2581%25AE%25E4%25BD%259C%25E3%2582%258A%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%259F%25E3%2582%25AB%25E3%2583%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RkNDVkM2QwNjEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-        },
-        {
-          "id": "https://zenn.dev/eight_blog/articles/dae9b40042337c",
-          "author": "eight",
-          "description": "Blender 4.5 で入った Mesh Boolean の Manifold ソルバは、速くて壊れにくいのが売りです。ところが、マンションの外壁のように窓を数千個開けると、一部の窓が向こうまで抜けずに、ふさがって見えました。\n調べてみると、Manifold が返した形そのものは正しく、ふさがって見えるのは、巨大な1枚の面を三角形に分ける段階での失敗でした。壁の面を先に細かく分けておくと、窓1万個がすべて抜け、時間も6分の1ほどに縮みました。\n\n 何をしたか\nGeometry Nodes で、1マス（幅 2.4m・高さ 2.8m）に窓1つの外壁を作り、窓の箱（壁より厚い、閉じた箱）を ...",
-          "link": "https://zenn.dev/eight_blog/articles/dae9b40042337c",
-          "publishedOn": "2026-10-31T02:09:31.000Z",
-          "wordCount": 1152,
-          "title": "BlenderのManifoldブーリアンで窓を1万個開けたら、形は正しいのに窓がふさがって見えた",
-          "enclosure": {
-            "url": "https://res.cloudinary.com/zenn/image/upload/s--whAeEJaE--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Blender%25E3%2581%25AEManifold%25E3%2583%2596%25E3%2583%25BC%25E3%2583%25AA%25E3%2582%25A2%25E3%2583%25B3%25E3%2581%25A7%25E7%25AA%2593%25E3%2582%25921%25E4%25B8%2587%25E5%2580%258B%25E9%2596%258B%25E3%2581%2591%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E5%25BD%25A2%25E3%2581%25AF%25E6%25AD%25A3%25E3%2581%2597%25E3%2581%2584%25E3%2581%25AE%25E3%2581%25AB%25E7%25AA%2593%25E3%2581%258C%25E3%2581%25B5%25E3%2581%2595%25E3%2581%258C%25E3%2581%25A3%25E3%2581%25A6%25E8%25A6%258B%25E3%2581%2588%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:eight%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFmN2E5ODkwNDQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-            "length": "0",
-            "type": "false"
-          },
-          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--whAeEJaE--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Blender%25E3%2581%25AEManifold%25E3%2583%2596%25E3%2583%25BC%25E3%2583%25AA%25E3%2582%25A2%25E3%2583%25B3%25E3%2581%25A7%25E7%25AA%2593%25E3%2582%25921%25E4%25B8%2587%25E5%2580%258B%25E9%2596%258B%25E3%2581%2591%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E5%25BD%25A2%25E3%2581%25AF%25E6%25AD%25A3%25E3%2581%2597%25E3%2581%2584%25E3%2581%25AE%25E3%2581%25AB%25E7%25AA%2593%25E3%2581%258C%25E3%2581%25B5%25E3%2581%2595%25E3%2581%258C%25E3%2581%25A3%25E3%2581%25A6%25E8%25A6%258B%25E3%2581%2588%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:eight%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFmN2E5ODkwNDQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
         }
       ]
     },
@@ -3586,16 +3576,6 @@
           "wordCount": 1467,
           "title": "Python製トランスパイラーtranpでマテリアル関数を作る #4",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMTc5NzkxJTJGcHJvZmlsZS1pbWFnZXMlMkYxNzkxOTcyMDE1P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1hMjc4MTk2NDVmM2ZlYTY3MzEwZjZhZjgwN2M3NWIyZg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df1e8b66b3c577665a80be15459622612?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UHl0aG9uJUU4JUEzJUJEJUUzJTgzJTg4JUUzJTgzJUE5JUUzJTgzJUIzJUUzJTgyJUI5JUUzJTgzJTkxJUUzJTgyJUE0JUUzJTgzJUE5JUUzJTgzJUJDdHJhbnAlRTMlODElQTclRTMlODMlOUUlRTMlODMlODYlRTMlODMlQUElRTMlODIlQTIlRTMlODMlQUIlRTklOTYlQTIlRTYlOTUlQjAlRTMlODIlOTIlRTQlQkQlOUMlRTMlODIlOEIlMjAlMjM0JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MjllMTlkMDBlYmMzZDc5MDAxYWY5YjNmNjVlMzM3YTk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDByb2ctd29ya3MmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1lYjc5YmFiZDNhOGZkOTA2MjliMjIwNDZmYzAzNmQ4Ng&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=0d7a58b102c658cd11fb9050438d15e1"
-        },
-        {
-          "id": "https://qiita.com/yuri_tsukimi/items/9f1e599fdfc5ad19aabf",
-          "author": null,
-          "description": "疎なデータテクスチャを層別しつつ密に詰めます．\n\n概要\nGPUパーティクルで動的にパーティクルを生成する場合，死んだパーティクルを捨てるために定期的にシミュレーションテクスチャを整理する必要があります．\nその時に便利な，有名な方法があります．\n\n本記事では，この...",
-          "link": "https://qiita.com/yuri_tsukimi/items/9f1e599fdfc5ad19aabf",
-          "publishedOn": "2026-10-31T02:54:41.000Z",
-          "wordCount": 6749,
-          "title": "【Unity】GPUパーティクルのシミュレーションテクスチャのコンパクト化の並列化",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzODI1NzczJTJGZTUzOGI2MGJkYTY3M2ZhOWQwMTdhMzg5NThlNDhiM2ZhOGYwMzg5MyUyRnhfbGFyZ2UucG5nJTNGMTcxOTQ5Njg2OT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NWVlZTJmYTQ3NTJiMzIzYzZlZmVlYjU4YjAxM2JkMGY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3df90dbd88583f43550ea58fa52f9c0f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwVW5pdHklRTMlODAlOTFHUFUlRTMlODMlOTElRTMlODMlQkMlRTMlODMlODYlRTMlODIlQTMlRTMlODIlQUYlRTMlODMlQUIlRTMlODElQUUlRTMlODIlQjclRTMlODMlOUYlRTMlODMlQTUlRTMlODMlQUMlRTMlODMlQkMlRTMlODIlQjclRTMlODMlQTclRTMlODMlQjMlRTMlODMlODYlRTMlODIlQUYlRTMlODIlQjklRTMlODMlODElRTMlODMlQTMlRTMlODElQUUlRTMlODIlQjMlRTMlODMlQjMlRTMlODMlOTElRTMlODIlQUYlRTMlODMlODglRTUlOEMlOTYlRTMlODElQUUlRTQlQjglQTYlRTUlODglOTclRTUlOEMlOTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0xNDQ5OWIzYTBlZGFhMGQxYzljMDQyMGQzYTk1OGY0Yg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5dXJpX3RzdWtpbWkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05YzI3NzViZmUxZjg2OTI3MTc0ODM0YTY1YWQ3MWY0MQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=98687915321979ed2d24faa9189c20f5"
         }
       ]
     },
@@ -3814,6 +3794,21 @@
       "feedUrl": "https://zenn.dev/topics/glsl/feed",
       "siteUrl": "https://zenn.dev/topics/glsl",
       "articles": [
+        {
+          "id": "https://zenn.dev/zjpstudio/articles/9d5e53283bfe34",
+          "author": "ZJP Studio",
+          "description": "お店のサイトの背景に、「雨の日のショーウィンドウ」を置きました。ガラスに水滴がつき、大きくなった粒がときどき流れ落ちて、通ったあとに細い筋が残ります。 動いているものはこちらです（スマホでも動きます）。 three.js は使わず、WebGL2 を直接書いています。遅延読み込みするスクリプトは約 21KB です。この記事では、作るときに決めたことを順に書きます。 水滴の動きは CPU、見た目は GPU に分ける 水滴は「絵」ではなく「法線」を描く 水滴の中の景色を上下逆にする 流れたあとの筋をなめらかにつなぐ 重い端末では静止画に戻す 1フレームで、3回描きます。 DROP：すべての水滴...",
+          "link": "https://zenn.dev/zjpstudio/articles/9d5e53283bfe34",
+          "publishedOn": "2026-11-29T06:31:33.000Z",
+          "wordCount": 1385,
+          "title": "three.jsを使わずに「窓ガラスの雨」をWebGL2で作る：水滴はレンズ、筋は軌跡",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--GFVt4FeV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:three.js%25E3%2582%2592%25E4%25BD%25BF%25E3%2582%258F%25E3%2581%259A%25E3%2581%25AB%25E3%2580%258C%25E7%25AA%2593%25E3%2582%25AC%25E3%2583%25A9%25E3%2582%25B9%25E3%2581%25AE%25E9%259B%25A8%25E3%2580%258D%25E3%2582%2592WebGL2%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%25EF%25BC%259A%25E6%25B0%25B4%25E6%25BB%25B4%25E3%2581%25AF%25E3%2583%25AC%25E3%2583%25B3%25E3%2582%25BA%25E3%2580%2581%25E7%25AD%258B%25E3%2581%25AF%25E8%25BB%258C%25E8%25B7%25A1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ZJP%2520Studio%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzAxMjUyOTEwY2UuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--GFVt4FeV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:three.js%25E3%2582%2592%25E4%25BD%25BF%25E3%2582%258F%25E3%2581%259A%25E3%2581%25AB%25E3%2580%258C%25E7%25AA%2593%25E3%2582%25AC%25E3%2583%25A9%25E3%2582%25B9%25E3%2581%25AE%25E9%259B%25A8%25E3%2580%258D%25E3%2582%2592WebGL2%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%25EF%25BC%259A%25E6%25B0%25B4%25E6%25BB%25B4%25E3%2581%25AF%25E3%2583%25AC%25E3%2583%25B3%25E3%2582%25BA%25E3%2580%2581%25E7%25AD%258B%25E3%2581%25AF%25E8%25BB%258C%25E8%25B7%25A1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ZJP%2520Studio%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzAxMjUyOTEwY2UuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
         {
           "id": "https://zenn.dev/purple_maple/articles/5c72040b271a8d",
           "author": "purple maple",
@@ -4233,6 +4228,31 @@
       "feedUrl": "https://cginterest.com/feed/",
       "siteUrl": "https://cginterest.com",
       "articles": [
+        {
+          "id": "https://cginterest.com/?p=70123",
+          "author": ".me",
+          "description": "有料のCG制作ツールやアドオンをまとめて紹介するコーナーです。今回は、Superhiveのサイバーセールにあわせて、前半はBlenderのアドオンを中心に「AutonoMode」「Project Damage」「ProCity」などを、後半では「Callipeg Studio」「Mocai」など、ほかのソフト向けのツールも取り上げます。",
+          "link": "https://cginterest.com/2026/11/29/cg-tools-roundup-2026-11-29/",
+          "publishedOn": "2026-11-29T11:45:00.000Z",
+          "wordCount": 702,
+          "title": "有料のCGツール・アドオン新着まとめ（2026年11月29日）",
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/cg-tools-roundup-2026-11-29-eyecatch-v3.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=70226",
+          "author": ".me",
+          "description": "2026年11月20日（現地時間）- BeFX Studiosが開発するBlender向けの物理シミュレーションアドオン「Hurricane」が、バージョン0.9.9へとアップデートされました。 Hurricane とは […]",
+          "link": "https://cginterest.com/2026/11/29/hurricane-0-9-9/",
+          "publishedOn": "2026-11-29T11:23:23.000Z",
+          "wordCount": 499,
+          "title": "Blenderの物理シミュレーションアドオンHurricane 0.9.9が公開！雪や泥を混ぜて広い海も作れるように",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/11/hurricane-heat-wax.mp4",
+            "length": "265381",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/hurricane-0-9-9-eyecatch.webp"
+        },
         {
           "id": "https://cginterest.com/?p=70264",
           "author": ".me",

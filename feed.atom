@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-11-29T04:32:42.855Z</updated>
+    <updated>2026-11-29T16:36:30.158Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[有料のCGツール・アドオン新着まとめ（2026年11月29日）]]></title>
+        <id>https://cginterest.com/?p=70123</id>
+        <link href="https://cginterest.com/2026/11/29/cg-tools-roundup-2026-11-29/"/>
+        <updated>2026-11-29T11:45:00.000Z</updated>
+        <summary type="html"><![CDATA[有料のCG制作ツールやアドオンをまとめて紹介するコーナーです。今回は、Superhiveのサイバーセールにあわせて、前半はBlenderのアドオンを中心に「AutonoMode」「Project Damage」「ProCity」などを、後半では「Callipeg Studio」「Mocai」など、ほかのソフト向けのツールも取り上げます。]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blenderの物理シミュレーションアドオンHurricane 0.9.9が公開！雪や泥を混ぜて広い海も作れるように]]></title>
+        <id>https://cginterest.com/?p=70226</id>
+        <link href="https://cginterest.com/2026/11/29/hurricane-0-9-9/"/>
+        <updated>2026-11-29T11:23:23.000Z</updated>
+        <summary type="html"><![CDATA[2026年11月20日（現地時間）- BeFX Studiosが開発するBlender向けの物理シミュレーションアドオン「Hurricane」が、バージョン0.9.9へとアップデートされました。 Hurricane とは […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[three.jsを使わずに「窓ガラスの雨」をWebGL2で作る：水滴はレンズ、筋は軌跡]]></title>
+        <id>https://zenn.dev/zjpstudio/articles/9d5e53283bfe34</id>
+        <link href="https://zenn.dev/zjpstudio/articles/9d5e53283bfe34"/>
+        <updated>2026-11-29T06:31:33.000Z</updated>
+        <summary type="html"><![CDATA[お店のサイトの背景に、「雨の日のショーウィンドウ」を置きました。ガラスに水滴がつき、大きくなった粒がときどき流れ落ちて、通ったあとに細い筋が残ります。 動いているものはこちらです（スマホでも動きます）。 three.js は使わず、WebGL2 を直接書いています。遅延読み込みするスクリプトは約 21KB です。この記事では、作るときに決めたことを順に書きます。 水滴の動きは CPU、見た目は GPU に分ける 水滴は「絵」ではなく「法線」を描く 水滴の中の景色を上下逆にする 流れたあとの筋をなめらかにつなぐ 重い端末では静止画に戻す 1フレームで、3回描きます。 DROP：すべての水滴...]]></summary>
+        <author>
+            <name>ZJP Studio</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】AI Texturing – 写真から3Dモデルに合わせたPBRテクスチャをAI生成できるアドオン！]]></title>
+        <id>https://cgbox.jp/?p=66054</id>
+        <link href="https://cgbox.jp/2026/11/29/news-addon-ai-texturing/"/>
+        <updated>2026-11-29T05:48:32.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「AI Texturing」を紹介します。 こちらのリンクがアドオンの商品ページになります。 AI Texturing 「AI Texturing」は、1枚または複数の写真から、既存の3Dモ […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Plotwright 2.0 – 間取りから家を作り、家具・照明・カメラまで用意できるBlenderアドオン]]></title>
         <id>https://modelinghappy.com/?p=72048</id>
@@ -5195,47 +5235,6 @@ UdemyでBlenderのコースを複数公開しています。
 以下のリンク...]]></summary>
         <author>
             <name>ミカミ</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【Unity】GPUパーティクルのシミュレーションテクスチャのコンパクト化の並列化]]></title>
-        <id>https://qiita.com/yuri_tsukimi/items/9f1e599fdfc5ad19aabf</id>
-        <link href="https://qiita.com/yuri_tsukimi/items/9f1e599fdfc5ad19aabf"/>
-        <updated>2026-10-31T02:54:41.000Z</updated>
-        <summary type="html"><![CDATA[疎なデータテクスチャを層別しつつ密に詰めます．
-
-概要
-GPUパーティクルで動的にパーティクルを生成する場合，死んだパーティクルを捨てるために定期的にシミュレーションテクスチャを整理する必要があります．
-その時に便利な，有名な方法があります．
-
-本記事では，この...]]></summary>
-        <author>
-            <name>Shaderタグが付けられた新着記事 - Qiita</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[BlenderのManifoldブーリアンで窓を1万個開けたら、形は正しいのに窓がふさがって見えた]]></title>
-        <id>https://zenn.dev/eight_blog/articles/dae9b40042337c</id>
-        <link href="https://zenn.dev/eight_blog/articles/dae9b40042337c"/>
-        <updated>2026-10-31T02:09:31.000Z</updated>
-        <summary type="html"><![CDATA[Blender 4.5 で入った Mesh Boolean の Manifold ソルバは、速くて壊れにくいのが売りです。ところが、マンションの外壁のように窓を数千個開けると、一部の窓が向こうまで抜けずに、ふさがって見えました。
-調べてみると、Manifold が返した形そのものは正しく、ふさがって見えるのは、巨大な1枚の面を三角形に分ける段階での失敗でした。壁の面を先に細かく分けておくと、窓1万個がすべて抜け、時間も6分の1ほどに縮みました。
-
- 何をしたか
-Geometry Nodes で、1マス（幅 2.4m・高さ 2.8m）に窓1つの外壁を作り、窓の箱（壁より厚い、閉じた箱）を ...]]></summary>
-        <author>
-            <name>eight</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Image to 3D – 画像1枚から3Dモデルを生成できるBlender用アドオン！買い切り・追加料金なしで何度でも生成可能]]></title>
-        <id>https://modelinghappy.com/?p=71326</id>
-        <link href="https://modelinghappy.com/archives/71326"/>
-        <updated>2026-10-31T01:01:39.000Z</updated>
-        <summary type="html"><![CDATA[Image to 3D Image to 3Dは、Milad_Kambariさんが開発した、画像からテクスチャ付き3Dモデルを生成できるBlender用アドオンです。 自分のパソコンのGPUを使用してローカル環境で処理す
-The post Image to 3D – 画像1枚から3Dモデルを生成できるBlender用アドオン！買い切り・追加料金なしで何度でも生成可能 first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
-        <author>
-            <name>modelinghappy</name>
         </author>
     </entry>
 </feed>

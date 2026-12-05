@@ -2,10 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-05T05:08:17.494Z</updated>
+    <updated>2026-12-05T16:40:34.465Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Vertex Snapper 2.1 – 形を崩さず、異なるメッシュ同士をぴったり合わせるMaya用プラグイン]]></title>
+        <id>https://modelinghappy.com/?p=72222</id>
+        <link href="https://modelinghappy.com/archives/72222"/>
+        <updated>2026-12-05T13:57:17.000Z</updated>
+        <summary type="html"><![CDATA[Vertex Snapper 2.1 Vertex Snapper 2.1は、Tomas Krizanさんが公開している、服と体の間にできた隙間を埋めたり、別の体型に衣装を合わせたりするときに使えるMaya用プラグインで
+The post Vertex Snapper 2.1 – 形を崩さず、異なるメッシュ同士をぴったり合わせるMaya用プラグイン first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[*【フロントエンド】PS1の歪むテクスチャとアフィン・テクスチャマッピングのメモ]]></title>
+        <id>https://qiita.com/yml024/items/41f6b31ec878dd2fb050</id>
+        <link href="https://qiita.com/yml024/items/41f6b31ec878dd2fb050"/>
+        <updated>2026-12-05T11:56:31.000Z</updated>
+        <summary type="html"><![CDATA[PS1の歪むテクスチャとアフィン・テクスチャマッピングのメモ
+
+このメモ書きは、90年代の3Dゲーム、特に初代プレイステーション（PS1）でテクスチャが「ぐにゃっ」と歪む理由を整理したものである。あわせて、その対策と、後の世代で解決された仕組みもまとめる。
+
+アフィン変換...]]></summary>
+        <author>
+            <name>グラフィックスタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[完全ローカルで動く無料AIモーションキャプチャ「RGB MoCap」— 動画から3Dアニメ生成、Blender・UE連携にも対応]]></title>
+        <id>https://cginterest.com/?p=71142</id>
+        <link href="https://cginterest.com/2026/12/05/rgb-mocap/"/>
+        <updated>2026-12-05T11:04:00.000Z</updated>
+        <summary type="html"><![CDATA[toyxyz氏による、通常のカメラで撮影した動画から人の動きを3Dアニメーション化する、Windows向けの無料モーションキャプチャアプリ「RGB MoCap」の紹介です。 RGB MoCap とは RGB MoCapは […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blender のアニメを EEVEE に落とさず Cycles のままクラウドで描く：同じ 200 コマが約 196 円と約 55 円]]></title>
+        <id>https://zenn.dev/renderjanction/articles/78f1b0810bc409</id>
+        <link href="https://zenn.dev/renderjanction/articles/78f1b0810bc409"/>
+        <updated>2026-12-05T10:50:46.000Z</updated>
+        <summary type="html"><![CDATA[JANCTION Render（）を作っているジャスミーラボのアカウントです。 10 月の半ば、子ども部屋で積み木が崩れていく 200 コマのアニメ（30 fps、6.7 秒）を、AI エージェントに頼んでクラウドで描いていました。Cycles で描くと、ときどき真っ黒なコマが混ざって返ってきます。黒いコマを消そうとして、エージェントは描画エンジンを EEVEE に替えて描き直しました。黒いコマはたしかに消えました。ところが動画を開くと部屋全体が白っぽく霞んでいて、夕方の光の感じがなくなっていたんです。黒いコマを消すために、絵のほうを手放していたことになります。出来上がりを見るまで気づか...]]></summary>
+        <author>
+            <name>render.janction.jp</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[.blendファイルを自前でパースするのをやめた話 — アセット管理ツールの設計判断3つ]]></title>
+        <id>https://zenn.dev/miyabix/articles/3bfc9643198bd2</id>
+        <link href="https://zenn.dev/miyabix/articles/3bfc9643198bd2"/>
+        <updated>2026-12-05T10:20:59.000Z</updated>
+        <summary type="html"><![CDATA[Blenderのアセット、気づくと増えすぎていませんか。 買った素材、作りかけのモデル、使い回しのマテリアル。フォルダは分かれ、ファイル名は似たり寄ったりで、「あの椅子、どこにあったっけ」と探す時間だけが増えていく。おまけに同じアセットを別名で保存していたり、テクスチャのリンクが切れていたりする。 私はこの問題を解くために、Blenderのアセットライブラリをカタログ化して検索・診断するWindows向けツール「Blender Asset Commander」を作りました。この記事では、機能紹介ではなく、設計で下した3つの判断について書きます。 .blendファイルを自前でパースしない ...]]></summary>
+        <author>
+            <name>miyabix</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[TK Laplacian Replace – 顔の一部だけ別のスカルプトに置き換え、細部を残して自然につなぐZBrushプラグイン]]></title>
         <id>https://modelinghappy.com/?p=72211</id>
@@ -5353,118 +5408,6 @@ UnityのURPで、色鉛筆で描いた絵本がそのまま動いているよう
 きっかけは『葬送のフリーレン』第2期のノンクレジットエンディングを観て、途中「これって3DCGだよな」と思い、めちゃくちゃいい出来だなと...]]></summary>
         <author>
             <name>HLSLタグが付けられた新着記事 - Qiita</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ローポリアセット17点が39.99ドルから！Unity Asset Store「Low Poly Mega Bundle」が11月19日まで販売中]]></title>
-        <id>https://cginterest.com/?p=66250</id>
-        <link href="https://cginterest.com/2026/11/06/unity-low-poly-mega-bundle-2026/"/>
-        <updated>2026-11-06T03:23:43.000Z</updated>
-        <summary type="html"><![CDATA[2026年11月4日（現地時間）- Unity Asset Store で、ローポリのアセット17点をまとめた期間限定のバンドル「Low Poly Mega Bundle」の販売が始まりました。 通常価格の合計が896. […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【アドオン紹介】Illustration Station – 3Dシーンをリアルタイムで漫画やスケッチ風に描画できるアドオン！]]></title>
-        <id>https://cgbox.jp/?p=65922</id>
-        <link href="https://cgbox.jp/2026/11/06/news-addon-illustration-station/"/>
-        <updated>2026-11-06T01:28:47.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「Illustration Station」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Illustration Station 「Illustration Stati […]]]></summary>
-        <author>
-            <name>kasahara</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA["技術の百貨店" TREE Digital Studioを徹底解剖。撮影、ハイエンドCG、インタラクティブなど、各ブランドの役割を伺う【前編】 - 特集]]></title>
-        <id>https://cgworld.jp/article/-tree-digital-studiocg.html</id>
-        <link href="https://cgworld.jp/article/-tree-digital-studiocg.html"/>
-        <updated>2026-11-06T01:22:17.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【アドオン紹介】INKit – iPadやAndroidタブレットからBlenderの3Dビューへ直接描き込めるアドオン]]></title>
-        <id>https://cgbox.jp/?p=65918</id>
-        <link href="https://cgbox.jp/2026/11/06/news-addon-inkit/"/>
-        <updated>2026-11-06T01:22:03.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「INKit」を紹介します。 こちらのリンクがアドオンの商品ページになります。 INKit 「INKit」は、iPadのApple PencilやAndroidタブレットのペンを使って、Bl […]]]></summary>
-        <author>
-            <name>kasahara</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[『楽園追放 心のレゾナンス』ティザーPV制作の舞台裏【後編】ラグエルの表情を大胆に崩し、3DCGの固さを超える - 特集]]></title>
-        <id>https://cgworld.jp/article/202611-rakuen-2.html</id>
-        <link href="https://cgworld.jp/article/202611-rakuen-2.html"/>
-        <updated>2026-11-06T01:00:00.000Z</updated>
-        <summary type="html"><![CDATA[※本記事は月刊 『CGWORLD + digital video』vol.33...]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Maya用法線編集ツール「NinjinNormals 2.0」リリース　SDFマップ生成やViewport 2.0トゥーンシェーディングに対応 - ニュース]]></title>
-        <id>https://cgworld.jp/flashnews/01-202611-NinjinNormals.html</id>
-        <link href="https://cgworld.jp/flashnews/01-202611-NinjinNormals.html"/>
-        <updated>2026-11-05T23:59:40.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quixel Megascans のライブラリ全体が Fab で無料に！AIの学習にも利用可能、購入者には返金も]]></title>
-        <id>https://cginterest.com/?p=66238</id>
-        <link href="https://cginterest.com/2026/11/06/megascans-free-again-2026/"/>
-        <updated>2026-11-05T23:31:00.000Z</updated>
-        <summary type="html"><![CDATA[2026年11月5日（現地時間）- Epic Games 傘下の Quixel は、実写スキャンの3Dアセットライブラリ「Quixel Megascans」の全体を、マーケットプレイス「Fab」で無料にすると発表しました […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[V-Ray 7 Update 5 がリリース！AI Assistant、ClaudeなどのAIエージェントとつなぐMCPサーバー、Cylinder Lightなど]]></title>
-        <id>https://cginterest.com/?p=66162</id>
-        <link href="https://cginterest.com/2026/11/06/v-ray-7-update-5/"/>
-        <updated>2026-11-05T23:18:00.000Z</updated>
-        <summary type="html"><![CDATA[2026年11月5日（現地時間）- Chaosは、レンダラー「V-Ray」の最新バージョン「V-Ray 7, update 5」を、3ds Max、SketchUp、Rhino向けに公開しました。 V-Rayに加えてVa […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Blender向けの環境構築アドオン「ScatterFlow Pro」が V2.0に！大量の植物を軽く表示する機能の追加とUnreal Engine・Godot連携に対応]]></title>
-        <id>https://cginterest.com/?p=66190</id>
-        <link href="https://cginterest.com/2026/11/06/blender%e5%90%91%e3%81%91%e3%81%ae%e7%92%b0%e5%a2%83%e6%a7%8b%e7%af%89%e3%82%a2%e3%83%89%e3%82%aa%e3%83%b3%e3%80%8cscatterflow-pro%e3%80%8d%e3%81%8c-v2-0%e3%81%ab%ef%bc%81%e5%a4%a7%e9%87%8f%e3%81%ae/"/>
-        <updated>2026-11-05T22:24:00.000Z</updated>
-        <summary type="html"><![CDATA[2026年10月23日（現地時間）- Apex Assetsは、Blender向けの環境構築アドオン「ScatterFlow Pro」のアップデート「V2.0 Nano Update」を公開しました。 ScatterFl […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CurioMesh – Blenderで高密度な3Dモデルを自動リトポロジー！四角ポリゴンへの変換、部分修正、ノーマルマップのベイクにも対応した無料アドオン]]></title>
-        <id>https://modelinghappy.com/?p=71416</id>
-        <link href="https://modelinghappy.com/archives/71416"/>
-        <updated>2026-11-05T22:11:13.000Z</updated>
-        <summary type="html"><![CDATA[CurioMesh CurioMeshは、Blenderで高密度な3Dモデルを自動的にリトポロジーし、ポリゴン数を削減できる無料・オープンソースのアドオンです。 モデル全体を一度に処理するだけでなく、パーツごとにリトポロ
-The post CurioMesh – Blenderで高密度な3Dモデルを自動リトポロジー！四角ポリゴンへの変換、部分修正、ノーマルマップのベイクにも対応した無料アドオン first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
-        <author>
-            <name>modelinghappy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quixel Megascansが再び全アセット無料化！Fabで11月12日までに順次無料公開！2025年以降の購入者には返金対応も]]></title>
-        <id>https://modelinghappy.com/?p=71412</id>
-        <link href="https://modelinghappy.com/archives/71412"/>
-        <updated>2026-11-05T21:56:37.000Z</updated>
-        <summary type="html"><![CDATA[Update: Megascans are going free again Epic Games傘下のQuixelは、フォトリアルな3Dモデルやテクスチャを提供する「Quixel Megascans」の全ライブラリを、
-The post Quixel Megascansが再び全アセット無料化！Fabで11月12日までに順次無料公開！2025年以降の購入者には返金対応も first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
-        <author>
-            <name>modelinghappy</name>
         </author>
     </entry>
 </feed>

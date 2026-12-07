@@ -2,10 +2,146 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-06T16:42:03.944Z</updated>
+    <updated>2026-12-07T05:08:01.227Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Neural Deformable Optimizer（NeDO） | NVIDIAと大連理工大学の研究チームが開発したニューラル物理シミュレーション技術！布・ソフトボディ・塑性変形・破壊などに再学習なしで対応！WebGPUデモ＆コード公開！]]></title>
+        <id>https://3dnchu.com/?p=1070833</id>
+        <link href="https://3dnchu.com/archives/nedo/"/>
+        <updated>2026-12-07T04:03:56.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月4日、NVIDIAと大連理工大学の研究チームによる、ニューラルネットワークを活用した高速な変形シミュレーション技術「Neural Deformable Optimizer（NeDO）」の研究論文とデモ映像が公開されました！12月6日にはGitHubで簡易実装もオープンソース公開されて […]
+続きを読む]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】Node Cloth – キャラクターの体型をベースに衣服やシワ、装飾を生成できるBlenderアドオン！]]></title>
+        <id>https://cgbox.jp/?p=66086</id>
+        <link href="https://cgbox.jp/2026/12/07/news-addon-node-cloth/"/>
+        <updated>2026-12-07T02:45:56.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「Node Cloth」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Node Cloth 「Node Cloth」は、キャラクターのメッシュをベースに、Geometry […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】AERA Lab – 金継ぎ・溶岩・宝石・崩壊など12種類のエフェクトをモデルに追加できるBlenderアドオン！]]></title>
+        <id>https://cgbox.jp/?p=66076</id>
+        <link href="https://cgbox.jp/2026/12/07/news-addon-aera-lab/"/>
+        <updated>2026-12-07T02:31:32.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「AERA Lab」を紹介します。 こちらのリンクがアドオンの商品ページになります。 AERA Lab 「AERA Lab」は、既存の3Dモデルに金継ぎ・溶岩・宝石・歯車・崩壊など12種類の […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[V-Ray for Blender アップデート5がリリース！煙や炎のボリュームと月や星の夜空、3DGSレンダリングなど]]></title>
+        <id>https://cginterest.com/?p=71206</id>
+        <link href="https://cginterest.com/2026/12/07/v-ray-for-blender-update-5/"/>
+        <updated>2026-12-07T01:42:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年11月24日（現地時間）- Chaosは、Blender向けのレンダラー「V-Ray for Blender」の最新バージョンとなる「V-Ray 7, update 5」（バージョン7.50.00）を公開しまし […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Code × Blenderで、写真1枚から3Dの動画を自動で作る｜Depth Anything V2とPython（bpy）]]></title>
+        <id>https://zenn.dev/hanzochang/articles/e10eb542ee4431</id>
+        <link href="https://zenn.dev/hanzochang/articles/e10eb542ee4431"/>
+        <updated>2026-12-07T01:34:01.000Z</updated>
+        <summary type="html"><![CDATA[雨の交差点の写真1枚を、Blenderの中で点群の街に起こし、走査の面が手前から奥へ通ると街が現れる映像にしました。Blenderの画面は開いていません。深度の推定、メッシュ、Geometry Nodes、マテリアル、カメラ、レンダーまで、すべてPythonのスクリプト（bpy）から動かしています。スクリプトはClaude Codeに書かせました。 この記事では、写真を点群にするところのコードだけを扱います。完成した映像と制作過程は、次の動画で見られます。 Blender 5.2.2 と Python 3.12 で動かしています。深度の推定だけBlenderの外で動かし、残りはBlend...]]></summary>
+        <author>
+            <name>hanzochang</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Forma | わずか約1.8MB！AIエージェントによる3Dモデリングに特化したRust製の超軽量オープンソースエンジン！]]></title>
+        <id>https://3dnchu.com/?p=1070817</id>
+        <link href="https://3dnchu.com/archives/forma/"/>
+        <updated>2026-12-07T01:31:29.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月2日、WrongNebula氏が、AIエージェントによる3Dモデル生成に特化したRust製の軽量モデリングエンジン「Forma」をオープンソースで公開しました！Blenderのヘッドレス処理を代替する設計で、MCPを介してCodexやClaude Codeなどから利用できます！ Fo […]
+続きを読む]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[第4回（前篇）：モーションアクターの現場での判断 〜何を確認して現場に入るか？ - 連載]]></title>
+        <id>https://cgworld.jp/regular/motion-capture04a.html</id>
+        <link href="https://cgworld.jp/regular/motion-capture04a.html"/>
+        <updated>2026-12-07T01:00:20.000Z</updated>
+        <author>
+            <name>CGWORLD</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AC9 Cloth Sim | 型紙から衣服を制作できる無料＆オープンソースのBlenderアドオン！物理エンジンNewtonによるGPUクロスシミュレーションを採用！]]></title>
+        <id>https://3dnchu.com/?p=1070789</id>
+        <link href="https://3dnchu.com/archives/ac9-cloth-sim/"/>
+        <updated>2026-12-07T00:40:14.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月4日、株式会社OpenFashionの牛山（ @naoki_ushiyama ）氏が、2D型紙から衣服を組み立てられる無料＆オープンソースのBlenderアドオン「AC9 Cloth Sim」のAlpha版を公開しました！ AC9 Cloth Sim 0.6.0 Alpha AC9  […]
+続きを読む]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sketchfabマンスリーピックアップ 2026年12月号]]></title>
+        <id>https://cginterest.com/?p=71226</id>
+        <link href="https://cginterest.com/2026/12/07/sketchfab-monthly-pickup-2026-12/"/>
+        <updated>2026-12-06T22:56:00.000Z</updated>
+        <summary type="html"><![CDATA[11月を中心にSketchfabに投稿されたモデルを勝手にピックアップ（2026年12月7日調べ）するコーナーです。人気のある3Dモデルを中心に独断と偏見で選んでおります！ 「ピックアップ」のほかに、無料でダウンロードで […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FinalEncore | 弦・ハンマー・響板の物理計算で音を生成する無料のピアノ音源！MIDI編集・音声書き出し・3D演奏表示にも対応！]]></title>
+        <id>https://3dnchu.com/?p=1070774</id>
+        <link href="https://3dnchu.com/archives/finalencore/"/>
+        <updated>2026-12-06T22:31:24.000Z</updated>
+        <summary type="html"><![CDATA[もももんが氏（ @soundofrei ）による、録音サンプルを使わず物理シミュレーションによってピアノの音を生成する無料のWindows向けソフトウェア音源「FinalEncore 1.3.1」の紹介！単体アプリとVST3プラグインが用意されています。 FinalEncore FinalEncor […]
+続きを読む]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「Unite Tokyo 2026」セッションの講演スライド公開　最新のライティング技術からゲーム開発におけるAI活用、商業ゲーム制作事例まで - ニュース]]></title>
+        <id>https://cgworld.jp/flashnews/01-202612-UniteTokyo.html</id>
+        <link href="https://cgworld.jp/flashnews/01-202612-UniteTokyo.html"/>
+        <updated>2026-12-06T22:27:10.000Z</updated>
+        <author>
+            <name>CGWORLD</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Visual Attention for Rendered 3D Shapes(2018)]]></title>
+        <id>https://qiita.com/matumu20/items/b2db648aedfddcdae0a4</id>
+        <link href="https://qiita.com/matumu20/items/b2db648aedfddcdae0a4"/>
+        <updated>2026-12-06T22:10:35.000Z</updated>
+        <summary type="html"><![CDATA[Visual Attention for Rendered 3D Shapes(Guillaume Lavoué, 2018)
+
+3行要約
+
+本研究は、レンダリングされた3D形状に対する人間の視覚的注意を解明するため、静的および動的な条件下でアイトラッキング実験を行い、...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[フォトグラメトリ数学｜73：KD-treeとは何か～点群の最近傍点を効率よく探す～]]></title>
+        <id>https://zenn.dev/s_hashida/articles/85c82a846f9fb6</id>
+        <link href="https://zenn.dev/s_hashida/articles/85c82a846f9fb6"/>
+        <updated>2026-12-06T21:48:05.000Z</updated>
+        <summary type="html"><![CDATA[前回は、ICPによる点群の位置合わせについて説明しました。 ICPでは、移動側の点群 の各点について、基準点群 の中から最も近い点を探します。 点群 を回転・並進すると各点の位置が変わるため、次の反復では、移動後の位置で最近傍点を探し直します。 では、基準点群に100万点が含まれていたらどうでしょうか。 移動側の1点について、基準点群の全点までの距離を計算すると、それだけで100万回の距離計算が必要です。 しかも、ICPではこれを多数の点について、何度も繰り返します。 ここで利用できるのが、基準点群は、ICPの反復中も同じ位置にあるということです。 そこで、あらかじめ基準点群を位置に応じ...]]></summary>
+        <author>
+            <name>s_hashida</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[スキニング後の辺の伸びを測る。最大値が下がってもP95が上がった理由]]></title>
         <id>https://qiita.com/quanxs/items/952dc5e48e4115b18c60</id>
@@ -429,6 +565,15 @@ The post Garment Studio – Blenderで型紙を描いて服を縫い、キャラ
 続きを読む]]></summary>
         <author>
             <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[『遷移圏見聞録』の異界を自分の足で歩く~3DCGと360°映像を融合したXR体験『Mobilis Frontier ー追憶の忘都ー』の開発手法~ - ニュース]]></title>
+        <id>https://cgworld.jp/flashnews/3dcg360xrmobilis-frontier.html</id>
+        <link href="https://cgworld.jp/flashnews/3dcg360xrmobilis-frontier.html"/>
+        <updated>2026-12-04T03:04:30.000Z</updated>
+        <author>
+            <name>CGWORLD</name>
         </author>
     </entry>
     <entry>
@@ -5354,58 +5499,6 @@ OpenGLの最初の24章を完成させ、校正を終えるまでに後15章残�
         <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
         <author>
             <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Which changes in a stylized render come from materials?]]></title>
-        <id>https://qiita.com/Martina_1230/items/1d96ae11c56519564961</id>
-        <link href="https://qiita.com/Martina_1230/items/1d96ae11c56519564961"/>
-        <updated>2026-11-07T13:08:06.000Z</updated>
-        <summary type="html"><![CDATA[In this island scene, gray buildings give way to brown walls, green palm leaves, and blue water. The comparison makes the change easy to ...]]></summary>
-        <author>
-            <name>3DCGタグが付けられた新着記事 - Qiita</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Will Your 3D Model’s Colors Survive Printing? A Handoff Checklist]]></title>
-        <id>https://zenn.dev/martina/articles/633459e5d60980</id>
-        <link href="https://zenn.dev/martina/articles/633459e5d60980"/>
-        <updated>2026-11-07T12:58:17.000Z</updated>
-        <summary type="html"><![CDATA[A model with gold-colored hair and dark armor can look finished on screen. Producing that appearance as a physical object requires decisions about the files, manufacturing process, and finishing work. A colored preview alone does not settle any of them.
-
- 1. Describe the difference before diagnos...]]></summary>
-        <author>
-            <name>Martina</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Retopoflow 4.2 がリリース！ContoursにSDF方式や曲率に合わせた配置、ループのねじり機能の追加など]]></title>
-        <id>https://cginterest.com/?p=66450</id>
-        <link href="https://cginterest.com/2026/11/07/retopoflow-4-2/"/>
-        <updated>2026-11-07T11:47:22.000Z</updated>
-        <summary type="html"><![CDATA[2026年9月11日（現地時間）- Orange Turbineが開発するBlender向けリトポロジーアドオン「Retopoflow」が、バージョン4.2.0へとアップデートされました。 今回のアップデートでは、円柱状 […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unity、Meta VR Glasses向けXR開発の無料電子書籍を公開！Look and Pinchや5K向けの最適化を解説]]></title>
-        <id>https://cginterest.com/?p=66410</id>
-        <link href="https://cginterest.com/2026/11/07/unity-meta-xr-ebook/"/>
-        <updated>2026-11-07T10:25:14.000Z</updated>
-        <summary type="html"><![CDATA[2026年11月6日（現地時間）- Unityは、Meta VR GlassesやMeta QuestシリーズなどのMetaのVRデバイス向けアプリをUnityで制作するための無料の電子書籍「Build XR with  […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[［〆切2026年11月30日］CGアニメーターを目指す学生向けの「CG-ARTS アニメーション実技試験2026」]]></title>
-        <id>https://cginterest.com/?p=66401</id>
-        <link href="https://cginterest.com/2026/11/07/cg-arts-animation-test-2026/"/>
-        <updated>2026-11-07T09:01:16.000Z</updated>
-        <summary type="html"><![CDATA[CG-ARTS（公益財団法人 画像情報教育振興協会）が、CGアニメーターを目指す学生向けに実施する「CG-ARTS アニメーション実技試験2026」の開催情報です。 CG-ARTS アニメーション実技試験 とは 「アニメ […]]]></summary>
-        <author>
-            <name>.me</name>
         </author>
     </entry>
 </feed>

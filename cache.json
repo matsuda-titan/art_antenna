@@ -12,6 +12,36 @@
       "siteUrl": "https://cgbox.jp",
       "articles": [
         {
+          "id": "https://cgbox.jp/?p=66086",
+          "author": "kasahara",
+          "description": "こんばんは！ 今回はアドオンの「Node Cloth」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Node Cloth 「Node Cloth」は、キャラクターのメッシュをベースに、Geometry […]",
+          "link": "https://cgbox.jp/2026/12/07/news-addon-node-cloth/",
+          "publishedOn": "2026-12-07T02:45:56.000Z",
+          "wordCount": 1988,
+          "title": "【アドオン紹介】Node Cloth – キャラクターの体型をベースに衣服やシワ、装飾を生成できるBlenderアドオン！",
+          "enclosure": {
+            "url": "https://cgbox.jp/wp-content/uploads/2026/12/tripo_position_mask_all02-4-1.mp4",
+            "length": "0",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cgbox.jp/wp-content/uploads/2026/12/image_processing20261204-2-c5t169-1.png"
+        },
+        {
+          "id": "https://cgbox.jp/?p=66076",
+          "author": "kasahara",
+          "description": "こんばんは！ 今回はアドオンの「AERA Lab」を紹介します。 こちらのリンクがアドオンの商品ページになります。 AERA Lab 「AERA Lab」は、既存の3Dモデルに金継ぎ・溶岩・宝石・歯車・崩壊など12種類の […]",
+          "link": "https://cgbox.jp/2026/12/07/news-addon-aera-lab/",
+          "publishedOn": "2026-12-07T02:31:32.000Z",
+          "wordCount": 2043,
+          "title": "【アドオン紹介】AERA Lab – 金継ぎ・溶岩・宝石・崩壊など12種類のエフェクトをモデルに追加できるBlenderアドオン！",
+          "enclosure": {
+            "url": "https://cgbox.jp/wp-content/uploads/2026/12/tripo_position_mask_all02-5-smaller.mp4",
+            "length": "0",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cgbox.jp/wp-content/uploads/2026/12/image_processing20261203-2-9afw3a.jpeg"
+        },
+        {
           "id": "https://cgbox.jp/?p=66071",
           "author": "kasahara",
           "description": "こんばんは！ 今回はアドオンの「ShapeKeyTool」を紹介します。 こちらのリンクがアドオンの商品ページになります。 ShapeKeyTool 「ShapeKeyTool」は、キャラクターの素体と衣装・髪・アクセサ […]",
@@ -379,6 +409,66 @@
       "feedUrl": "https://3dnchu.com/feed/",
       "siteUrl": "https://3dnchu.com",
       "articles": [
+        {
+          "id": "https://3dnchu.com/?p=1070833",
+          "author": "Ymt3D -3dnchu-",
+          "description": "2026年12月4日、NVIDIAと大連理工大学の研究チームによる、ニューラルネットワークを活用した高速な変形シミュレーション技術「Neural Deformable Optimizer（NeDO）」の研究論文とデモ映像が公開されました！12月6日にはGitHubで簡易実装もオープンソース公開されて […]\n続きを読む",
+          "link": "https://3dnchu.com/archives/nedo/",
+          "publishedOn": "2026-12-07T04:03:56.000Z",
+          "wordCount": 7703,
+          "title": "Neural Deformable Optimizer（NeDO） | NVIDIAと大連理工大学の研究チームが開発したニューラル物理シミュレーション技術！布・ソフトボディ・塑性変形・破壊などに再学習なしで対応！WebGPUデモ＆コード公開！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/neural-deformable-optimizernedo.jpg",
+            "length": "43412",
+            "type": "image/jpg"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/neural-deformable-optimizernedo.jpg"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1070817",
+          "author": "Ymt3D -3dnchu-",
+          "description": "2026年12月2日、WrongNebula氏が、AIエージェントによる3Dモデル生成に特化したRust製の軽量モデリングエンジン「Forma」をオープンソースで公開しました！Blenderのヘッドレス処理を代替する設計で、MCPを介してCodexやClaude Codeなどから利用できます！ Fo […]\n続きを読む",
+          "link": "https://3dnchu.com/archives/forma/",
+          "publishedOn": "2026-12-07T01:31:29.000Z",
+          "wordCount": 7759,
+          "title": "Forma | わずか約1.8MB！AIエージェントによる3Dモデリングに特化したRust製の超軽量オープンソースエンジン！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/d02330db7825cc1bc157e45ac01e325c.jpg",
+            "length": "140344",
+            "type": "image/jpg"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/d02330db7825cc1bc157e45ac01e325c.jpg"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1070789",
+          "author": "Ymt3D -3dnchu-",
+          "description": "2026年12月4日、株式会社OpenFashionの牛山（ @naoki_ushiyama ）氏が、2D型紙から衣服を組み立てられる無料＆オープンソースのBlenderアドオン「AC9 Cloth Sim」のAlpha版を公開しました！ AC9 Cloth Sim 0.6.0 Alpha AC9  […]\n続きを読む",
+          "link": "https://3dnchu.com/archives/ac9-cloth-sim/",
+          "publishedOn": "2026-12-07T00:40:14.000Z",
+          "wordCount": 7685,
+          "title": "AC9 Cloth Sim | 型紙から衣服を制作できる無料＆オープンソースのBlenderアドオン！物理エンジンNewtonによるGPUクロスシミュレーションを採用！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/AC9-Cloth-Sim.mp4",
+            "length": "4135751",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/AC9-Cloth-Sim.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1070774",
+          "author": "Ymt3D -3dnchu-",
+          "description": "もももんが氏（ @soundofrei ）による、録音サンプルを使わず物理シミュレーションによってピアノの音を生成する無料のWindows向けソフトウェア音源「FinalEncore 1.3.1」の紹介！単体アプリとVST3プラグインが用意されています。 FinalEncore FinalEncor […]\n続きを読む",
+          "link": "https://3dnchu.com/archives/finalencore/",
+          "publishedOn": "2026-12-06T22:31:24.000Z",
+          "wordCount": 7646,
+          "title": "FinalEncore | 弦・ハンマー・響板の物理計算で音を生成する無料のピアノ音源！MIDI編集・音声書き出し・3D演奏表示にも対応！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/FinalEncore-1.webp",
+            "length": "1233066",
+            "type": "image/jpg"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/FinalEncore-1.webp"
+        },
         {
           "id": "https://3dnchu.com/?p=1070746",
           "author": "Ymt3D -3dnchu-",
@@ -972,6 +1062,26 @@
       "siteUrl": "https://cgworld.jp/",
       "articles": [
         {
+          "id": "https://cgworld.jp/regular/motion-capture04a.html",
+          "author": null,
+          "description": "",
+          "link": "https://cgworld.jp/regular/motion-capture04a.html",
+          "publishedOn": "2026-12-07T01:00:20.000Z",
+          "wordCount": null,
+          "title": "第4回（前篇）：モーションアクターの現場での判断 〜何を確認して現場に入るか？ - 連載",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cgworld.jp/flashnews/01-202612-UniteTokyo.html",
+          "author": null,
+          "description": "",
+          "link": "https://cgworld.jp/flashnews/01-202612-UniteTokyo.html",
+          "publishedOn": "2026-12-06T22:27:10.000Z",
+          "wordCount": null,
+          "title": "「Unite Tokyo 2026」セッションの講演スライド公開　最新のライティング技術からゲーム開発におけるAI活用、商業ゲーム制作事例まで - ニュース",
+          "imageUrl": null
+        },
+        {
           "id": "https://cgworld.jp/regular/whosnextbg2026v2.html",
           "author": null,
           "description": "",
@@ -1010,6 +1120,16 @@
           "wordCount": 779,
           "title": "「CAPCOM オープンカンファレンス RE:2026」セッション動画＆スライドを公開　RE ENGINEの最新技術とゲーム開発事例を紹介 - ニュース",
           "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/12/CAPCOM_RE-01-thumb-1920x1008-91924.jpg"
+        },
+        {
+          "id": "https://cgworld.jp/flashnews/3dcg360xrmobilis-frontier.html",
+          "author": null,
+          "description": "",
+          "link": "https://cgworld.jp/flashnews/3dcg360xrmobilis-frontier.html",
+          "publishedOn": "2026-12-04T03:04:30.000Z",
+          "wordCount": null,
+          "title": "『遷移圏見聞録』の異界を自分の足で歩く~3DCGと360°映像を融合したXR体験『Mobilis Frontier ー追憶の忘都ー』の開発手法~ - ニュース",
+          "imageUrl": null
         },
         {
           "id": "https://cgworld.jp/article/202612-digicon6.html",
@@ -2699,6 +2819,36 @@
       "siteUrl": "https://zenn.dev/topics/3dcg",
       "articles": [
         {
+          "id": "https://zenn.dev/hanzochang/articles/e10eb542ee4431",
+          "author": "hanzochang",
+          "description": "雨の交差点の写真1枚を、Blenderの中で点群の街に起こし、走査の面が手前から奥へ通ると街が現れる映像にしました。Blenderの画面は開いていません。深度の推定、メッシュ、Geometry Nodes、マテリアル、カメラ、レンダーまで、すべてPythonのスクリプト（bpy）から動かしています。スクリプトはClaude Codeに書かせました。 この記事では、写真を点群にするところのコードだけを扱います。完成した映像と制作過程は、次の動画で見られます。 Blender 5.2.2 と Python 3.12 で動かしています。深度の推定だけBlenderの外で動かし、残りはBlend...",
+          "link": "https://zenn.dev/hanzochang/articles/e10eb542ee4431",
+          "publishedOn": "2026-12-07T01:34:01.000Z",
+          "wordCount": null,
+          "title": "Claude Code × Blenderで、写真1枚から3Dの動画を自動で作る｜Depth Anything V2とPython（bpy）",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--AVhoa5dT--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25C3%2597%2520Blender%25E3%2581%25A7%25E3%2580%2581%25E5%2586%2599%25E7%259C%259F1%25E6%259E%259A%25E3%2581%258B%25E3%2582%25893D%25E3%2581%25AE%25E5%258B%2595%25E7%2594%25BB%25E3%2582%2592%25E8%2587%25AA%25E5%258B%2595%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%25EF%25BD%259CDepth%2520Anything%2520V...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:hanzochang%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNkNTk3NjcyMDQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "https://zenn.dev/s_hashida/articles/85c82a846f9fb6",
+          "author": "s_hashida",
+          "description": "前回は、ICPによる点群の位置合わせについて説明しました。 ICPでは、移動側の点群 の各点について、基準点群 の中から最も近い点を探します。 点群 を回転・並進すると各点の位置が変わるため、次の反復では、移動後の位置で最近傍点を探し直します。 では、基準点群に100万点が含まれていたらどうでしょうか。 移動側の1点について、基準点群の全点までの距離を計算すると、それだけで100万回の距離計算が必要です。 しかも、ICPではこれを多数の点について、何度も繰り返します。 ここで利用できるのが、基準点群は、ICPの反復中も同じ位置にあるということです。 そこで、あらかじめ基準点群を位置に応じ...",
+          "link": "https://zenn.dev/s_hashida/articles/85c82a846f9fb6",
+          "publishedOn": "2026-12-06T21:48:05.000Z",
+          "wordCount": null,
+          "title": "フォトグラメトリ数学｜73：KD-treeとは何か～点群の最近傍点を効率よく探す～",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--0-PzboTk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2595%25E3%2582%25A9%25E3%2583%2588%25E3%2582%25B0%25E3%2583%25A9%25E3%2583%25A1%25E3%2583%2588%25E3%2583%25AA%25E6%2595%25B0%25E5%25AD%25A6%25EF%25BD%259C73%25EF%25BC%259AKD-tree%25E3%2581%25A8%25E3%2581%25AF%25E4%25BD%2595%25E3%2581%258B%25EF%25BD%259E%25E7%2582%25B9%25E7%25BE%25A4%25E3%2581%25AE%25E6%259C%2580%25E8%25BF%2591%25E5%2582%258D%25E7%2582%25B9%25E3%2582%2592%25E5%258A%25B9%25E7%258E%2587%25E3%2582%2588%25E3%2581%258F%25E6%258E%25A2%25E3%2581%2599%25EF%25BD%259E%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:s_hashida%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2QwNzQxMzlkMjguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": null
+        },
+        {
           "id": "https://zenn.dev/samuphys/articles/mining-ship-rigid-body-qa",
           "author": "化学屋",
           "description": "剛体シミュレーション併用でAIエージェントに機械を作らせることで、見た目のクオリティを磨くことができる。 2026年11月6日〜7日の2日間、自作ゲームの採掘船の甲板（グラブ → 漏斗 → エプロンフィーダー → 洗鉱機の螺旋 → 鉱石ビン）を、Blenderの剛体（Bullet）で検品しながら組み直した。作らせ方の手順紹介ではなく、何を検査して、どう落ちて、どう直したかの記録になる。 最終検品の合格回（2026-12-05再撮影・早送り。種7、75秒の検品を約16秒に短縮。全数がビンに入り切ったのは52秒ごろ。中の荷が見えるよう螺旋は半透明） 箱庭海戦ゲームの一隻として、鉱石を掘り上げ...",
@@ -3127,21 +3277,6 @@
             "type": "false"
           },
           "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--1j6aAXFg--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2596%2587%25E7%25AB%25A0%25E3%2581%25A7%25E4%25BA%25BA%25E9%2596%2593%25E3%2582%2592%25E8%25B8%258A%25E3%2582%2589%25E3%2581%259B%25E3%2582%258BKimodo%25E3%2582%2592Colab%25E3%2581%25A7%25E8%25A9%25A6%25E3%2581%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:T.N.%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE4Y2YzODAxZTQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-        },
-        {
-          "id": "https://zenn.dev/martina/articles/633459e5d60980",
-          "author": "Martina",
-          "description": "A model with gold-colored hair and dark armor can look finished on screen. Producing that appearance as a physical object requires decisions about the files, manufacturing process, and finishing work. A colored preview alone does not settle any of them.\n\n 1. Describe the difference before diagnos...",
-          "link": "https://zenn.dev/martina/articles/633459e5d60980",
-          "publishedOn": "2026-11-07T12:58:17.000Z",
-          "wordCount": 2707,
-          "title": "Will Your 3D Model’s Colors Survive Printing? A Handoff Checklist",
-          "enclosure": {
-            "url": "https://res.cloudinary.com/zenn/image/upload/s--Vk05D8XT--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Will%2520Your%25203D%2520Model%25E2%2580%2599s%2520Colors%2520Survive%2520Printing%253F%2520A%2520Handoff%2520C...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Martina%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3g5azBuQ3VWWTd6UEpldmJWdjRHZzcwWjNTT21hQW1uSjhoUkdWVmJMYUdJd2dnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-            "length": "0",
-            "type": "false"
-          },
-          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--Vk05D8XT--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Will%2520Your%25203D%2520Model%25E2%2580%2599s%2520Colors%2520Survive%2520Printing%253F%2520A%2520Handoff%2520C...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Martina%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3g5azBuQ3VWWTd6UEpldmJWdjRHZzcwWjNTT21hQW1uSjhoUkdWVmJMYUdJd2dnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
         }
       ]
     },
@@ -3229,6 +3364,16 @@
       "feedUrl": "https://qiita.com/tags/3dcg/feed",
       "siteUrl": "https://qiita.com",
       "articles": [
+        {
+          "id": "https://qiita.com/matumu20/items/b2db648aedfddcdae0a4",
+          "author": null,
+          "description": "Visual Attention for Rendered 3D Shapes(Guillaume Lavoué, 2018)\n\n3行要約\n\n本研究は、レンダリングされた3D形状に対する人間の視覚的注意を解明するため、静的および動的な条件下でアイトラッキング実験を行い、...",
+          "link": "https://qiita.com/matumu20/items/b2db648aedfddcdae0a4",
+          "publishedOn": "2026-12-06T22:10:35.000Z",
+          "wordCount": 1109,
+          "title": "Visual Attention for Rendered 3D Shapes(2018)",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyOTgxNjYwJTJGOTViNDExMjY5MmU5NDc5M2U2NTY5ODQ5MzdmM2I4ZjliMmE3MDc2YSUyRmxhcmdlLnBuZyUzRjE2Njg2MDM2MDk_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWE1ZTgxNGYzYWQ2OTFjZmM4MWVmYjBlODkwMzg4NjNk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8413ff53550e252f32b1e2767e3ec5f8?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VmlzdWFsJTIwQXR0ZW50aW9uJTIwZm9yJTIwUmVuZGVyZWQlMjAzRCUyMFNoYXBlcyUyODIwMTglMjklMjAmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1jMjY3NjYzMThkMzE5MTFhM2Y5ZDlhNDgwN2Y2ZTAwZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYXR1bXUyMCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTc0MTM1NTIzNDg4Mzg2ODg1NDRmM2M4MDU1OGMwZTI3&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ed36ea93b1d7cc06cb5a55edb4435548"
+        },
         {
           "id": "https://qiita.com/quanxs/items/952dc5e48e4115b18c60",
           "author": null,
@@ -3628,16 +3773,6 @@
           "wordCount": 2861,
           "title": "Robot Rigging: Define the Movement Before Choosing the Rig",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jS3g5azBuQ3VWWTd6UEpldmJWdjRHZzcwWjNTT21hQW1uSjhoUkdWVmJMYUdJd2dnJTNEczk2LWM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWQxMzcwNjRmYmVhMmU1MzNiZDQxYWE0OTc0ZGJmZWUx%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D397dbd01db86b7c2fa00619e9879086c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Um9ib3QlMjBSaWdnaW5nJTNBJTIwRGVmaW5lJTIwdGhlJTIwTW92ZW1lbnQlMjBCZWZvcmUlMjBDaG9vc2luZyUyMHRoZSUyMFJpZyZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWQxMzU1ZWFhMWRlNDVkNzk0YTE4MzEzZmE5ZmZkYTVm&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBNYXJ0aW5hXzEyMzAmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz01ZGYyZWM3ZjQ3ZmMzYzU5NjE3YTVjMmNlZjViOTc3YQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=0b97e7bf688f821ed5e4eabae8a65e46"
-        },
-        {
-          "id": "https://qiita.com/Martina_1230/items/1d96ae11c56519564961",
-          "author": null,
-          "description": "In this island scene, gray buildings give way to brown walls, green palm leaves, and blue water. The comparison makes the change easy to ...",
-          "link": "https://qiita.com/Martina_1230/items/1d96ae11c56519564961",
-          "publishedOn": "2026-11-07T13:08:06.000Z",
-          "wordCount": 2599,
-          "title": "Which changes in a stylized render come from materials?",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jS3g5azBuQ3VWWTd6UEpldmJWdjRHZzcwWjNTT21hQW1uSjhoUkdWVmJMYUdJd2dnJTNEczk2LWM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWQxMzcwNjRmYmVhMmU1MzNiZDQxYWE0OTc0ZGJmZWUx%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D397dbd01db86b7c2fa00619e9879086c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9V2hpY2glMjBjaGFuZ2VzJTIwaW4lMjBhJTIwc3R5bGl6ZWQlMjByZW5kZXIlMjBjb21lJTIwZnJvbSUyMG1hdGVyaWFscyUzRiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWM1MWNkOTFhOTAzY2M2ZGIwYjM1NjFkODUzYjEyZjU3&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBNYXJ0aW5hXzEyMzAmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz01ZGYyZWM3ZjQ3ZmMzYzU5NjE3YTVjMmNlZjViOTc3YQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=8324e0751a911edba274703d48e0be40"
         }
       ]
     },
@@ -4444,6 +4579,31 @@
       "feedUrl": "https://cginterest.com/feed/",
       "siteUrl": "https://cginterest.com",
       "articles": [
+        {
+          "id": "https://cginterest.com/?p=71206",
+          "author": ".me",
+          "description": "2026年11月24日（現地時間）- Chaosは、Blender向けのレンダラー「V-Ray for Blender」の最新バージョンとなる「V-Ray 7, update 5」（バージョン7.50.00）を公開しまし […]",
+          "link": "https://cginterest.com/2026/12/07/v-ray-for-blender-update-5/",
+          "publishedOn": "2026-12-07T01:42:00.000Z",
+          "wordCount": 488,
+          "title": "V-Ray for Blender アップデート5がリリース！煙や炎のボリュームと月や星の夜空、3DGSレンダリングなど",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/Vrayforblender7_5_Nightsky.mp4",
+            "length": "303303",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/v-ray-for-blender-update-5-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=71226",
+          "author": ".me",
+          "description": "11月を中心にSketchfabに投稿されたモデルを勝手にピックアップ（2026年12月7日調べ）するコーナーです。人気のある3Dモデルを中心に独断と偏見で選んでおります！ 「ピックアップ」のほかに、無料でダウンロードで […]",
+          "link": "https://cginterest.com/2026/12/07/sketchfab-monthly-pickup-2026-12/",
+          "publishedOn": "2026-12-06T22:56:00.000Z",
+          "wordCount": 1030,
+          "title": "Sketchfabマンスリーピックアップ 2026年12月号",
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/sketchfabmontlypickup2026-12.webp"
+        },
         {
           "id": "https://cginterest.com/?p=71215",
           "author": ".me",
@@ -6008,41 +6168,6 @@
           "wordCount": 558,
           "title": "パソコンSHOPアーク「ブラックフライデーセール 2026」と「arkhive 6周年記念 感謝祭」が開催！クリエイター向けPCやPCパーツをピックアップ",
           "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/ark-sale-blackfriday2026.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=66450",
-          "author": ".me",
-          "description": "2026年9月11日（現地時間）- Orange Turbineが開発するBlender向けリトポロジーアドオン「Retopoflow」が、バージョン4.2.0へとアップデートされました。 今回のアップデートでは、円柱状 […]",
-          "link": "https://cginterest.com/2026/11/07/retopoflow-4-2/",
-          "publishedOn": "2026-11-07T11:47:22.000Z",
-          "wordCount": 611,
-          "title": "Retopoflow 4.2 がリリース！ContoursにSDF方式や曲率に合わせた配置、ループのねじり機能の追加など",
-          "enclosure": {
-            "url": "https://cginterest.com/wp-content/uploads/2026/11/Retopoflow-4-2-Orientation.mp4",
-            "length": "267857",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/retopoflow-4-2-eyecatch.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=66410",
-          "author": ".me",
-          "description": "2026年11月6日（現地時間）- Unityは、Meta VR GlassesやMeta QuestシリーズなどのMetaのVRデバイス向けアプリをUnityで制作するための無料の電子書籍「Build XR with  […]",
-          "link": "https://cginterest.com/2026/11/07/unity-meta-xr-ebook/",
-          "publishedOn": "2026-11-07T10:25:14.000Z",
-          "wordCount": 755,
-          "title": "Unity、Meta VR Glasses向けXR開発の無料電子書籍を公開！Look and Pinchや5K向けの最適化を解説",
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/9dcb98b9b0acb29d853b02760c15c4969034fd41-1920x1080-1.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=66401",
-          "author": ".me",
-          "description": "CG-ARTS（公益財団法人 画像情報教育振興協会）が、CGアニメーターを目指す学生向けに実施する「CG-ARTS アニメーション実技試験2026」の開催情報です。 CG-ARTS アニメーション実技試験 とは 「アニメ […]",
-          "link": "https://cginterest.com/2026/11/07/cg-arts-animation-test-2026/",
-          "publishedOn": "2026-11-07T09:01:16.000Z",
-          "wordCount": 506,
-          "title": "［〆切2026年11月30日］CGアニメーターを目指す学生向けの「CG-ARTS アニメーション実技試験2026」",
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/cg-arts-animation-test-2026.webp"
         }
       ]
     }

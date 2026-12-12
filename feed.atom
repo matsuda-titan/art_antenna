@@ -2,10 +2,139 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-11T12:45:12.830Z</updated>
+    <updated>2026-12-12T12:55:54.047Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[GLSLの個人的Tips]]></title>
+        <id>https://qiita.com/ajinori256/items/a9f454db2f56b21072db</id>
+        <link href="https://qiita.com/ajinori256/items/a9f454db2f56b21072db"/>
+        <updated>2026-12-12T12:16:14.000Z</updated>
+        <summary type="html"><![CDATA[概要
+シェーダー（GLSL）を書くときによく使う処理や、面白い質感になる書き方の個人用メモです。
+基本的にShadertoyのフォーマットで書いています。随時更新します。
+
+ポストプロセス、着色系
+
+mix と smoothstep を使った多段階のグラデーション
+
+c...]]></summary>
+        <author>
+            <name>GLSLタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blender (bpy) でボールジョイントの可動域を測る：BVH の衝突判定と二分探索]]></title>
+        <id>https://zenn.dev/dortus/articles/a1a1462a2d59f8</id>
+        <link href="https://zenn.dev/dortus/articles/a1a1462a2d59f8"/>
+        <updated>2026-12-12T09:16:37.000Z</updated>
+        <summary type="html"><![CDATA[3D プリントで手足が動くフィギュアを作るとき、いちばん知りたいのは「この関節はどこまで曲がるのか」です。曲げすぎると、首（ネック）が受け側の縁に当たって止まります。プリントしてから気づくと、やり直しに時間がかかります。 この記事では、Blender の Python（bpy）だけで、ボールジョイントが何度まで曲がるかをメッシュの形状から測る方法を紹介します。コードは私たちが作っている Blender アドオンの一部を簡略化したもので、計測結果は Blender 5.3.0 で実際に動かした値です。 Blender 4.2 以降 Python と bpy の基本がわかる方 メッシュはミリ...]]></summary>
+        <author>
+            <name>Dortus</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WebGLのフラグメントシェーダーで、画素ごとに色を計算して動く背景を描く]]></title>
+        <id>https://zenn.dev/hiro_ghap1/articles/webgl-shader-background-studio</id>
+        <link href="https://zenn.dev/hiro_ghap1/articles/webgl-shader-background-studio"/>
+        <updated>2026-12-12T05:27:52.000Z</updated>
+        <summary type="html"><![CDATA[この記事は「一人Z Advent Calendar 2026」の11日目の記事です。 WebGLで描画範囲全体を覆う2つの三角形を描き、フラグメントシェーダーで画素ごとに色を計算すると、外部ライブラリーなしで動く背景の模様を描けます。 背景だけをWebGLで描き、見出しやボタンは通常のHTMLで上に重ねます。 この記事では、デモの模様のひとつ「光の筋」を例に、画素の座標と時間の値から色を決める方法を説明します。 デモは WebGL Shader Background Studio でご確認ください。次の操作を試せます。 オーロラ・流体・液体金属・光の筋・プラズマ・干渉模様・光のリング・等...]]></summary>
+        <author>
+            <name>HASEGAWA Yoshihiro</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[cadrs | Rust製の独自NURBS B-repカーネルを採用した無料＆オープンソースのパラメトリック3D CADソフト！AI操作＆日本語UIにも対応！Win＆Mac＆Linux＆Web]]></title>
+        <id>https://3dnchu.com/?p=1071005</id>
+        <link href="https://3dnchu.com/archives/cadrs/"/>
+        <updated>2026-12-12T04:17:35.000Z</updated>
+        <summary type="html"><![CDATA[Rouan氏らが開発を進めている、Rust製の無料＆オープンソースのパラメトリック3D CADソフト「cadrs」のご紹介！独自のジオメトリカーネルを搭載し、3Dモデリングからアセンブリ、図面作成、電子基板設計、CNC加工まで幅広い機能を備えています。 cadrs cadrsは、Rustで開発された […]
+続きを読む]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blenderでデシメートしたのにglbが軽くならない──glTFだけ「モディファイアーを適用」が初期でオフ]]></title>
+        <id>https://zenn.dev/eight_blog/articles/c678bec53f12a7</id>
+        <link href="https://zenn.dev/eight_blog/articles/c678bec53f12a7"/>
+        <updated>2026-12-12T01:09:43.000Z</updated>
+        <summary type="html"><![CDATA[Blender でデシメート（Decimate）モディファイアーを付けてポリゴン数を減らし、glb で書き出したのに、ファイルが軽くならない。調べると、Blender 5.3.0 の書き出しで「モディファイアーを適用」が初期設定でオフなのは glTF だけでした。FBX と OBJ はオンです。 画面上は減っているのに、glb の中には元の形がそのまま入ります。 約88万三角形（875,148）の頭にデシメート（束ねる・比率 0.05）を付け、適用せずにそのまま4通りで書き出しました。書き出したファイルは、Blender で読み込み直して三角形を数えています。Blender は --fa...]]></summary>
+        <author>
+            <name>eight</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】Super Cut Pro – 動画編集からカラーグレーディング・音声調整・映像合成まで行えるBlenderアドオン！]]></title>
+        <id>https://cgbox.jp/?p=66157</id>
+        <link href="https://cgbox.jp/2026/12/12/news-addon-super-cut-pro/"/>
+        <updated>2026-12-12T00:59:31.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「Super Cut Pro」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Super Cut Pro 「Super Cut Pro」は、Blender標準のビデオシーケ […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】SQR Smart Quad Ready – 複雑なメッシュをワンクリックで四角ポリゴンに変換できるBlenderアドオン！]]></title>
+        <id>https://cgbox.jp/?p=66153</id>
+        <link href="https://cgbox.jp/2026/12/12/news-addon-sqr-smart-quad-ready/"/>
+        <updated>2026-12-12T00:53:38.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「SQR Smart Quad Ready」を紹介します。 こちらのリンクがアドオンの商品ページになります。 SQR Smart Quad Ready 「SQR Smart Quad Rea […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[全 30 回のシェーダー講座を、TypeScript のデータとテストで組み立てた話]]></title>
+        <id>https://qiita.com/unz47/items/ccb886b3df5df6abac34</id>
+        <link href="https://qiita.com/unz47/items/ccb886b3df5df6abac34"/>
+        <updated>2026-12-11T22:11:23.000Z</updated>
+        <summary type="html"><![CDATA[この記事は グラフィックス全般 Advent Calendar 2026 の 12 日目の記事です。
+GLSL のフラグメントシェーダーを書いて展示するサイト shaders.art に、シェーダーを 0 から学べる全 30 回の講座を載せています。どの回も、ページの中に書...]]></summary>
+        <author>
+            <name>GLSLタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Perceptual evaluation of footskate cleanup(2011)]]></title>
+        <id>https://qiita.com/matumu20/items/8a4066d713ba1be6e4d5</id>
+        <link href="https://qiita.com/matumu20/items/8a4066d713ba1be6e4d5"/>
+        <updated>2026-12-11T22:09:33.000Z</updated>
+        <summary type="html"><![CDATA[Perceptual evaluation of footskate cleanup(Ludovic Hoyet and Carol O’Sullivan, 2011)
+
+3行要約
+
+本研究では、バーチャルキャラクターの歩行時に生じる足の滑り（footsliding）現...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DirectX11 Basic Programming vol2　HLSL Raytracing おまけ　三角形衝突判定]]></title>
+        <id>https://qiita.com/YKVKDX12/items/0764da4cc07861f72d8f</id>
+        <link href="https://qiita.com/YKVKDX12/items/0764da4cc07861f72d8f"/>
+        <updated>2026-12-11T22:07:29.000Z</updated>
+        <summary type="html"><![CDATA[三角形の交差判定?
+3DCGにおいて三角形のジオメトリは3Dモデル(特にゲーム)のポリゴンになるので大事なデータになる。
+レイトレーシングでも重要な要素になる。
+
+処理手順を簡単に記述
+Möller-Trumbore（メラー・トランボア）交差判定アルゴリズム を使...]]></summary>
+        <author>
+            <name>HLSLタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ASTCのブロック128bitの中身を覗く：BISEアルゴリズムと逆量子化の仕組み]]></title>
+        <id>https://zenn.dev/reality_tech/articles/4367e75992e9ef</id>
+        <link href="https://zenn.dev/reality_tech/articles/4367e75992e9ef"/>
+        <updated>2026-12-11T15:00:05.000Z</updated>
+        <summary type="html"><![CDATA[この記事は、REALITYアドベントカレンダー2026の12日目の記事です。 REALITYではテクスチャ圧縮フォーマットとして ASTC を主に利用しています。このASTCは「4x4 だと綺麗だけどサイズが大きい」「8x8 にすると軽くなる」といった運用面の感覚はあっても、実際に 128bit のブロックの中に何が入り、どうやって元の RGBA ピクセルに戻しているのか まで追ったことがある人は意外と少ないのではないでしょうか（筆者は全く知りませんでした）。 私自身、普段当たり前に使っている ASTC の中身が気になったのと、諸般の事情からソフトウェアデコーダーを実装しろという圧を受け...]]></summary>
+        <author>
+            <name>mits_sid</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Godot 4.8 がリリース！3Dの軌跡、シェーダーのノードグループ、UIの効果音などに対応]]></title>
         <id>https://cginterest.com/?p=72411</id>
@@ -5543,16 +5672,6 @@ Lanternのリポジトリには、games/hello_c/main.c というプログラム�
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[アニメーターKeith Sintay氏、Mayaによる背骨のポージングとアニメーションのワークショップ動画を公開 - ニュース]]></title>
-        <id>https://cgworld.jp/flashnews/01-202611-Maya-PoseAnim.html</id>
-        <link href="https://cgworld.jp/flashnews/01-202611-Maya-PoseAnim.html"/>
-        <updated>2026-11-12T23:04:30.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Adobe Animate 27.0 がリリース！約3年ぶりの新機能、2Dキャラを回転できるAI機能「ターンテーブル」を搭載]]></title>
         <id>https://cginterest.com/?p=67418</id>
         <link href="https://cginterest.com/2026/11/13/adobe-animate-27-0/"/>
@@ -5603,17 +5722,6 @@ Lanternのリポジトリには、games/hello_c/main.c というプログラム�
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Define What Must Stay: Scoping a Local 3D Scene Edit]]></title>
-        <id>https://zenn.dev/martina/articles/f9d660286c0b82</id>
-        <link href="https://zenn.dev/martina/articles/f9d660286c0b82"/>
-        <updated>2026-11-12T09:30:36.000Z</updated>
-        <summary type="html"><![CDATA[“Make the central landmark taller” leaves several decisions open. Should the upper section grow while the podium stays fixed? Can its footprint change? Should the surrounding roads and buildings remain untouched?
-For an existing scene, define the editable region and the limits of the change befor...]]></summary>
-        <author>
-            <name>Martina</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Photoshop 28.0 がリリース！照明を後から作り直す「リライト」、AI 編集の強さをスライダーで変える「生成リスタイル」、影や反射ごと消す「関連要素の削除」など]]></title>
         <id>https://cginterest.com/?p=67065</id>
         <link href="https://cginterest.com/2026/11/12/photoshop-28-0/"/>
@@ -5631,72 +5739,6 @@ For an existing scene, define the editable region and the limits of the change b
         <summary type="html"><![CDATA[2026年11月10日（現地時間） – Adobeは、Adobe MAX 2026 に合わせて、デスクトップ版Illustratorの最新アップデートとなる Illustrator 2027（バージョン 31 […]]]></summary>
         <author>
             <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Photoshop 28.0公開！撮影後に光源を追加できる「リライト」影・反射ごと消せる「削除ツール」など新機能が9項目追加]]></title>
-        <id>https://modelinghappy.com/?p=71478</id>
-        <link href="https://modelinghappy.com/archives/71478"/>
-        <updated>2026-11-12T03:04:45.000Z</updated>
-        <summary type="html"><![CDATA[2026 11月 Adobe Photoshopデスクトップ版の新機能  アドビが、デスクトップ版「Photoshop 28.0」の新機能を公開しました。撮影済みの画像に最大3つの光源を追加できる「リライト」や、不要な物
-The post Photoshop 28.0公開！撮影後に光源を追加できる「リライト」影・反射ごと消せる「削除ツール」など新機能が9項目追加 first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
-        <author>
-            <name>modelinghappy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[部屋ひとつをコードで建てる — キーフレーム歩行と影のある店内デモ]]></title>
-        <id>https://qiita.com/albertn/items/2b8bcccbbda512966ec5</id>
-        <link href="https://qiita.com/albertn/items/2b8bcccbbda512966ec5"/>
-        <updated>2026-11-12T02:55:53.000Z</updated>
-        <summary type="html"><![CDATA[1. はじめに — roomとは
-Lanternのリポジトリには、games/room/main.lua というプログラムがあります。先頭のコメントには、こう書かれています。
--- THE SHOP — ALBW-style interior demo (the targ...]]></summary>
-        <author>
-            <name>3DCGタグが付けられた新着記事 - Qiita</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SculptForge | ZBrushライクなUIが印象的！スカルプトからリトポロジー＆ペイント＆ベイク＆AIによるブラシ作成まで可能な多機能＆無料＆オープンソースの多機能3Dスカルプトソフト！]]></title>
-        <id>https://3dnchu.com/?p=1069494</id>
-        <link href="https://3dnchu.com/archives/sculptforge/"/>
-        <updated>2026-11-12T02:53:08.000Z</updated>
-        <summary type="html"><![CDATA[islandmed氏らが開発する、無料＆オープンソースの3Dスカルプトソフト「SculptForge」をご紹介！]]></summary>
-        <author>
-            <name>Ymt3D -3dnchu-</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[夕暮れの寺院を1画面に収める — LanternのAPIをひと通り使ったデモを動かしてみた]]></title>
-        <id>https://qiita.com/albertn/items/c5d34e34b28858f6d9c2</id>
-        <link href="https://qiita.com/albertn/items/c5d34e34b28858f6d9c2"/>
-        <updated>2026-11-12T02:47:26.000Z</updated>
-        <summary type="html"><![CDATA[1. はじめに — demoとは
-Lanternのリポジトリには、games/demo/main.lua というプログラムがあります。先頭のコメントには、こう書かれています。
--- lantern demo: monastery at dusk.
--- Exercises...]]></summary>
-        <author>
-            <name>3DCGタグが付けられた新着記事 - Qiita</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[mPainter 0.9 alpha | Blenderをベースにしたオープンソースの3Dテクスチャペイントソフト！早期アクセス公開！Win＆Mac＆Linux]]></title>
-        <id>https://3dnchu.com/?p=1069484</id>
-        <link href="https://3dnchu.com/archives/mpainter-0-9-alpha/"/>
-        <updated>2026-11-12T02:10:41.000Z</updated>
-        <summary type="html"><![CDATA[Mattias Lind氏（ @mattiaslind93 ）による、Blenderをベースにした3Dテクスチャペイントソフト「mPainter 0.9.0-alpha」が早期アクセス公開されています。レイヤーやマスクを使ったPBRテクスチャ制作に対応し、Blenderで作成したプロシージャルマテリアルを読み込んでペイントに利用できます。]]></summary>
-        <author>
-            <name>Ymt3D -3dnchu-</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[魚モデル ギャラリー | なちゃっと氏がゲーム用の魚3Dモデルを無料配布！商用利用＆改変＆再配布可能で新しい魚の制作手順も公開！]]></title>
-        <id>https://3dnchu.com/?p=1069449</id>
-        <link href="https://3dnchu.com/archives/fish-model-gallery-nachat/"/>
-        <updated>2026-11-12T01:16:38.000Z</updated>
-        <summary type="html"><![CDATA[なちゃっと氏（@nachat_dayo）が、ゲーム「ガチ釣りシミュレーターVR」用に制作した魚の3Dモデルを「魚モデル ギャラリー」で無料公開しています。]]></summary>
-        <author>
-            <name>Ymt3D -3dnchu-</name>
         </author>
     </entry>
 </feed>

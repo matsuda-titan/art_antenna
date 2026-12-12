@@ -12,6 +12,36 @@
       "siteUrl": "https://cgbox.jp",
       "articles": [
         {
+          "id": "https://cgbox.jp/?p=66157",
+          "author": "kasahara",
+          "description": "こんばんは！ 今回はアドオンの「Super Cut Pro」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Super Cut Pro 「Super Cut Pro」は、Blender標準のビデオシーケ […]",
+          "link": "https://cgbox.jp/2026/12/12/news-addon-super-cut-pro/",
+          "publishedOn": "2026-12-12T00:59:31.000Z",
+          "wordCount": 2092,
+          "title": "【アドオン紹介】Super Cut Pro – 動画編集からカラーグレーディング・音声調整・映像合成まで行えるBlenderアドオン！",
+          "enclosure": {
+            "url": "https://cgbox.jp/wp-content/uploads/2026/12/b2d17b0fcaa2ba2b7439f6df13621658.mp4",
+            "length": "0",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cgbox.jp/wp-content/uploads/2026/12/image_processing20261210-2-s47ios.jpeg"
+        },
+        {
+          "id": "https://cgbox.jp/?p=66153",
+          "author": "kasahara",
+          "description": "こんばんは！ 今回はアドオンの「SQR Smart Quad Ready」を紹介します。 こちらのリンクがアドオンの商品ページになります。 SQR Smart Quad Ready 「SQR Smart Quad Rea […]",
+          "link": "https://cgbox.jp/2026/12/12/news-addon-sqr-smart-quad-ready/",
+          "publishedOn": "2026-12-12T00:53:38.000Z",
+          "wordCount": 2089,
+          "title": "【アドオン紹介】SQR Smart Quad Ready – 複雑なメッシュをワンクリックで四角ポリゴンに変換できるBlenderアドオン！",
+          "enclosure": {
+            "url": "https://cgbox.jp/wp-content/uploads/2026/12/07b0be2ea24e7a038334ec047dc9cc33.mp4",
+            "length": "0",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cgbox.jp/wp-content/uploads/2026/12/image_processing20261129-2-o322cm.jpeg"
+        },
+        {
           "id": "https://cgbox.jp/?p=66143",
           "author": "kasahara",
           "description": "こんばんは！ 今回はアドオンの「Lithi」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Lithi 「Lithi」は、崖などの自然な地形素材をプロシージャルに生成できるBlenderアドオンです。8 […]",
@@ -419,6 +449,21 @@
       "feedUrl": "https://3dnchu.com/feed/",
       "siteUrl": "https://3dnchu.com",
       "articles": [
+        {
+          "id": "https://3dnchu.com/?p=1071005",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Rouan氏らが開発を進めている、Rust製の無料＆オープンソースのパラメトリック3D CADソフト「cadrs」のご紹介！独自のジオメトリカーネルを搭載し、3Dモデリングからアセンブリ、図面作成、電子基板設計、CNC加工まで幅広い機能を備えています。 cadrs cadrsは、Rustで開発された […]\n続きを読む",
+          "link": "https://3dnchu.com/archives/cadrs/",
+          "publishedOn": "2026-12-12T04:17:35.000Z",
+          "wordCount": 8250,
+          "title": "cadrs | Rust製の独自NURBS B-repカーネルを採用した無料＆オープンソースのパラメトリック3D CADソフト！AI操作＆日本語UIにも対応！Win＆Mac＆Linux＆Web",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/cadrs.webp",
+            "length": "421312",
+            "type": "image/jpg"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/cadrs.webp"
+        },
         {
           "id": "https://3dnchu.com/?p=1071008",
           "author": "Ymt3D -3dnchu-",
@@ -1108,51 +1153,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "https://3dnchu.com/wp-content/uploads/floaters-the-biggest-3d-modeling.jpg"
-        },
-        {
-          "id": "https://3dnchu.com/?p=1069494",
-          "author": "Ymt3D -3dnchu-",
-          "description": "islandmed氏らが開発する、無料＆オープンソースの3Dスカルプトソフト「SculptForge」をご紹介！",
-          "link": "https://3dnchu.com/archives/sculptforge/",
-          "publishedOn": "2026-11-12T02:53:08.000Z",
-          "wordCount": 7775,
-          "title": "SculptForge | ZBrushライクなUIが印象的！スカルプトからリトポロジー＆ペイント＆ベイク＆AIによるブラシ作成まで可能な多機能＆無料＆オープンソースの多機能3Dスカルプトソフト！",
-          "enclosure": {
-            "url": "https://3dnchu.com/wp-content/uploads/SculptForge.mp4",
-            "length": "332913",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://3dnchu.com/wp-content/uploads/SculptForge.webp"
-        },
-        {
-          "id": "https://3dnchu.com/?p=1069484",
-          "author": "Ymt3D -3dnchu-",
-          "description": "Mattias Lind氏（ @mattiaslind93 ）による、Blenderをベースにした3Dテクスチャペイントソフト「mPainter 0.9.0-alpha」が早期アクセス公開されています。レイヤーやマスクを使ったPBRテクスチャ制作に対応し、Blenderで作成したプロシージャルマテリアルを読み込んでペイントに利用できます。",
-          "link": "https://3dnchu.com/archives/mpainter-0-9-alpha/",
-          "publishedOn": "2026-11-12T02:10:41.000Z",
-          "wordCount": 7934,
-          "title": "mPainter 0.9 alpha | Blenderをベースにしたオープンソースの3Dテクスチャペイントソフト！早期アクセス公開！Win＆Mac＆Linux",
-          "enclosure": {
-            "url": "https://3dnchu.com/wp-content/uploads/mPainter-0.9-alpha.webp",
-            "length": "951224",
-            "type": "image/jpg"
-          },
-          "imageUrl": "https://3dnchu.com/wp-content/uploads/mPainter-0.9-alpha.webp"
-        },
-        {
-          "id": "https://3dnchu.com/?p=1069449",
-          "author": "Ymt3D -3dnchu-",
-          "description": "なちゃっと氏（@nachat_dayo）が、ゲーム「ガチ釣りシミュレーターVR」用に制作した魚の3Dモデルを「魚モデル ギャラリー」で無料公開しています。",
-          "link": "https://3dnchu.com/archives/fish-model-gallery-nachat/",
-          "publishedOn": "2026-11-12T01:16:38.000Z",
-          "wordCount": 7792,
-          "title": "魚モデル ギャラリー | なちゃっと氏がゲーム用の魚3Dモデルを無料配布！商用利用＆改変＆再配布可能で新しい魚の制作手順も公開！",
-          "enclosure": {
-            "url": "https://3dnchu.com/wp-content/uploads/fish-model-gallery-nachat.mp4",
-            "length": "3876395",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://3dnchu.com/wp-content/uploads/fish-model-gallery-nachat-fix.webp"
         }
       ]
     },
@@ -1980,16 +1980,6 @@
           "wordCount": 808,
           "title": "【Premiere 2026】Premiere上で動画生成AIを使用し、ビデオやサウンドを作成できる「生成メディアツール」 - 連載",
           "imageUrl": "https://cgworld.jp/regular/assets_c/2026/11/Tipsnote-photo-2026205-thumb-800x445-90691.png"
-        },
-        {
-          "id": "https://cgworld.jp/flashnews/01-202611-Maya-PoseAnim.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/flashnews/01-202611-Maya-PoseAnim.html",
-          "publishedOn": "2026-11-12T23:04:30.000Z",
-          "wordCount": 790,
-          "title": "アニメーターKeith Sintay氏、Mayaによる背骨のポージングとアニメーションのワークショップ動画を公開 - ニュース",
-          "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/11/Maya_PoseAnim-01-thumb-1920x1080-91148.jpg"
         }
       ]
     },
@@ -2718,16 +2708,6 @@
           "wordCount": 3098,
           "title": "Phone Camera Controller for Blender – スマホを動かしてBlenderのカメラを操作・録画できる無料アドオン",
           "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/11/20261115_Controller_for_Blender.jpg"
-        },
-        {
-          "id": "https://modelinghappy.com/?p=71478",
-          "author": "modelinghappy",
-          "description": "2026 11月 Adobe Photoshopデスクトップ版の新機能  アドビが、デスクトップ版「Photoshop 28.0」の新機能を公開しました。撮影済みの画像に最大3つの光源を追加できる「リライト」や、不要な物\nThe post Photoshop 28.0公開！撮影後に光源を追加できる「リライト」影・反射ごと消せる「削除ツール」など新機能が9項目追加 first appeared on 3DCG最新情報サイト MODELING HAPPY.",
-          "link": "https://modelinghappy.com/archives/71478",
-          "publishedOn": "2026-11-12T03:04:45.000Z",
-          "wordCount": 4522,
-          "title": "Photoshop 28.0公開！撮影後に光源を追加できる「リライト」影・反射ごと消せる「削除ツール」など新機能が9項目追加",
-          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/11/20261112_adobe_10.jpg"
         }
       ]
     },
@@ -2904,6 +2884,21 @@
       "siteUrl": "https://zenn.dev/topics/graphics",
       "articles": [
         {
+          "id": "https://zenn.dev/reality_tech/articles/4367e75992e9ef",
+          "author": "mits_sid",
+          "description": "この記事は、REALITYアドベントカレンダー2026の12日目の記事です。 REALITYではテクスチャ圧縮フォーマットとして ASTC を主に利用しています。このASTCは「4x4 だと綺麗だけどサイズが大きい」「8x8 にすると軽くなる」といった運用面の感覚はあっても、実際に 128bit のブロックの中に何が入り、どうやって元の RGBA ピクセルに戻しているのか まで追ったことがある人は意外と少ないのではないでしょうか（筆者は全く知りませんでした）。 私自身、普段当たり前に使っている ASTC の中身が気になったのと、諸般の事情からソフトウェアデコーダーを実装しろという圧を受け...",
+          "link": "https://zenn.dev/reality_tech/articles/4367e75992e9ef",
+          "publishedOn": "2026-12-11T15:00:05.000Z",
+          "wordCount": 6041,
+          "title": "ASTCのブロック128bitの中身を覗く：BISEアルゴリズムと逆量子化の仕組み",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--gyHGjyDL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ASTC%25E3%2581%25AE%25E3%2583%2596%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF128bit%25E3%2581%25AE%25E4%25B8%25AD%25E8%25BA%25AB%25E3%2582%2592%25E8%25A6%2597%25E3%2581%258F%25EF%25BC%259ABISE%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%25B4%25E3%2583%25AA%25E3%2582%25BA%25E3%2583%25A0%25E3%2581%25A8%25E9%2580%2586%25E9%2587%258F%25E5%25AD%2590%25E5%258C%2596%25E3%2581%25AE%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:mits_sid%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFjOWUxYjAxMmUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:REALITY%2520Tech%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ1M2E2MDUzMzYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--gyHGjyDL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ASTC%25E3%2581%25AE%25E3%2583%2596%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF128bit%25E3%2581%25AE%25E4%25B8%25AD%25E8%25BA%25AB%25E3%2582%2592%25E8%25A6%2597%25E3%2581%258F%25EF%25BC%259ABISE%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%25B4%25E3%2583%25AA%25E3%2582%25BA%25E3%2583%25A0%25E3%2581%25A8%25E9%2580%2586%25E9%2587%258F%25E5%25AD%2590%25E5%258C%2596%25E3%2581%25AE%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:mits_sid%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFjOWUxYjAxMmUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:REALITY%2520Tech%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ1M2E2MDUzMzYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
           "id": "https://zenn.dev/torifo/articles/aloft-webgpu-real-dem",
           "author": "zennrium",
           "description": "行ったことのない場所を空から眺めたくて3D地図を回していて「これ、上を飛べないの？」——外から眺める視点はいくらでもあるのに、カメラを地形の中に降ろして滑空する手段がない。フライトシミュレータは重いしインストールが要る。「ブラウザを開いて行き先を選んだら飛び始める」くらい軽い選択肢が見当たらなかった。 『なければ作る‼️』、で開発したプロダクトが「aloft」。富士山・グランドキャニオン・ヒマラヤ・桂林カルスト・ノルウェーのフィヨルドの5名所を、実際の標高データ（DEM）から起こした3D地形として描き、その上空を滑空できます。既定はオンレールのシネマ滑空で、Fキーを押すとハンググライダー...",
@@ -2983,6 +2978,36 @@
       "feedUrl": "https://zenn.dev/topics/3dcg/feed",
       "siteUrl": "https://zenn.dev/topics/3dcg",
       "articles": [
+        {
+          "id": "https://zenn.dev/dortus/articles/a1a1462a2d59f8",
+          "author": "Dortus",
+          "description": "3D プリントで手足が動くフィギュアを作るとき、いちばん知りたいのは「この関節はどこまで曲がるのか」です。曲げすぎると、首（ネック）が受け側の縁に当たって止まります。プリントしてから気づくと、やり直しに時間がかかります。 この記事では、Blender の Python（bpy）だけで、ボールジョイントが何度まで曲がるかをメッシュの形状から測る方法を紹介します。コードは私たちが作っている Blender アドオンの一部を簡略化したもので、計測結果は Blender 5.3.0 で実際に動かした値です。 Blender 4.2 以降 Python と bpy の基本がわかる方 メッシュはミリ...",
+          "link": "https://zenn.dev/dortus/articles/a1a1462a2d59f8",
+          "publishedOn": "2026-12-12T09:16:37.000Z",
+          "wordCount": 1512,
+          "title": "Blender (bpy) でボールジョイントの可動域を測る：BVH の衝突判定と二分探索",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--_N9ES8Vy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Blender%2520%2528bpy%2529%2520%25E3%2581%25A7%25E3%2583%259C%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%25B8%25E3%2583%25A7%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E5%258F%25AF%25E5%258B%2595%25E5%259F%259F%25E3%2582%2592%25E6%25B8%25AC%25E3%2582%258B%25EF%25BC%259ABVH%2520%25E3%2581%25AE%25E8%25A1%259D%25E7%25AA%2581%25E5%2588%25A4%25E5%25AE%259A%25E3%2581%25A8%25E4%25BA%258C%25E5%2588%2586%25E6%258E%25A2%25E7%25B4%25A2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Dortus%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkMwdUM2T1R6cUJKcVhLdWRJR1RYY3o2Si1vczBGUk0wY3BpV1kweUZEQTZ0QmJnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--_N9ES8Vy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Blender%2520%2528bpy%2529%2520%25E3%2581%25A7%25E3%2583%259C%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%25B8%25E3%2583%25A7%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E5%258F%25AF%25E5%258B%2595%25E5%259F%259F%25E3%2582%2592%25E6%25B8%25AC%25E3%2582%258B%25EF%25BC%259ABVH%2520%25E3%2581%25AE%25E8%25A1%259D%25E7%25AA%2581%25E5%2588%25A4%25E5%25AE%259A%25E3%2581%25A8%25E4%25BA%258C%25E5%2588%2586%25E6%258E%25A2%25E7%25B4%25A2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Dortus%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkMwdUM2T1R6cUJKcVhLdWRJR1RYY3o2Si1vczBGUk0wY3BpV1kweUZEQTZ0QmJnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
+          "id": "https://zenn.dev/eight_blog/articles/c678bec53f12a7",
+          "author": "eight",
+          "description": "Blender でデシメート（Decimate）モディファイアーを付けてポリゴン数を減らし、glb で書き出したのに、ファイルが軽くならない。調べると、Blender 5.3.0 の書き出しで「モディファイアーを適用」が初期設定でオフなのは glTF だけでした。FBX と OBJ はオンです。 画面上は減っているのに、glb の中には元の形がそのまま入ります。 約88万三角形（875,148）の頭にデシメート（束ねる・比率 0.05）を付け、適用せずにそのまま4通りで書き出しました。書き出したファイルは、Blender で読み込み直して三角形を数えています。Blender は --fa...",
+          "link": "https://zenn.dev/eight_blog/articles/c678bec53f12a7",
+          "publishedOn": "2026-12-12T01:09:43.000Z",
+          "wordCount": 652,
+          "title": "Blenderでデシメートしたのにglbが軽くならない──glTFだけ「モディファイアーを適用」が初期でオフ",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--_Mo5BEnx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Blender%25E3%2581%25A7%25E3%2583%2587%25E3%2582%25B7%25E3%2583%25A1%25E3%2583%25BC%25E3%2583%2588%25E3%2581%2597%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25ABglb%25E3%2581%258C%25E8%25BB%25BD%25E3%2581%258F%25E3%2581%25AA%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25E2%2594%2580%25E2%2594%2580glTF%25E3%2581%25A0%25E3%2581%2591%25E3%2580%258C%25E3%2583%25A2%25E3%2583%2587%25E3%2582%25A3%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2582%25A2%25E3%2583%25BC%25E3%2582%2592%25E9%2581%25A9%25E7%2594%25A8%25E3%2580%258D%25E3%2581%258C%25E5%2588%259D%25E6%259C%259F%25E3%2581%25A7%25E3%2582%25AA%25E3%2583%2595%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:eight%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFmN2E5ODkwNDQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--_Mo5BEnx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Blender%25E3%2581%25A7%25E3%2583%2587%25E3%2582%25B7%25E3%2583%25A1%25E3%2583%25BC%25E3%2583%2588%25E3%2581%2597%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25ABglb%25E3%2581%258C%25E8%25BB%25BD%25E3%2581%258F%25E3%2581%25AA%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25E2%2594%2580%25E2%2594%2580glTF%25E3%2581%25A0%25E3%2581%2591%25E3%2580%258C%25E3%2583%25A2%25E3%2583%2587%25E3%2582%25A3%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2582%25A2%25E3%2583%25BC%25E3%2582%2592%25E9%2581%25A9%25E7%2594%25A8%25E3%2580%258D%25E3%2581%258C%25E5%2588%259D%25E6%259C%259F%25E3%2581%25A7%25E3%2582%25AA%25E3%2583%2595%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:eight%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFmN2E5ODkwNDQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
         {
           "id": "https://zenn.dev/gelosoft/articles/85149922ce1cdd",
           "author": "Gelosoft",
@@ -3322,21 +3347,6 @@
             "type": "false"
           },
           "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--t0X1sPm7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:What%2520Can%2520You%2520Actually%2520Edit%2520in%2520a%2520Generated%25203D%2520Scene%253F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Martina%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3g5azBuQ3VWWTd6UEpldmJWdjRHZzcwWjNTT21hQW1uSjhoUkdWVmJMYUdJd2dnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-        },
-        {
-          "id": "https://zenn.dev/martina/articles/f9d660286c0b82",
-          "author": "Martina",
-          "description": "“Make the central landmark taller” leaves several decisions open. Should the upper section grow while the podium stays fixed? Can its footprint change? Should the surrounding roads and buildings remain untouched?\nFor an existing scene, define the editable region and the limits of the change befor...",
-          "link": "https://zenn.dev/martina/articles/f9d660286c0b82",
-          "publishedOn": "2026-11-12T09:30:36.000Z",
-          "wordCount": 2622,
-          "title": "Define What Must Stay: Scoping a Local 3D Scene Edit",
-          "enclosure": {
-            "url": "https://res.cloudinary.com/zenn/image/upload/s--IL2_3f5a--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Define%2520What%2520Must%2520Stay%253A%2520Scoping%2520a%2520Local%25203D%2520Scene%2520Edit%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Martina%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3g5azBuQ3VWWTd6UEpldmJWdjRHZzcwWjNTT21hQW1uSjhoUkdWVmJMYUdJd2dnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-            "length": "0",
-            "type": "false"
-          },
-          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--IL2_3f5a--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Define%2520What%2520Must%2520Stay%253A%2520Scoping%2520a%2520Local%25203D%2520Scene%2520Edit%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Martina%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3g5azBuQ3VWWTd6UEpldmJWdjRHZzcwWjNTT21hQW1uSjhoUkdWVmJMYUdJd2dnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
         }
       ]
     },
@@ -3438,6 +3448,16 @@
       "feedUrl": "https://qiita.com/tags/3dcg/feed",
       "siteUrl": "https://qiita.com",
       "articles": [
+        {
+          "id": "https://qiita.com/matumu20/items/8a4066d713ba1be6e4d5",
+          "author": null,
+          "description": "Perceptual evaluation of footskate cleanup(Ludovic Hoyet and Carol O’Sullivan, 2011)\n\n3行要約\n\n本研究では、バーチャルキャラクターの歩行時に生じる足の滑り（footsliding）現...",
+          "link": "https://qiita.com/matumu20/items/8a4066d713ba1be6e4d5",
+          "publishedOn": "2026-12-11T22:09:33.000Z",
+          "wordCount": 1078,
+          "title": "Perceptual evaluation of footskate cleanup(2011)",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyOTgxNjYwJTJGOTViNDExMjY5MmU5NDc5M2U2NTY5ODQ5MzdmM2I4ZjliMmE3MDc2YSUyRmxhcmdlLnBuZyUzRjE2Njg2MDM2MDk_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWE1ZTgxNGYzYWQ2OTFjZmM4MWVmYjBlODkwMzg4NjNk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8413ff53550e252f32b1e2767e3ec5f8?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UGVyY2VwdHVhbCUyMGV2YWx1YXRpb24lMjBvZiUyMGZvb3Rza2F0ZSUyMGNsZWFudXAlMjgyMDExJTI5JTIwJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NDUwNWVlNzhlOWI0Y2Q5NTk2MmIyM2QyY2M0ZDE5ODk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYXR1bXUyMCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTc0MTM1NTIzNDg4Mzg2ODg1NDRmM2M4MDU1OGMwZTI3&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=79d1e83e00cae571cdf32d072007c2cd"
+        },
         {
           "id": "https://qiita.com/matumu20/items/902c18c4cd38db329736",
           "author": null,
@@ -3787,26 +3807,6 @@
           "wordCount": 1612,
           "title": "Cだけで回す立方体 — LanternのC APIを32行で確かめてみた",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTE0MDIzJTJGYjM3MTJjMWQ2ZDczMzI2YWRhMDhkMTEyZWJjZGI3NWIzZTdmMjdjNyUyRmxhcmdlLnBuZyUzRjE3OTE4NTk2NzQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTc3MTdiN2VhZWFhZDhkMzkyNGMxM2IwOTc3ZDE2Y2E5%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D17cecb816563f94327324273c234ced9?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QyVFMyU4MSVBMCVFMyU4MSU5MSVFMyU4MSVBNyVFNSU5QiU5RSVFMyU4MSU5OSVFNyVBQiU4QiVFNiU5NiVCOSVFNCVCRCU5MyUyMCVFMiU4MCU5NCUyMExhbnRlcm4lRTMlODElQUVDJTIwQVBJJUUzJTgyJTkyMzIlRTglQTElOEMlRTMlODElQTclRTclQTIlQkElRTMlODElOEIlRTMlODIlODElRTMlODElQTYlRTMlODElQkYlRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1jOTU2MTE1OTZmZTg4MGMyNDE0YjllZTM3NGI1ZGFkZA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhbGJlcnRuJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NTU2ZjFmOGQ1MDcxYWY0MWMyMzAxYWZlNTc3MzM1Nzc&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a3a1e020e4159bb2d6422e196d16a275"
-        },
-        {
-          "id": "https://qiita.com/albertn/items/2b8bcccbbda512966ec5",
-          "author": null,
-          "description": "1. はじめに — roomとは\nLanternのリポジトリには、games/room/main.lua というプログラムがあります。先頭のコメントには、こう書かれています。\n-- THE SHOP — ALBW-style interior demo (the targ...",
-          "link": "https://qiita.com/albertn/items/2b8bcccbbda512966ec5",
-          "publishedOn": "2026-11-12T02:55:53.000Z",
-          "wordCount": 1695,
-          "title": "部屋ひとつをコードで建てる — キーフレーム歩行と影のある店内デモ",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTE0MDIzJTJGYjM3MTJjMWQ2ZDczMzI2YWRhMDhkMTEyZWJjZGI3NWIzZTdmMjdjNyUyRmxhcmdlLnBuZyUzRjE3OTE4NTk2NzQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTc3MTdiN2VhZWFhZDhkMzkyNGMxM2IwOTc3ZDE2Y2E5%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D17cecb816563f94327324273c234ced9?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU5JTgzJUE4JUU1JUIxJThCJUUzJTgxJUIyJUUzJTgxJUE4JUUzJTgxJUE0JUUzJTgyJTkyJUUzJTgyJUIzJUUzJTgzJUJDJUUzJTgzJTg5JUUzJTgxJUE3JUU1JUJCJUJBJUUzJTgxJUE2JUUzJTgyJThCJTIwJUUyJTgwJTk0JTIwJUUzJTgyJUFEJUUzJTgzJUJDJUUzJTgzJTk1JUUzJTgzJUFDJUUzJTgzJUJDJUUzJTgzJUEwJUU2JUFEJUE5JUU4JUExJThDJUUzJTgxJUE4JUU1JUJEJUIxJUUzJTgxJUFFJUUzJTgxJTgyJUUzJTgyJThCJUU1JUJBJTk3JUU1JTg2JTg1JUUzJTgzJTg3JUUzJTgzJUEyJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NjVkYjcyMTM4ZjRkMjFhMGE1ZTAwY2JmMzdjNDMyOTA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhbGJlcnRuJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NTU2ZjFmOGQ1MDcxYWY0MWMyMzAxYWZlNTc3MzM1Nzc&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=eb8f7bf5ef9746a426fa8fb508076dfe"
-        },
-        {
-          "id": "https://qiita.com/albertn/items/c5d34e34b28858f6d9c2",
-          "author": null,
-          "description": "1. はじめに — demoとは\nLanternのリポジトリには、games/demo/main.lua というプログラムがあります。先頭のコメントには、こう書かれています。\n-- lantern demo: monastery at dusk.\n-- Exercises...",
-          "link": "https://qiita.com/albertn/items/c5d34e34b28858f6d9c2",
-          "publishedOn": "2026-11-12T02:47:26.000Z",
-          "wordCount": 1720,
-          "title": "夕暮れの寺院を1画面に収める — LanternのAPIをひと通り使ったデモを動かしてみた",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTE0MDIzJTJGYjM3MTJjMWQ2ZDczMzI2YWRhMDhkMTEyZWJjZGI3NWIzZTdmMjdjNyUyRmxhcmdlLnBuZyUzRjE3OTE4NTk2NzQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTc3MTdiN2VhZWFhZDhkMzkyNGMxM2IwOTc3ZDE2Y2E5%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D17cecb816563f94327324273c234ced9?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JUE0JTk1JUU2JTlBJUFFJUUzJTgyJThDJUUzJTgxJUFFJUU1JUFGJUJBJUU5JTk5JUEyJUUzJTgyJTkyMSVFNyU5NCVCQiVFOSU5RCVBMiVFMyU4MSVBQiVFNSU4RiU4RSVFMyU4MiU4MSVFMyU4MiU4QiUyMCVFMiU4MCU5NCUyMExhbnRlcm4lRTMlODElQUVBUEklRTMlODIlOTIlRTMlODElQjIlRTMlODElQTglRTklODAlOUElRTMlODIlOEElRTQlQkQlQkYlRTMlODElQTMlRTMlODElOUYlRTMlODMlODclRTMlODMlQTIlRTMlODIlOTIlRTUlOEIlOTUlRTMlODElOEIlRTMlODElOTclRTMlODElQTYlRTMlODElQkYlRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1hNTgyYjg1ZDBkNjRkZTlhYTdmNzZkMTk2ZDE5NTNjNQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhbGJlcnRuJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NTU2ZjFmOGQ1MDcxYWY0MWMyMzAxYWZlNTc3MzM1Nzc&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=9d02fbe47cbfa34b9e8a752392759eb4"
         }
       ]
     },
@@ -4045,6 +4045,16 @@
       "siteUrl": "https://qiita.com",
       "articles": [
         {
+          "id": "https://qiita.com/YKVKDX12/items/0764da4cc07861f72d8f",
+          "author": null,
+          "description": "三角形の交差判定?\n3DCGにおいて三角形のジオメトリは3Dモデル(特にゲーム)のポリゴンになるので大事なデータになる。\nレイトレーシングでも重要な要素になる。\n\n処理手順を簡単に記述\nMöller-Trumbore（メラー・トランボア）交差判定アルゴリズム を使...",
+          "link": "https://qiita.com/YKVKDX12/items/0764da4cc07861f72d8f",
+          "publishedOn": "2026-12-11T22:07:29.000Z",
+          "wordCount": 1445,
+          "title": "DirectX11 Basic Programming vol2　HLSL Raytracing おまけ　三角形衝突判定",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnBicy50d2ltZy5jb20lMkZwcm9maWxlX2ltYWdlcyUyRjk1NjUzNTU5Mzc3NjgyNDMyMSUyRjZKUkVNZ1BpX25vcm1hbC5qcGc_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTFlNGQwMTBjYTFkZTU5OWNmNzdmZDVhYTI3NjMwM2I0%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd90b7b64e0a4cfd558b8f5cd0390b2dd?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9RGlyZWN0WDExJTIwQmFzaWMlMjBQcm9ncmFtbWluZyUyMHZvbDIlRTMlODAlODBITFNMJTIwUmF5dHJhY2luZyUyMCVFMyU4MSU4QSVFMyU4MSVCRSVFMyU4MSU5MSVFMyU4MCU4MCVFNCVCOCU4OSVFOCVBNyU5MiVFNSVCRCVBMiVFOCVBMSU5RCVFNyVBQSU4MSVFNSU4OCVBNCVFNSVBRSU5QSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTQyMDMyNGJiZmQ1MDJlMDEzZWEzNGUwMDQ4MjljMjg0&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBZS1ZLRFgxMiZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTM3YTI4NjhjM2YxZDI2MGQ5ZjQzYmI0MDc2NzkzMzRk&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=0c161eed6df721e7338874417eb038a5"
+        },
+        {
           "id": "https://qiita.com/YKVKDX12/items/14bd5013625e86326bee",
           "author": null,
           "description": "注意\nhttps://qiita.com/YKVKDX12/private/962334204d010f442464\nこの記事を読んでいることが前提です\nあるいはこの記事を読んでから↑を読むことが前提です。\n\nこのシェーダーにおけるゴール:最終的な戻り値\nreturn d...",
@@ -4102,6 +4112,26 @@
       "siteUrl": "https://qiita.com",
       "articles": [
         {
+          "id": "https://qiita.com/ajinori256/items/a9f454db2f56b21072db",
+          "author": null,
+          "description": "概要\nシェーダー（GLSL）を書くときによく使う処理や、面白い質感になる書き方の個人用メモです。\n基本的にShadertoyのフォーマットで書いています。随時更新します。\n\nポストプロセス、着色系\n\nmix と smoothstep を使った多段階のグラデーション\n\nc...",
+          "link": "https://qiita.com/ajinori256/items/a9f454db2f56b21072db",
+          "publishedOn": "2026-12-12T12:16:14.000Z",
+          "wordCount": 1791,
+          "title": "GLSLの個人的Tips",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jTFhmTHp3NmFPY3ZHbnN4TmsydGY5bGtmSUxnMDFjOGdlVHoyNjVrMjFLRGtMRnhEWXYlM0RzOTYtYz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MTQwMDRhYmM0N2RkOTViODAxNmIwYWI4MjQ3YTZkMGM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D92fe528f2f7fde0437504dfd4e263331?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9R0xTTCVFMyU4MSVBRSVFNSU4MCU4QiVFNCVCQSVCQSVFNyU5QSU4NFRpcHMmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0zZWMzYTc4MzdiODc4ZDY3NjExYWQwODBmMTVmYzA1MA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhamlub3JpMjU2JnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZGRmNzgxNjAxZGM0N2NkNzAwOTdmMGNhOGZhMWFjOTU&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=200e262a3fe86de2bc776404f4053e82"
+        },
+        {
+          "id": "https://qiita.com/unz47/items/ccb886b3df5df6abac34",
+          "author": null,
+          "description": "この記事は グラフィックス全般 Advent Calendar 2026 の 12 日目の記事です。\nGLSL のフラグメントシェーダーを書いて展示するサイト shaders.art に、シェーダーを 0 から学べる全 30 回の講座を載せています。どの回も、ページの中に書...",
+          "link": "https://qiita.com/unz47/items/ccb886b3df5df6abac34",
+          "publishedOn": "2026-12-11T22:11:23.000Z",
+          "wordCount": 3630,
+          "title": "全 30 回のシェーダー講座を、TypeScript のデータとテストで組み立てた話",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjEzMDYzMzM1NiUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz00NTNmMGEzOGIwOWVkYzg5MDU0MzIyYjU3NzJjOTYwZg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D23cdfc94970b1c9ea3bde7d164f71cc7?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JTIwJUU1JTg1JUE4JTIwMzAlMjAlRTUlOUIlOUUlRTMlODElQUUlRTMlODIlQjclRTMlODIlQTclRTMlODMlQkMlRTMlODMlODAlRTMlODMlQkMlRTglQUMlOUIlRTUlQkElQTclRTMlODIlOTIlRTMlODAlODFUeXBlU2NyaXB0JTIwJUUzJTgxJUFFJUUzJTgzJTg3JUUzJTgzJUJDJUUzJTgyJUJGJUUzJTgxJUE4JUUzJTgzJTg2JUUzJTgyJUI5JUUzJTgzJTg4JUUzJTgxJUE3JUU3JUI1JTg0JUUzJTgxJUJGJUU3JUFCJThCJUUzJTgxJUE2JUUzJTgxJTlGJUU4JUE5JUIxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MTg1Zjc3MjM3NzczNmIzNDg3MTM3ZGFmOGVkY2EyYWI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB1bno0NyZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTk3ZWY0MGEyZTliMmU3ZTQ2ZDgxOWRlMzRjMzZkYzM3&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=6e0e1642a76872eba302f7934a3b41b4"
+        },
+        {
           "id": "https://qiita.com/hisaakinagase/items/76f97c3739cf434af29e",
           "author": null,
           "description": "この記事は 博報堂テクノロジーズ Advent Calendar 2026 4日目の記事です。\n\nはじめに\n博報堂テクノロジーズの長瀬です。\n普段は広告メディア領域のPdM／PMとデータエンジニアリングの仕事をしている傍ら、プライベートではメディアアート作品制作や...",
@@ -4154,6 +4184,21 @@
       "feedUrl": "https://zenn.dev/topics/glsl/feed",
       "siteUrl": "https://zenn.dev/topics/glsl",
       "articles": [
+        {
+          "id": "https://zenn.dev/hiro_ghap1/articles/webgl-shader-background-studio",
+          "author": "HASEGAWA Yoshihiro",
+          "description": "この記事は「一人Z Advent Calendar 2026」の11日目の記事です。 WebGLで描画範囲全体を覆う2つの三角形を描き、フラグメントシェーダーで画素ごとに色を計算すると、外部ライブラリーなしで動く背景の模様を描けます。 背景だけをWebGLで描き、見出しやボタンは通常のHTMLで上に重ねます。 この記事では、デモの模様のひとつ「光の筋」を例に、画素の座標と時間の値から色を決める方法を説明します。 デモは WebGL Shader Background Studio でご確認ください。次の操作を試せます。 オーロラ・流体・液体金属・光の筋・プラズマ・干渉模様・光のリング・等...",
+          "link": "https://zenn.dev/hiro_ghap1/articles/webgl-shader-background-studio",
+          "publishedOn": "2026-12-12T05:27:52.000Z",
+          "wordCount": 4375,
+          "title": "WebGLのフラグメントシェーダーで、画素ごとに色を計算して動く背景を描く",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--fXUL5Dee--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:WebGL%25E3%2581%25AE%25E3%2583%2595%25E3%2583%25A9%25E3%2582%25B0%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2581%25A7%25E3%2580%2581%25E7%2594%25BB%25E7%25B4%25A0%25E3%2581%2594%25E3%2581%25A8%25E3%2581%25AB%25E8%2589%25B2%25E3%2582%2592%25E8%25A8%2588%25E7%25AE%2597%25E3%2581%2597%25E3%2581%25A6%25E5%258B%2595%25E3%2581%258F%25E8%2583%258C%25E6%2599%25AF%25E3%2582%2592%25E6%258F%258F%25E3%2581%258F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:HASEGAWA%2520Yoshihiro%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRhYTliZjU3ZGUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--fXUL5Dee--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:WebGL%25E3%2581%25AE%25E3%2583%2595%25E3%2583%25A9%25E3%2582%25B0%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2581%25A7%25E3%2580%2581%25E7%2594%25BB%25E7%25B4%25A0%25E3%2581%2594%25E3%2581%25A8%25E3%2581%25AB%25E8%2589%25B2%25E3%2582%2592%25E8%25A8%2588%25E7%25AE%2597%25E3%2581%2597%25E3%2581%25A6%25E5%258B%2595%25E3%2581%258F%25E8%2583%258C%25E6%2599%25AF%25E3%2582%2592%25E6%258F%258F%25E3%2581%258F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:HASEGAWA%2520Yoshihiro%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRhYTliZjU3ZGUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
         {
           "id": "https://zenn.dev/wwwave/articles/a284abfb94f2c9",
           "author": "ささみ",

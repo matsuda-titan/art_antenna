@@ -2,10 +2,180 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-14T02:53:05.011Z</updated>
+    <updated>2026-12-14T18:09:40.957Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[【Houdini】UE5でMLDeformerを使ってみよう]]></title>
+        <id>https://3d.crdg.jp/tech/?p=7459</id>
+        <link href="https://3d.crdg.jp/tech/archives/7459"/>
+        <updated>2026-12-14T15:00:21.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Houdini Advent Calendar 2026 15日目の記事です こんにちは、 C&R Creative Studi […]
+続きを読む
+投稿 【Houdini】UE5でMLDeformerを使ってみよう は TECH-COYOTE｜C&R Creative Studios に最初に表示されました。]]></summary>
+        <author>
+            <name>tanaka rika</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【Substance Painter】IDマップを使用したテクスチャ制作]]></title>
+        <id>https://3d.crdg.jp/env/?p=10991</id>
+        <link href="https://3d.crdg.jp/env/2026/12/14/10991/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=%25e3%2580%2590substance-painter%25e3%2580%2591id%25e3%2583%259e%25e3%2583%2583%25e3%2583%2597%25e3%2582%2592%25e4%25bd%25bf%25e7%2594%25a8%25e3%2581%2597%25e3%2581%259f%25e3%2583%2586%25e3%2582%25af%25e3%2582%25b9%25e3%2583%2581%25e3%2583%25a3%25e5%2588%25b6%25e4%25bd%259c"/>
+        <updated>2026-12-14T14:57:34.000Z</updated>
+        <summary type="html"><![CDATA[今回は、IDマップを活用したテクスチャ制作についてご紹介します。木の板が複数並んでいる床や橋などを制作する際に、使用する手法です。 ローモデルは、シン […]
+続きを読む
+投稿 【Substance Painter】IDマップを使用したテクスチャ制作 は エンホリ - ENVIRONMENT HOLIC｜C&R Creative Studios に最初に表示されました。]]></summary>
+        <author>
+            <name>Kosei.Hatanaka</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blenderゼロ・Three.jsゼロ・わずか0.78MB！Mac＆ブラウザで18桁の宇宙を旅する『ANTIGRAVITY COSMOS』（重力レンズ・ブラックホール＆反重力モード）をNano Banana 3 × 純WebGL2で作った]]></title>
+        <id>https://qiita.com/Pulsar-K/items/a72333f0a1cccc588453</id>
+        <link href="https://qiita.com/Pulsar-K/items/a72333f0a1cccc588453"/>
+        <updated>2026-12-14T13:36:09.000Z</updated>
+        <summary type="html"><![CDATA[本記事は Gemini & Antigravity Advent Calendar 2026 シリーズの作品＆技術解剖レポートです！（ゼロショット音源分離＆視覚耳コピラボ・3D懐中電灯ホラー『実地デバッグ記録』 に続く、「Nano Banana 3 × 完全依存ゼロ W...]]></summary>
+        <author>
+            <name>GLSLタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WebGLのフラグメントシェーダーで、2枚の写真を進行度に合わせて混ぜて切り替える]]></title>
+        <id>https://zenn.dev/hiro_ghap1/articles/webgl-image-transition-studio</id>
+        <link href="https://zenn.dev/hiro_ghap1/articles/webgl-image-transition-studio"/>
+        <updated>2026-12-14T13:08:46.000Z</updated>
+        <summary type="html"><![CDATA[この記事は「一人Z Advent Calendar 2026」の14日目の記事です。 WebGLでは、2枚の写真をテクスチャとして読み込み、フラグメントシェーダーで画素ごとに2枚の色を混ぜると、写真が切り替わる途中の画面を自由な形で描けます。 JavaScriptから切り替えの進み具合（進行度）を0〜1の値で渡して毎フレーム描き直すと、写真が溶けたりモザイクになったりしながら入れ替わります。 この記事では、テクスチャと進行度の渡し方、object-fit: cover と同じ範囲を切り出す計算、効果ごとの式の例を、デモのコードをもとに説明します。 デモは WebGL Image Tran...]]></summary>
+        <author>
+            <name>HASEGAWA Yoshihiro</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Easy VFX – After Effectsで描いたマスクに沿ってアニメ調の炎や水、煙を3Dカメラで動かせるプラグイン]]></title>
+        <id>https://modelinghappy.com/?p=72543</id>
+        <link href="https://modelinghappy.com/archives/72543"/>
+        <updated>2026-12-14T12:23:34.000Z</updated>
+        <summary type="html"><![CDATA[Easy VFX AER Studiosから、After Effectsでアニメ調の炎や水、煙のアニメーションを3Dカメラで作成出来るプラグイン「Easy VFX」が販売されています。 使い方はレイヤーにEasy VFX
+The post Easy VFX – After Effectsで描いたマスクに沿ってアニメ調の炎や水、煙を3Dカメラで動かせるプラグイン first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT6.2 Solが描いた夕暮れの湖をGPT6.3 Astraで作り直すと、波と桟橋はどう変わるか]]></title>
+        <id>https://qiita.com/kotetsu_yama/items/63f3c9816f476fd72b59</id>
+        <link href="https://qiita.com/kotetsu_yama/items/63f3c9816f476fd72b59"/>
+        <updated>2026-12-14T11:50:36.000Z</updated>
+        <summary type="html"><![CDATA[1. まずは12秒の動画を見比べてください
+GPT6.2 Solで作った湖畔のCGを、GPT6.3 Astraに作り直してもらいました。画面の左に夕日、右手前から湖に向かって木の桟橋。構図はよく似ていますが、6秒あたりで動画を止めて、夕日の真下から画面の下端まで目で追って...]]></summary>
+        <author>
+            <name>CGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【自作ダッシュボードアプリ】Electron と WebGL で作る シェーダー背景機能]]></title>
+        <id>https://qiita.com/Sora339/items/a17086dfc27f31695a54</id>
+        <link href="https://qiita.com/Sora339/items/a17086dfc27f31695a54"/>
+        <updated>2026-12-14T11:19:40.000Z</updated>
+        <summary type="html"><![CDATA[この記事は、サイバーエージェント27卒内定者 Advent Calendarの14日目の記事です。
+4日目は、横長のサブモニターに時計や予定を表示する Windows 用ダッシュボードアプリ「SoraBoard」を紹介しました。前回の記事
+今回はそのSoraBoardに、画...]]></summary>
+        <author>
+            <name>Shaderタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blender 5.3「Material Lightingノード」の使い方と今後の予定！ライトごとに陰影をスタイライズ]]></title>
+        <id>https://cginterest.com/?p=72536</id>
+        <link href="https://cginterest.com/2026/12/14/blender-material-lighting-nodes/"/>
+        <updated>2026-12-14T11:06:47.000Z</updated>
+        <summary type="html"><![CDATA[Blender 5.3のEEVEEで使える「Material Lightingノード」について、2026年12月11日（現地時間）に公式の開発者ブログでMiguel Pozo Cantón氏が公開した解説をもとに、ノード […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[はじめてのAI活用：Houdiniのノードを読んでもらう]]></title>
+        <id>https://note.com/thesaurus/n/n62581462d8d4</id>
+        <link href="https://note.com/thesaurus/n/n62581462d8d4"/>
+        <updated>2026-12-14T10:16:25.000Z</updated>
+        <summary type="html"><![CDATA[AIを自分の理解を増やすために使ってみる
+HoudiniでAIを使うというと、VEXを書いてもらったり、ノードを組んでもらったりする使い方を思い浮かべるかもしれません。
+続きをみる]]></summary>
+        <author>
+            <name>#Houdiniタグ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Unity HLSL ハッシュとノイズの関数集 — コピペ用にまとめた自分用備忘録]]></title>
+        <id>https://qiita.com/YYYGame/items/7333b2857bf0024a972e</id>
+        <link href="https://qiita.com/YYYGame/items/7333b2857bf0024a972e"/>
+        <updated>2026-12-14T08:25:51.000Z</updated>
+        <summary type="html"><![CDATA[Unity HLSL ハッシュとノイズの関数集 — コピペ用にまとめた自分用備忘録
+自分用の備忘録として書いたものですが、同じところで詰まっている人がいたら、よかったら見ていってください。対応環境：Unity 6000.3.13f1、URP 17.3.0。
+シェーダーを書...]]></summary>
+        <author>
+            <name>Shaderタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Unity HLSL ハッシュとノイズの関数集 — コピペ用にまとめた自分用備忘録]]></title>
+        <id>https://qiita.com/YYYGame/items/7333b2857bf0024a972e</id>
+        <link href="https://qiita.com/YYYGame/items/7333b2857bf0024a972e"/>
+        <updated>2026-12-14T08:25:51.000Z</updated>
+        <summary type="html"><![CDATA[Unity HLSL ハッシュとノイズの関数集 — コピペ用にまとめた自分用備忘録
+自分用の備忘録として書いたものですが、同じところで詰まっている人がいたら、よかったら見ていってください。対応環境：Unity 6000.3.13f1、URP 17.3.0。
+シェーダーを書...]]></summary>
+        <author>
+            <name>HLSLタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIにBlenderを操作させてデフォルメキャラを作った]]></title>
+        <id>https://qiita.com/hananana/items/4ffe8b7989d883be8c7a</id>
+        <link href="https://qiita.com/hananana/items/4ffe8b7989d883be8c7a"/>
+        <updated>2026-12-14T08:07:10.000Z</updated>
+        <summary type="html"><![CDATA[※本記事はAstra6.2の時代に行いました。6.3だともっと良いものになっていると思います。
+
+はじめに
+だらだらXを眺めていたら、面白い投稿を見つけました。
+
+エンジニアとして働いていると座席の隣でアーティストの方が
+ゼロからココロの中にしかいないものを具現化するの...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【事前申込受付中】「CGWORLD 2026 CREATIVE CONFERENCE」の人気セッションを期間限定で無料配信－『ホロライブドリームス』の3D体験へのこだわりを紹介！  - ニュース]]></title>
+        <id>https://cgworld.jp/flashnews/02-2612-cgworld2026cc-archive.html</id>
+        <link href="https://cgworld.jp/flashnews/02-2612-cgworld2026cc-archive.html"/>
+        <updated>2026-12-14T06:30:11.000Z</updated>
+        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
+        <author>
+            <name>CGWORLD</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[動画からワンクリックでカメラ軌跡と3Dメッシュを生成！Blender向けトラッキングアドオン「TACT」がリリース]]></title>
+        <id>https://cginterest.com/?p=72628</id>
+        <link href="https://cginterest.com/2026/12/14/tact-camera-tracking/"/>
+        <updated>2026-12-14T05:40:21.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月11日（現地時間）- Blender向けアドオン「Simply Tear」「MotionGen」などを手がけるTAngraFXは、Blender向けトラッキングアドオン「TACT（TAngra Adapt […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SIGGRAPH Asia 2026 受賞まとめ：最優秀論文にNanoVDB・流体・髪復元など]]></title>
+        <id>https://cginterest.com/?p=72642</id>
+        <link href="https://cginterest.com/2026/12/14/siggraph-asia-2026-awards/"/>
+        <updated>2026-12-14T05:22:30.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月1日から4日まで、マレーシア・クアラルンプールで開催されたCGとインタラクティブ技術の国際会議「SIGGRAPH Asia 2026」で、技術論文（Technical Papers）の最優秀論文賞をはじめ […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[マウスコンピューター、12/10（木）にLive2D公認のクリエイター向けPCを発売。3グレード、計4モデルを展開 - ニュース]]></title>
         <id>https://cgworld.jp/flashnews/1210live2dpc34.html</id>
@@ -5761,52 +5931,6 @@ The post Pre-Selection Highlight – Blenderでクリック前に選択候補が
 The post Phone Camera Controller for Blender – スマホを動かしてBlenderのカメラを操作・録画できる無料アドオン first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
         <author>
             <name>modelinghappy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Talk風Live翻訳 1.0 | PCの英語音声をやさしい日本語のチャットに！動画やゲームにも使える無料のローカル翻訳アプリ！無料公開！]]></title>
-        <id>https://3dnchu.com/?p=1069517</id>
-        <link href="https://3dnchu.com/archives/talk-style-live-translation/"/>
-        <updated>2026-11-15T03:35:35.000Z</updated>
-        <summary type="html"><![CDATA[エンジニア上がりの元ゲーム会社ディレクターStudioYebisu氏（ @studio_yebisu ）が、PCで再生中の英語音声を日本語に翻訳するWindows向けアプリ「Talk風Live翻訳 1.0.0」を公開しました。]]></summary>
-        <author>
-            <name>Ymt3D -3dnchu-</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[どこまで寄っても底に着かない架空の地図を WebGL で作った（Day 14）]]></title>
-        <id>https://zenn.dev/floris0807/articles/c84765e82c530f</id>
-        <link href="https://zenn.dev/floris0807/articles/c84765e82c530f"/>
-        <updated>2026-11-15T01:02:35.000Z</updated>
-        <summary type="html"><![CDATA[「砂の地図（Tabula Arenae）」は、どこまで寄っても底に着かない架空の銅版画ふうの地図です。ボルヘスの短編「砂の本」（最初の頁も最後の頁も無い本）にちなみました。
-
-
-公開 URL：https://floris0807.github.io/30daymapchallenge-2026/day14-borgesian/
-
-コード：https://github.com/floris0807/30daymapchallenge-2026
-
-
-動く様子は公開ページで見られます。25秒で32倍寄ると、地形・地名・方位盤が最初の絵と画素単位で一致します。縮尺の数字と頁番号だけは進み続け、単...]]></summary>
-        <author>
-            <name>あぜ</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[どこまで寄っても底に着かない架空の地図を WebGL で作った（Day 14）]]></title>
-        <id>https://zenn.dev/floris0807/articles/c84765e82c530f</id>
-        <link href="https://zenn.dev/floris0807/articles/c84765e82c530f"/>
-        <updated>2026-11-15T01:02:35.000Z</updated>
-        <summary type="html"><![CDATA[「砂の地図（Tabula Arenae）」は、どこまで寄っても底に着かない架空の銅版画ふうの地図です。ボルヘスの短編「砂の本」（最初の頁も最後の頁も無い本）にちなみました。
-
-
-公開 URL：https://floris0807.github.io/30daymapchallenge-2026/day14-borgesian/
-
-コード：https://github.com/floris0807/30daymapchallenge-2026
-
-
-動く様子は公開ページで見られます。25秒で32倍寄ると、地形・地名・方位盤が最初の絵と画素単位で一致します。縮尺の数字と頁番号だけは進み続け、単...]]></summary>
-        <author>
-            <name>あぜ</name>
         </author>
     </entry>
 </feed>

@@ -2,10 +2,263 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-15T17:34:23.313Z</updated>
+    <updated>2026-12-16T10:32:44.856Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ゲーム背景の量産で、街マップを1ルートずつ分割した理由――ライトマップと昼夜差分の問題]]></title>
+        <id>https://zenn.dev/gamebackground/articles/6eaee14359b0bc</id>
+        <link href="https://zenn.dev/gamebackground/articles/6eaee14359b0bc"/>
+        <updated>2026-12-16T10:00:05.000Z</updated>
+        <summary type="html"><![CDATA[ゲームの背景を大量に制作する場合、作業手順を統一し、できるだけ効率よく量産できる仕組みを作ることが重要です。 しかし、同じルールで制作していても、ロケーションによって作業量やデータの重さは大きく変わります。 以前、スマートフォン向けゲームで155マップを量産した際、特に苦労したのが装飾の多い街マップでした。 当初は複数ルートを1つのマップにまとめて制作していましたが、最終的には1ルートずつ分割することになりました。 今回は、その理由と、実際に行った対応について紹介します。 ※本記事は、10年ほど前に携わったスマートフォン向けゲーム開発での事例をもとにしています。 当時と現在では、Unit...]]></summary>
+        <author>
+            <name>ゲームの背景屋さん</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【期間限定無料】2026年12月29日までの FAB 無料コンテンツをチェック！]]></title>
+        <id>https://cginterest.com/?p=72862</id>
+        <link href="https://cginterest.com/2026/12/16/fab-free-2026-12-29/"/>
+        <updated>2026-12-16T06:42:26.000Z</updated>
+        <summary type="html"><![CDATA[期間限定で無料となっているEpicのマーケットプレイスFABの無料コンテンツの紹介です。 Epic Games の統合マーケットプレイスFABでは、クリエイターとのパートナーシップによって、2週間ごとに選ばれたコンテンツ […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RTX Spark 搭載の ASUS ProArt P16 / P14に約50万円の24GBモデル]]></title>
+        <id>https://cginterest.com/?p=72871</id>
+        <link href="https://cginterest.com/2026/12/16/asus-proart-p16-p14-24gb/"/>
+        <updated>2026-12-16T06:31:52.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月16日 – ASUS JAPANは、NVIDIA RTX Sparkを搭載したクリエイター向けノートPC「ProArt P16（H7607）」と「ProArt P14（H7407）」に、24G […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Canvaが生成AIスタジオ「Dream Lab」を刷新！動画・音楽生成に対応し15以上のAIモデルを1画面で切り替え可能に]]></title>
+        <id>https://cginterest.com/?p=72885</id>
+        <link href="https://cginterest.com/2026/12/16/canva-dream-lab-2026/"/>
+        <updated>2026-12-16T06:24:36.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月16日（現地時間）- Canvaは、生成AIスタジオ「Dream Lab（ドリームラボ）」を刷新し、新たに動画生成に対応するほか、画像・動画・音楽・効果音を15以上のモデルから選んで作成できるようにしたこ […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[mesh-2-hair | AI生成3Dキャラクターなどの一体化した髪の毛を独立したヘアカーブへ変換！WebGPUベースの無料＆オープンソースのヘアグルーミングツール！]]></title>
+        <id>https://3dnchu.com/?p=1071221</id>
+        <link href="https://3dnchu.com/archives/mesh-2-hair/"/>
+        <updated>2026-12-16T04:52:43.000Z</updated>
+        <summary type="html"><![CDATA[VibeGameEngine（ @ptb_games ）による、髪と頭部が一体化した3Dキャラクターモデルからヘアカーブを生成し、Unreal EngineやBlender向けに出力できるWebGPUベースのオープンソースツール「mesh-2-hair」の紹介！ mesh-2-hair 「mesh- […]
+続きを読む]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HD-2Dを進化させるアクションゲームならではの画づくり『冒険家エリオットの千年物語』 - 特集]]></title>
+        <id>https://cgworld.jp/article/202612-cgw337-el1000.html</id>
+        <link href="https://cgworld.jp/article/202612-cgw337-el1000.html"/>
+        <updated>2026-12-16T03:52:00.000Z</updated>
+        <summary type="html"><![CDATA[『冒険家エリオットの千年物語』のゲームグラフィック・メイキングを紹介。]]></summary>
+        <author>
+            <name>CGWORLD</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ASUS JAPAN、NVIDIA RTX Spark搭載クリエイター向けAIノートPC「ProArt P16」「ProArt P14」に24GBメモリモデルを追加 - ニュース]]></title>
+        <id>https://cgworld.jp/flashnews/02-2612-asus.html</id>
+        <link href="https://cgworld.jp/flashnews/02-2612-asus.html"/>
+        <updated>2026-12-16T03:30:34.000Z</updated>
+        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
+        <author>
+            <name>CGWORLD</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Apple、1枚の画像から3Dモデルを約3秒で作る「FLiTo」を公開]]></title>
+        <id>https://cginterest.com/?p=72856</id>
+        <link href="https://cginterest.com/2026/12/16/apple-flito/"/>
+        <updated>2026-12-16T03:16:25.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月14日（現地時間）- Appleの機械学習研究チームは、1枚の画像から1ステップで3Dモデルを生成するAI「FLiTo」の学習済み重みとコードを公開しました。 FLiTo とは FLiTo（Fast Hi […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[『ジュラシック・パーク』も『FF7』も作った名門ソフトはなぜ消えたのか？ | Softimageを中心に振り返る3DCGソフトの歴史と変遷！by 平成サブカル考古学]]></title>
+        <id>https://3dnchu.com/?p=1071205</id>
+        <link href="https://3dnchu.com/archives/3dcg-software-history_h-subculture/"/>
+        <updated>2026-12-16T02:27:59.000Z</updated>
+        <summary type="html"><![CDATA[YouTubeチャンネル「平成サブカル考古学」にて、SoftimageやMaya、3ds Maxなど、かつてCG業界を支えたソフトウェアの歴史と企業買収の裏側を振り返る動画が公開されています！CGソフトの変遷を実際に経験してきた身としても、色々と考えさせられる内容です。 『ジュラシック・パーク』も『 […]
+続きを読む]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Media & Entertainment メールマガジン 2026 年 12 月号]]></title>
+        <id>https://area.autodesk.jp/information/inews-202612/</id>
+        <link href="https://area.autodesk.jp/information/inews-202612/"/>
+        <updated>2026-12-16T02:17:49.000Z</updated>
+        <summary type="html"><![CDATA[オートデスク メディア＆エンターテインメント事業部のメールマガジン の 2026 年 12 月号を配信しました。ゲームや映画・TV、CM、デザインビジュアライゼーションといったメディア&エンターテインメント業界に関する業界動向やオートデスクからのニュースをお届けしています。・・・]]></summary>
+        <author>
+            <name>AREA JAPAN | Autodesk</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UnityのOnParticleUpdateJobScheduledで落ち葉を散らかしまくろう]]></title>
+        <id>https://zenn.dev/shiwasu/articles/50a3b0646cf8d2</id>
+        <link href="https://zenn.dev/shiwasu/articles/50a3b0646cf8d2"/>
+        <updated>2026-12-16T02:07:20.000Z</updated>
+        <summary type="html"><![CDATA[オープンワールド等で枯葉の上を歩くと葉っぱが舞う様な演出がよくありますよね。 最近だと白銀の城の最初のムービーでも電車が散らしてました。 こういった散らす表現はランタイムだとComputeShaderなどで計算することもできますが、端末によっては使えない場合もあります。 そんなときUnityのParticleSystemの更新時に呼ばれるOnParticleUpdateJobScheduledで動きを制御すれば、複雑な表現も意図通りに作成することができます。 今回はOnParticleUpdateJobScheduledを使って、スノードームや落ち葉を実装してみます。 OnParticl...]]></summary>
+        <author>
+            <name>しわす</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UnityのOnParticleUpdateJobScheduledで落ち葉を散らかしまくろう]]></title>
+        <id>https://zenn.dev/shiwasu/articles/50a3b0646cf8d2</id>
+        <link href="https://zenn.dev/shiwasu/articles/50a3b0646cf8d2"/>
+        <updated>2026-12-16T02:07:20.000Z</updated>
+        <summary type="html"><![CDATA[オープンワールド等で枯葉の上を歩くと葉っぱが舞う様な演出がよくありますよね。 最近だと白銀の城の最初のムービーでも電車が散らしてました。 こういった散らす表現はランタイムだとComputeShaderなどで計算することもできますが、端末によっては使えない場合もあります。 そんなときUnityのParticleSystemの更新時に呼ばれるOnParticleUpdateJobScheduledで動きを制御すれば、複雑な表現も意図通りに作成することができます。 今回はOnParticleUpdateJobScheduledを使って、スノードームや落ち葉を実装してみます。 OnParticl...]]></summary>
+        <author>
+            <name>しわす</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】Bake Master – ハイポリからゲーム向けローポリの生成・ベイク・書き出しまで自動化できるBlenderアドオン！]]></title>
+        <id>https://cgbox.jp/?p=66186</id>
+        <link href="https://cgbox.jp/2026/12/16/news-addon-bake-master-unik-studio/"/>
+        <updated>2026-12-16T01:46:17.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「Bake Master」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Bake Master 「Bake Master」は、ハイポリモデルからゲーム向けのローポリモデル […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】Lazy Path – 3Dビューポートでアニメーションの軌道や速度を直接編集できるBlenderアドオン！]]></title>
+        <id>https://cgbox.jp/?p=66184</id>
+        <link href="https://cgbox.jp/2026/12/16/news-addon-lazy-path/"/>
+        <updated>2026-12-16T01:39:02.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「Lazy Path」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Lazy Path 「Lazy Path」は、3Dビューポート上でアニメーションの移動軌道や速度を直接 […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[遮蔽透過で画面が真っ黒になった ― 暗部率0.405→0.216、原因は深度パスだった]]></title>
+        <id>https://zenn.dev/gamedevlife/articles/samurai100-occlusion-depth-pass</id>
+        <link href="https://zenn.dev/gamedevlife/articles/samurai100-occlusion-depth-pass"/>
+        <updated>2026-12-16T00:43:55.000Z</updated>
+        <summary type="html"><![CDATA[侍100人斬りライトで、壁や草の向こうにいるキャラクターが見えるようにする遮蔽透過を入れた。入れた先で3回、画面がおかしくなった。紅葉が消える、草が消える、画面が真っ黒になる。原因は3回とも深度パスまわりだった。 直した結果の数字はこうなった。紅葉の色画素は約100から3,483へ。画面の暗い割合は平均0.405から0.216へ。暗すぎるフレームは79/238から0/274へ。草は全シーン3,787スロットで対象外れ0件。負荷はほぼ変わっていない。 しかも3回とも、最初に疑った場所は違った。紅葉はシェーダーの新旧、草は描画方式そのもの、黒い画面はフェードの弱さ。どれも測ってみたら別の場所...]]></summary>
+        <author>
+            <name>GameDevLife</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI機能を入れないベクター描画ソフトをブラウザ向けに作った理由]]></title>
+        <id>https://zenn.dev/io64bit/articles/5d7812fd31f140</id>
+        <link href="https://zenn.dev/io64bit/articles/5d7812fd31f140"/>
+        <updated>2026-12-16T00:00:08.000Z</updated>
+        <summary type="html"><![CDATA[ブラウザで開いて、そのまま使えるベクター描画ソフトがほしいと思っていました。AIが代わりに何かを生成するわけでも、プロンプトを書くわけでも、「AIにデザインしてもらう」わけでもなく、ただのベクターエディターです。 この記事では、なぜAI機能を入れずに作ったのか、何ができるのか、そして何が足りないと考えているのかを書きます。 最近は、どのクリエイティブツールもあらゆるところにAIを入れているように感じます。でも、自分が探していたのはそういうものではありませんでした。 点をいくつか動かしたい、パスを少し直したい、図形を描きたい、思いついたことを試したい。そして、それを自分の手で作りたい。そう...]]></summary>
+        <author>
+            <name>Sia</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Operandi 3D – Modoの操作感でポリゴンモデリングができる無料3Dソフトのテストビルド版が公開。CyclesレンダリングやLXOファイルの読み書きにも対応]]></title>
+        <id>https://modelinghappy.com/?p=72611</id>
+        <link href="https://modelinghappy.com/archives/72611"/>
+        <updated>2026-12-15T23:58:03.000Z</updated>
+        <summary type="html"><![CDATA[Operandi 3D Modoに近い操作感でポリゴンモデリングができる、無料・オープンソースの3DソフトのOperandi 3Dのテストビルド版が公開されています。 モデルを作成して、表面に色や質感を付け、Blende
+The post Operandi 3D – Modoの操作感でポリゴンモデリングができる無料3Dソフトのテストビルド版が公開。CyclesレンダリングやLXOファイルの読み書きにも対応 first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[モジョン氏、Cinema 4D用無料プラグイン「SDF Builder」beta 4公開　数式ベースのプロシージャルモデリング機能を拡充 - ニュース]]></title>
+        <id>https://cgworld.jp/flashnews/01-202612-C4D-SDFBuilder.html</id>
+        <link href="https://cgworld.jp/flashnews/01-202612-C4D-SDFBuilder.html"/>
+        <updated>2026-12-15T23:10:59.000Z</updated>
+        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
+        <author>
+            <name>CGWORLD</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Twinmotion 2027.1 がリリース！MCP対応、MegaLightsサポート、リアルな夜空など]]></title>
+        <id>https://cginterest.com/?p=72836</id>
+        <link href="https://cginterest.com/2026/12/16/twinmotion-2027-1/"/>
+        <updated>2026-12-15T22:26:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月15日（現地時間）- Epic Gamesが提供する建築・都市向けのリアルタイムビジュアライゼーションツール「Twinmotion」が、バージョン2027.1へとアップデートされました。 Twinmoti […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Unity 7 ベータが公開！CoreCLR移行やBIRP削除・URP新機能など主な変更点まとめ]]></title>
+        <id>https://cginterest.com/?p=72821</id>
+        <link href="https://cginterest.com/2026/12/16/unity-7-beta/"/>
+        <updated>2026-12-15T22:12:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月14日（現地時間）- Unity Technologiesは、ゲームエンジン「Unity」の次世代メジャーバージョン「Unity 7」のパブリックベータ（Preview）として、「Unity 7000.0 […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Understanding the Impact of Visual and Kinematic Information on the Perception of Physicality Errors(2024)]]></title>
+        <id>https://qiita.com/matumu20/items/8171bacff36742345230</id>
+        <link href="https://qiita.com/matumu20/items/8171bacff36742345230"/>
+        <updated>2026-12-15T22:11:22.000Z</updated>
+        <summary type="html"><![CDATA[Understanding the Impact of Visual and Kinematic Information on the Perception of Physicality Errors(CAROL O’SULLIVAN, 2024)
+
+3行要約
+
+本研究...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Unity6.7のGTAOを触ってみた]]></title>
+        <id>https://qiita.com/Sakutaro111/items/e7137e238d90ec8134b7</id>
+        <link href="https://qiita.com/Sakutaro111/items/e7137e238d90ec8134b7"/>
+        <updated>2026-12-15T22:05:01.000Z</updated>
+        <summary type="html"><![CDATA[本記事はサムザップ Advent Calendar 2026 の16日目の記事です。
+
+はじめに
+Unity6.7以降から、GTAOとSSRが新しいVolumeとして追加されました。
+これらは昨今のゲームではよく使われる技術かと思うので、検証も兼ねて触ってみます。
+
+G...]]></summary>
+        <author>
+            <name>Shaderタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[フォトグラメトリ数学｜75　点群の位置合わせ精度とは何か～残差と重なりから結果を評価する～]]></title>
+        <id>https://zenn.dev/s_hashida/articles/538755555cc940</id>
+        <link href="https://zenn.dev/s_hashida/articles/538755555cc940"/>
+        <updated>2026-12-15T21:45:05.000Z</updated>
+        <summary type="html"><![CDATA[前回は、誤対応を含む対応候補から、同じ回転・並進に整合する組を探す方法として、RANSACについて説明しました。 少数の対応から仮の変換を求め、その変換に対して残差が閾値以内となる対応、つまりインライアを数えました。最後に、得られたインライア全体を使って、回転・並進を推定し直しました。 では、こうして求めた位置合わせが、どのくらいうまくいったかは、何を使って判断すればよいのでしょうか。 例えば、建物の2つの点群を位置合わせしたところ、次のような結果が得られたとします。 対応点間の距離のRMSEは2 cmだった。 この結果から、「建物全体が2 cm程度の精度で位置合わせできた」といえるでし...]]></summary>
+        <author>
+            <name>s_hashida</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIと背景モデリング2026冬]]></title>
+        <id>https://zenn.dev/yohawing/articles/ai-3d-scene-workflow</id>
+        <link href="https://zenn.dev/yohawing/articles/ai-3d-scene-workflow"/>
+        <updated>2026-12-15T15:41:48.000Z</updated>
+        <summary type="html"><![CDATA[この記事は「PY - PARTY TECH STUDIO Advent Calendar 2026」の16日目の記事です。 こんにちは、PYのテクニカルアーティストの与羽です。 Claude Opus5.5が3Dモデリングに強いと話題だった時期に、週末の余りトークン消化も兼ねてスマホから指示を出し、自作キャラの暮らしやダンスの舞台として3つの3Dシーンを制作しました。 AIとモデリングするに当たって考えたことは以下のことです。 なるべく細部までコントロール下においたクリエイティブ 使える手札をすべて検討する＋足りない機能は増強 USDをつかったDCCとゲームエンジンをつなぐワークフロー ...]]></summary>
+        <author>
+            <name>yohawing</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[AIと3Dシーンを構築する ― 制作ステップを踏んで固めた実践ワークフロー]]></title>
         <id>https://zenn.dev/yohawing/articles/ai-3d-scene-workflow</id>
@@ -5907,107 +6160,6 @@ Tripo でイラストから作った半袖パーカーのキャラを VRM にし
 The post Outfit Creator ー MetaHumanの服の貫通をワンクリックで調整できるUE5プラグインが無料公開 first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
         <author>
             <name>modelinghappy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Blender 5.3 | 3D Gaussian Splattingに標準対応！EEVEEの陰影を制御する新ノード＆CyclesのDLSSデノイズなどを搭載した最新版がリリース！]]></title>
-        <id>https://3dnchu.com/?p=1069737</id>
-        <link href="https://3dnchu.com/archives/blender-5-3/"/>
-        <updated>2026-11-16T15:57:32.000Z</updated>
-        <summary type="html"><![CDATA[Blender Foundationと開発コミュニティは、2026年11月10日、無料＆オープンソースの3DCGソフト「Blender 5.3」を正式リリースしました！]]></summary>
-        <author>
-            <name>Ymt3D -3dnchu-</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[VRoid の Fcl_ のシェイプキー名を VRChat の vrc.～ 名に変える（Blender 4.5 LTS／5.1／5.2）]]></title>
-        <id>https://zenn.dev/sec_madoguchi/articles/vroid-fcl-to-vrchat-shapekeys</id>
-        <link href="https://zenn.dev/sec_madoguchi/articles/vroid-fcl-to-vrchat-shapekeys"/>
-        <updated>2026-11-16T15:49:18.000Z</updated>
-        <summary type="html"><![CDATA[VRoid Studio で作ったモデルを Blender に読み込むと、表情のシェイプキーは Fcl_MTH_A・Fcl_EYE_Close のような名前になっています。VRChat 向けに口パク（リップシンク）やまばたきを設定するとき、これを vrc.v_aa・vrc.blink のような VRChat でよく使われる名前にそろえておくと、どのキーがどの口の形かが名前だけで分かります。口の形の vrc.v_～ は、Unity の VRChat SDK（Avatar Descriptor の Lip Sync）で自動検出が探す名前です。
-この記事では、名前を変える方法を3つ書きます。
-...]]></summary>
-        <author>
-            <name>情シス窓口</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[6,370万ポリゴンの箱庭都市でGodot 4.4とUE 5.8を重さ比べして、Godotに残ると決めた話]]></title>
-        <id>https://zenn.dev/samuphys/articles/3a32a4fad3b7b4</id>
-        <link href="https://zenn.dev/samuphys/articles/3a32a4fad3b7b4"/>
-        <updated>2026-11-16T13:45:08.000Z</updated>
-        <summary type="html"><![CDATA[背景：なぜ比べて、どう決めたか
-AIエージェントの進化が目覚ましいので、箱庭海戦のゲームを作ろうと思い立った。クオータービューで、マス目の概念は残しつつ、手作りしてると荷が重い自動生成を取り込んで、街並みに表情がある箱庭ゲームを作りたい。結論を書くと、自作の箱庭都市（6,370万三角形）をGodot 4.4とUE 5.8の両方で描かせて測り、今回の要件ではGodotを採用することに。 発端は、Godotの自動LODが効かなかった時に浮かんだ「これならNaniteのあるUE5へ移るべきでは？」という問い。建物を棟ごとの3Dモデルで渡すのではなく、壁セルなどの部品から組み上げる形にしてい...]]></summary>
-        <author>
-            <name>化学屋</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Blenderの推奨設定・作業上の注意点まとめ]]></title>
-        <id>https://note.com/poly_geek/n/n00fea4e4d1a4</id>
-        <link href="https://note.com/poly_geek/n/n00fea4e4d1a4"/>
-        <updated>2026-11-16T12:10:17.000Z</updated>
-        <summary type="html"><![CDATA[商品モデリングからレンダリング、他ソフトとの連携まで
-化粧品ボトルやドリンク用PETボトルなどの商品をBlenderで制作する場合、最初に単位系や作業環境を整えておくと、モデリングの精度や他の3DCGソフトとのデータ連携が安定しやすくなります。
-続きをみる]]></summary>
-        <author>
-            <name>#Houdiniタグ</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Blender のレンダーファームは描いた結果を何日残すのか、7 社の公式ページを読んでみました]]></title>
-        <id>https://zenn.dev/renderjanction/articles/fdd07cbc422056</id>
-        <link href="https://zenn.dev/renderjanction/articles/fdd07cbc422056"/>
-        <updated>2026-11-16T10:16:42.000Z</updated>
-        <summary type="html"><![CDATA[JANCTION Render を作っているジャスミーラボのアカウントです。今日（2026 年 11 月 16 日）、JANCTION Render の月額プランに JANCTION Storage（β）を付けて、描いた結果とシーンを契約中ずっと残せるようにしました。
-それを書く前に、ほかのレンダーファームがどれくらい残しているのかを知っておきたくなりました。「うちは長く残します」と言っても、基準が分からないと比べようがないので。そこで、保存の決まりを公開しているところを探して、FAQ と規約と案内のページを順に読みました。第三者の比較サイトは見ていません。
-
-
- 読んでみて分かったこと...]]></summary>
-        <author>
-            <name>render.janction.jp</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【Houdini】ロープの作り方]]></title>
-        <id>https://3d.crdg.jp/env/?p=10079</id>
-        <link href="https://3d.crdg.jp/env/2026/11/16/10079/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=%25e3%2580%2590houdini%25e3%2580%2591%25e3%2583%25ad%25e3%2583%25bc%25e3%2583%2597%25e3%2581%25ae%25e4%25bd%259c%25e3%2582%258a%25e6%2596%25b9"/>
-        <updated>2026-11-16T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[今記事の目的： ・Labs Simple Rope Wrapを使用したロープの作り方を紹介します。 ロープを巻き付けるモデルをインポートする グリッド […]
-続きを読む
-投稿 【Houdini】ロープの作り方 は エンホリ - ENVIRONMENT HOLIC｜C&R Creative Studios に最初に表示されました。]]></summary>
-        <author>
-            <name>Makito.Noguchi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[比較メモ：案内用トップと、ブラウザ内で完結する FBX→GLB / GLB→STL]]></title>
-        <id>https://qiita.com/DerekFowler/items/f3c007bbb521355c60a5</id>
-        <link href="https://qiita.com/DerekFowler/items/f3c007bbb521355c60a5"/>
-        <updated>2026-11-16T07:14:53.000Z</updated>
-        <summary type="html"><![CDATA[同じサイトに生成の案内と形式変換が並んでいると、どれも「ファイルを出す画面」に見えてしまう。実際には、トップが見せているのは生成器の紹介と GLB での受け渡しであり、あとの二つのページは、すでに持っているファイルをブラウザ内で変換するだけの画面である。このメモは、公開ペー...]]></summary>
-        <author>
-            <name>3DCGタグが付けられた新着記事 - Qiita</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[『DEATH STRANDING』の原点から開発中の新作まで。コジマプロダクション10周年記念展「BEYOND THE STRAND：創造と挑戦の航路」レポート - 特集]]></title>
-        <id>https://cgworld.jp/article/202611-kojimapro-10th.html</id>
-        <link href="https://cgworld.jp/article/202611-kojimapro-10th.html"/>
-        <updated>2026-11-16T06:54:00.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[特撮を世界へ！　東映特撮の情熱を受け継ぎ、未来の画を創る----特撮研究所×東映ツークン研究所がVFXスーパーバイザー／CG・VFXデザイナーを募集 - スペシャルコンテンツ]]></title>
-        <id>https://cgworld.jp/special-feature/202611-toeizukunlab.html</id>
-        <link href="https://cgworld.jp/special-feature/202611-toeizukunlab.html"/>
-        <updated>2026-11-16T06:45:00.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
         </author>
     </entry>
 </feed>

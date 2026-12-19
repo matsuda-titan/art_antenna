@@ -2050,26 +2050,6 @@
           "wordCount": 743,
           "title": "3Dプリンタ「Bambu Lab H3C」発売　9基の独立したプリントツールを自動交換する新機構、CMYKW方式のカラー造形と積層混色による多彩な色彩表現 - ニュース",
           "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/11/Bambu_H3C-01-thumb-1920x1080-91385.jpg"
-        },
-        {
-          "id": "https://cgworld.jp/article/2611-shizuoka.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/article/2611-shizuoka.html",
-          "publishedOn": "2026-11-20T01:23:07.000Z",
-          "wordCount": 746,
-          "title": "静岡県内9校の学生が挑んだ「静岡ハッカソン2026」レポート！ 8時間で「動くもの」を完成まで。 - 特集",
-          "imageUrl": "https://cgworld.jp/article/assets_c/2026/11/89080d82ef10ca877cbabd30ad116d22a8b2920e-thumb-1000x562-91314.jpg"
-        },
-        {
-          "id": "https://cgworld.jp/flashnews/2612-plusone-yoshizawa.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/flashnews/2612-plusone-yoshizawa.html",
-          "publishedOn": "2026-11-20T01:13:11.000Z",
-          "wordCount": 714,
-          "title": "ハリウッドで活躍する造形師に学ぶ『クリーチャーに生命感を与えるスカルプティングの思考法』12月11日オンライン配信 - ニュース",
-          "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/11/346_seminar_creature_full-thumb-1920x1080-91372.jpg"
         }
       ]
     },
@@ -2902,6 +2882,21 @@
       "siteUrl": "https://zenn.dev/topics/shader",
       "articles": [
         {
+          "id": "https://zenn.dev/romgameclient/articles/f5058db7c280d6",
+          "author": "Rom",
+          "description": "この記事は Unity Advent Calendar 2026 19日目の記事です。 Unity 6.7でNeural Texture Compression（NTC）が実験的な機能として導入されました。これをきっかけに、画像上の位置（UV）から色（RGB）を求めるニューラルネットワークをUnityで動かしてみました。 Pythonで画像を学習して結果をJSONに保存し、UnityのShaderで画像を復元します。 今回は通常のHLSLで実装し、公式NTCパッケージは使いません。 ニューラルシェーディングの仕組みを理解するうえで、CEDEC 2026でCygamesが発表した「グラフィ...",
+          "link": "https://zenn.dev/romgameclient/articles/f5058db7c280d6",
+          "publishedOn": "2026-12-19T02:27:36.000Z",
+          "wordCount": 7486,
+          "title": "Unityでニューラルシェーディングを実装してみた",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--DKh9I7aX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Unity%25E3%2581%25A7%25E3%2583%258B%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%25A9%25E3%2583%25AB%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%2592%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Rom%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1Qtc3NldEpOODNNV0VJVERXdjMyXzhfUktSeXhRZTZMYTFmN2F6WFVsUnlsZEE5ST1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--DKh9I7aX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Unity%25E3%2581%25A7%25E3%2583%258B%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%25A9%25E3%2583%25AB%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%2592%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Rom%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1Qtc3NldEpOODNNV0VJVERXdjMyXzhfUktSeXhRZTZMYTFmN2F6WFVsUnlsZEE5ST1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
           "id": "https://zenn.dev/gamedevlife/articles/samurai100-occlusion-depth-pass",
           "author": "GameDevLife",
           "description": "侍100人斬りライトで、壁や草の向こうにいるキャラクターが見えるようにする遮蔽透過を入れた。入れた先で3回、画面がおかしくなった。紅葉が消える、草が消える、画面が真っ黒になる。原因は3回とも深度パスまわりだった。 直した結果の数字はこうなった。紅葉の色画素は約100から3,483へ。画面の暗い割合は平均0.405から0.216へ。暗すぎるフレームは79/238から0/274へ。草は全シーン3,787スロットで対象外れ0件。負荷はほぼ変わっていない。 しかも3回とも、最初に疑った場所は違った。紅葉はシェーダーの新旧、草は描画方式そのもの、黒い画面はフェードの弱さ。どれも測ってみたら別の場所...",
@@ -3045,21 +3040,6 @@
             "type": "false"
           },
           "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--dVuQMG13--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Python%25E8%25A3%25BD%25E3%2583%2588%25E3%2583%25A9%25E3%2583%25B3%25E3%2582%25B9%25E3%2583%2591%25E3%2582%25A4%25E3%2583%25A9%25E3%2583%25BCtranp%2520%25E3%2583%259E%25E3%2583%2586%25E3%2583%25AA%25E3%2582%25A2%25E3%2583%25AB%25E9%2596%25A2%25E6%2595%25B0%25E4%25BD%259C%25E6%2588%2590%25E7%25B7%25A8%2520%25237%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:rog-works%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0Mjk5NTZhMWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-        },
-        {
-          "id": "https://zenn.dev/zivaengine/articles/d889f9298b8c43",
-          "author": "Ziva Engine",
-          "description": "この記事は、GDShaderの実践ガイド https://ziva.sh/blogs/godot-shaders のうち、AIによるシェーダー修正のテストの節の日本語版です（英語の原文はZiva.shが2026年11月10日に更新）。\n\n 検証：ChatGPTでつくったシェーダーを、AIがエディターの中で直す\nチャットのアシスタントはGDShaderを書けますが、書いたコードをコンパイルすることはできません。コードをGodotに貼り付け、エラーをコピーして戻し、それを繰り返すことになります。エディターの中で動くエージェントなら、変更のたびにコンパイルし、実行中のシーンを見ることができます...",
-          "link": "https://zenn.dev/zivaengine/articles/d889f9298b8c43",
-          "publishedOn": "2026-11-19T21:55:51.000Z",
-          "wordCount": 516,
-          "title": "ChatGPTでつくったGodotのシェーダーをAIは直せるか？フォーラムの実際のシェーダーでZivaを検証",
-          "enclosure": {
-            "url": "https://res.cloudinary.com/zenn/image/upload/s--VYc8rsV_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ChatGPT%25E3%2581%25A7%25E3%2581%25A4%25E3%2581%258F%25E3%2581%25A3%25E3%2581%259FGodot%25E3%2581%25AE%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2582%2592AI%25E3%2581%25AF%25E7%259B%25B4%25E3%2581%259B%25E3%2582%258B%25E3%2581%258B%25EF%25BC%259F%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A9%25E3%2583%25A0%25E3%2581%25AE%25E5%25AE%259F%25E9%259A%259B%25E3%2581%25AE%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2581%25A7Ziva%25E3%2582%2592%25E6%25A4%259C%25E8%25A8%25BC%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Ziva%2520Engine%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M0MmY3NWM3MWYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-            "length": "0",
-            "type": "false"
-          },
-          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--VYc8rsV_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ChatGPT%25E3%2581%25A7%25E3%2581%25A4%25E3%2581%258F%25E3%2581%25A3%25E3%2581%259FGodot%25E3%2581%25AE%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2582%2592AI%25E3%2581%25AF%25E7%259B%25B4%25E3%2581%259B%25E3%2582%258B%25E3%2581%258B%25EF%25BC%259F%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A9%25E3%2583%25A0%25E3%2581%25AE%25E5%25AE%259F%25E9%259A%259B%25E3%2581%25AE%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2581%25A7Ziva%25E3%2582%2592%25E6%25A4%259C%25E8%25A8%25BC%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Ziva%2520Engine%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M0MmY3NWM3MWYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
         }
       ]
     },
@@ -4783,16 +4763,6 @@
           "wordCount": 196,
           "title": "オートデスク協賛 CGWORLD 2026クリエイティブカンファレンス",
           "imageUrl": "https://area.autodesk.jp/event/assets_c/2026/11/ic_cgworld_2026_creative_conference_1400x782-thumb-1200xauto-5920.jpg"
-        },
-        {
-          "id": "https://area.autodesk.jp/event/webinar/flow-studio-2026/",
-          "author": null,
-          "description": "Autodesk Flow Studioの2026年のアップデートをまとめて紹介するウェビナーです。精度がアップしたAI Mocap、3Dモデルを作るWonder 3D、映像を作る3D Editor＆Canvasなどの新機能を、実際に操作しながら解説します。12月17日（木）14:00から配信します。・・・",
-          "link": "https://area.autodesk.jp/event/webinar/flow-studio-2026/",
-          "publishedOn": "2026-11-20T01:30:00.000Z",
-          "wordCount": 239,
-          "title": "Autodesk Flow Studio 新機能紹介ウェビナー&lt;br>〜精度がアップしたAI Mocap、モデル作成のWonder 3D、映像生成の3D Editor＆Canvasまで〜",
-          "imageUrl": "https://area.autodesk.jp/event/assets_c/2026/11/ic_webinar_flow_studio_2026_1400x782-thumb-1200xauto-5915.jpg"
         }
       ]
     },
@@ -4818,6 +4788,16 @@
       "feedUrl": "https://note.com/hashtag/Houdini/rss",
       "siteUrl": "https://note.com/hashtag/Houdini",
       "articles": [
+        {
+          "id": "https://note.com/indyzone/n/nc32cabf85aba",
+          "author": null,
+          "description": "1996年の会場、2006年のフォーラム、そして今のAI。30年の変化から、Houdiniの作業でのAIの使いどころを考えます。\nHoudiniが初めて発表された1996年、新しいソフトを見るには会場まで行く必要がありました。2006年にはフォーラムで遠くの人に作り方を質問するのが当たり前になり、今はAIに自分のショットの事情を話せます。この30年で何が手元に届くようになったのかをたどりながら、Houdiniの作業でAIをどこで使うといいかを考えます。\n続きをみる",
+          "link": "https://note.com/indyzone/n/nc32cabf85aba",
+          "publishedOn": "2026-12-19T04:59:55.000Z",
+          "wordCount": 1386,
+          "title": "インターネット革命から30年。Houdiniを使う私たちは、AIをどこで使う？",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/352061266/rectangle_large_type_2_ec8602996481380356a3ea3d3a035b5f.png?width=800"
+        },
         {
           "id": "https://note.com/alive_bobcat1617/n/n4305312bc420",
           "author": null,

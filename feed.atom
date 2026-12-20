@@ -2,10 +2,126 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-19T13:41:57.065Z</updated>
+    <updated>2026-12-20T02:47:39.235Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[O_Viewport – 3ds Maxのビューポートで車のボディへの映り込みやガラスの屈折をリアルタイムに確認出来るプラグイン！]]></title>
+        <id>https://modelinghappy.com/?p=72895</id>
+        <link href="https://modelinghappy.com/archives/72895"/>
+        <updated>2026-12-20T02:31:27.000Z</updated>
+        <summary type="html"><![CDATA[O_Viewport Omar Leyvaさんが、3ds Maxのビューポート上でモデルに周囲の景色が映り込んだり、ガラス越しに見える物が屈折する様子をリアルタイムに確認出来る、軽量で高速なリアルタイムビューポートレンダ
+The post O_Viewport – 3ds Maxのビューポートで車のボディへの映り込みやガラスの屈折をリアルタイムに確認出来るプラグイン！ first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】NodesBetter – ジオメトリノードの処理結果を可視化し、構築や修正を効率化できるBlenderアドオン！]]></title>
+        <id>https://cgbox.jp/?p=66223</id>
+        <link href="https://cgbox.jp/2026/12/20/news-addon-nodesbetter/"/>
+        <updated>2026-12-20T01:55:02.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「NodesBetter」を紹介します。 こちらのリンクがアドオンの商品ページになります。 NodesBetter 「NodesBetter」は、ジオメトリノードの各ノードの処理結果を画像で […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】Orthographic Plotter – 図面に合わせて平行投影カメラを設定できるBlenderアドオン！]]></title>
+        <id>https://cgbox.jp/?p=66224</id>
+        <link href="https://cgbox.jp/2026/12/20/news-addon-orthographic-plotter/"/>
+        <updated>2026-12-20T01:49:43.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「Orthographic Plotter」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Orthographic Plotter 「Orthographic Plott […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PIM: Video Coding using Perceptual Importance Maps(2023)]]></title>
+        <id>https://qiita.com/matumu20/items/e12855c6dafa4421de69</id>
+        <link href="https://qiita.com/matumu20/items/e12855c6dafa4421de69"/>
+        <updated>2026-12-19T22:09:39.000Z</updated>
+        <summary type="html"><![CDATA[PIM: Video Coding using Perceptual Importance Maps(Evgenya, 2023)
+
+3行要約
+
+本研究では、人間が動画内のどの領域を重要と感じるかをインタラクティブに注釈付けできるツール「PIMTool」を開発し、178...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[キャラクターモデルの可愛いについて考える]]></title>
+        <id>https://zenn.dev/hello_5246/articles/badf0587d70ccc</id>
+        <link href="https://zenn.dev/hello_5246/articles/badf0587d70ccc"/>
+        <updated>2026-12-19T18:25:21.000Z</updated>
+        <summary type="html"><![CDATA[この記事は QualiArts Advent Calendar 2026 の 19日目の記事です。 はろはろ〜、はろーです。 最近は背景・ライティング・エフェクトなんかをやっててキャラクターの魅力みたいな部分に触れてなかったのでちょっと勉強も兼ねて自分なりに「可愛い」について考えてみました。 そして、ちょっと遅刻しています。ごめんなさい（やりたい事をやりすぎたら全然間に合わなかった；；） 最終的にはこんな感じで、ユニティちゃんを全部自作のシェーダーで描いて踊らせています。 (モデルの用意出来なかったのでユニティちゃんに協力してもらいました。) ※今回パフォーマンスなどは一切考慮せず、俗に...]]></summary>
+        <author>
+            <name>はろ～</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RenderDocを使用してShaderが更新されているか確認する]]></title>
+        <id>https://qiita.com/ayaha401/items/c95a6505a85570bf90ad</id>
+        <link href="https://qiita.com/ayaha401/items/c95a6505a85570bf90ad"/>
+        <updated>2026-12-19T15:46:57.000Z</updated>
+        <summary type="html"><![CDATA[こちらは Unity Advent Calendar 2026の20日目の記事となります！
+
+はじめに
+ある日、アプリ開発中にこのような出来事がありました。
+
+既存のShaderに新しく機能を追加する必要があったので更新した
+アプリをビルド
+新しい機能を確認してみるが、Sh...]]></summary>
+        <author>
+            <name>Shaderタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Orthographic Plotter – Blenderでノンパースの図面やイラストに3本のガイドを合わせるだけでカメラの角度を自動で合わせてくれるアドオン！]]></title>
+        <id>https://modelinghappy.com/?p=72886</id>
+        <link href="https://modelinghappy.com/archives/72886"/>
+        <updated>2026-12-19T15:41:35.000Z</updated>
+        <summary type="html"><![CDATA[Orthographic Plotter Orthographic Plotterは、Blenderで読み込んだ図面の辺に沿って赤、緑、青の3本のガイドを合わせると、図面と同じ角度からモデルを見られるようにカメラを自動で
+The post Orthographic Plotter – Blenderでノンパースの図面やイラストに3本のガイドを合わせるだけでカメラの角度を自動で合わせてくれるアドオン！ first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lazy Path – Blenderでグラフエディターを開かずに3Dビュー上でアニメーションの軌跡や速度を直接編集出来るアドオン！]]></title>
+        <id>https://modelinghappy.com/?p=72873</id>
+        <link href="https://modelinghappy.com/archives/72873"/>
+        <updated>2026-12-19T15:13:53.000Z</updated>
+        <summary type="html"><![CDATA[Lazy Path – Animate Speed in 3D. No Graph Editor. Lazy PathはBlenderのビューポート上に表示されたオブジェクトやボーンの移動軌跡を直接ドラッグして、動く位置
+The post Lazy Path – Blenderでグラフエディターを開かずに3Dビュー上でアニメーションの軌跡や速度を直接編集出来るアドオン！ first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RGC – BlenderでGPUを使って布の動きをリアルタイムに確認出来るアドオン！8枚の布を球体に落とす比較ではBlender標準の約201倍の速さに]]></title>
+        <id>https://modelinghappy.com/?p=72862</id>
+        <link href="https://modelinghappy.com/archives/72862"/>
+        <updated>2026-12-19T14:27:40.000Z</updated>
+        <summary type="html"><![CDATA[RGC #8211; Real-Time GPU Cloth RGC #8211; Real-Time GPU ClothはBlenderでGPUを使用して布の動きをリアルタイムに作成出来るアドオンです。 例えば球体
+The post RGC – BlenderでGPUを使って布の動きをリアルタイムに確認出来るアドオン！8枚の布を球体に落とす比較ではBlender標準の約201倍の速さに first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Physika – Blenderで建物の破壊や大量の岩が転がる動きを高速にベイク出来る無料アドオン！岩10万個のベイク時間が約53分から約5分に]]></title>
+        <id>https://modelinghappy.com/?p=72852</id>
+        <link href="https://modelinghappy.com/archives/72852"/>
+        <updated>2026-12-19T14:09:21.000Z</updated>
+        <summary type="html"><![CDATA[Physika Blenderで鉄球をぶつけて建物を壊したり、大量の岩が斜面を転がり落ちるようなシミュレーションを高速にベイク出来る無料の物理演算エンジン「Physika」が公開されています。 普段使用しているBlend
+The post Physika – Blenderで建物の破壊や大量の岩が転がる動きを高速にベイク出来る無料アドオン！岩10万個のベイク時間が約53分から約5分に first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[インターネット革命から30年。Houdiniを使う私たちは、AIをどこで使う？]]></title>
         <id>https://note.com/indyzone/n/nc32cabf85aba</id>
@@ -6035,82 +6151,6 @@ The post GrimTopo Pro ー モデル表面に線を描いてリトポロジー作
         <summary type="html"><![CDATA[2026年11月9日（現地時間）- Comfy Orgは、ノードベースの画像・動画生成ツール「ComfyUI」に10月に加えた細かな改善についての説明をブログで公開しました。 10月の改善の概要とハイライト ComfyU […]]]></summary>
         <author>
             <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「未知なる時間」を10人の学生が独自の発想で表現！「WOW Student Program 2026―Ignite Your Creativity」開催レポート - 特集]]></title>
-        <id>https://cgworld.jp/article/10wow-student-program-2026ignite-your-creativity.html</id>
-        <link href="https://cgworld.jp/article/10wow-student-program-2026ignite-your-creativity.html"/>
-        <updated>2026-11-20T07:27:47.000Z</updated>
-        <summary type="html"><![CDATA[WOWが主催する学生向けクリエイティブプログラム「WOW Student Program 2026—Ignite Your Creativity」が開催された。3回目となる今年のテーマは「未知なる時間」。10人の学生が約5週間、WOWのクリエイターのレビューを受けながら、オリジナル作品を制作した。ここでは、完成した10作品を、制作の工夫やレビューを通じた変化とともに紹介する。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[3Dプリンタ「Bambu Lab H3C」発売　9基の独立したプリントツールを自動交換する新機構、CMYKW方式のカラー造形と積層混色による多彩な色彩表現 - ニュース]]></title>
-        <id>https://cgworld.jp/flashnews/01-202611-Bambu-H3C.html</id>
-        <link href="https://cgworld.jp/flashnews/01-202611-Bambu-H3C.html"/>
-        <updated>2026-11-20T07:05:42.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【紫のうさぎ】終電後の「新宿駅B1F＆地下街全域(180m×116m)」を外部画像ゼロ・Three.jsで超精密再現した3Dホラー開発記]]></title>
-        <id>https://zenn.dev/mcp/articles/e209e216e9574f</id>
-        <link href="https://zenn.dev/mcp/articles/e209e216e9574f"/>
-        <updated>2026-11-20T04:50:20.000Z</updated>
-        <summary type="html"><![CDATA[終電後のJR新宿駅B1F・東西自由通路（『J・ADビジョン新宿駅』光柱列・『新宿ウォール456』・2.2mの紫のうさぎ）
-
- はじめに：世界最大の地下迷宮「新宿駅」をコードだけで3D再現する
-1日あたり世界最多の乗降客数を誇る巨大ターミナル**「新宿駅」。
-その地下1階（B1F）は、JR東日本の東西自由通路**・中央通路・全1〜16番線ホーム階段を核として、東京メトロ丸ノ内線メトロプロムナード、西口地下広場（ロータリー吹き抜け）、スバルビル跡地地下の**『新宿の目』、西新宿・都庁方面へ伸びる『動く歩道』、小田急線・京王線・都営新宿線・都営大江戸線、さらに東側の『新宿サブナード』や南側の...]]></summary>
-        <author>
-            <name>mcp</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[mSculpt | BlenderでHD領域を選んで高精細スカルプト＆DisplacementMapを32bit EXRベイクできるアドオン！mPainterの開発者が公開！]]></title>
-        <id>https://3dnchu.com/?p=1069808</id>
-        <link href="https://3dnchu.com/archives/msculpt/"/>
-        <updated>2026-11-20T03:36:08.000Z</updated>
-        <summary type="html"><![CDATA[mPainterの開発者Mattias Lind氏（@mattiaslind93）が、Blender向けアドオン「mSculpt – HDgeometry sculpting for Blender」を公開しました。 mSculpt 選択した領域に高精細なディテールを彫り込む「HD Ge […]
-続きを読む]]></summary>
-        <author>
-            <name>Ymt3D -3dnchu-</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【アセット紹介】Voxel VFX 3D – 244種類のピクセルアート風VFXを3Dボクセルで使えるBlender用アセット！]]></title>
-        <id>https://cgbox.jp/?p=65967</id>
-        <link href="https://cgbox.jp/2026/11/20/news-addon-voxel-vfx-3d/"/>
-        <updated>2026-11-20T03:32:55.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「Voxel VFX 3D」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Voxel VFX 3D 「Voxel VFX 3D」は、炎・爆発・魔法・雷・水・天候など244 […]]]></summary>
-        <author>
-            <name>kasahara</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【アドオン紹介】The Walls – 壁の欠け・汚れ・苔・落書きなどをプロシージャルに追加できる用ツール！]]></title>
-        <id>https://cgbox.jp/?p=65963</id>
-        <link href="https://cgbox.jp/2026/11/20/news-addon-the-walls/"/>
-        <updated>2026-11-20T03:29:49.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「The Walls」を紹介します。 こちらのリンクがアドオンの商品ページになります。 The Walls 「The Walls」は、壁の角を欠けさせたり、汚れ・水漏れ・苔・落書きなどを追加 […]]]></summary>
-        <author>
-            <name>kasahara</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Folio | HTML/CSS風の記述でゲームUIを作成！操作できる画面を3Dメッシュにも表示できるUnreal Engine 5向け無料のUIフレームワーク！]]></title>
-        <id>https://3dnchu.com/?p=1069782</id>
-        <link href="https://3dnchu.com/archives/folio/"/>
-        <updated>2026-11-20T03:10:40.000Z</updated>
-        <summary type="html"><![CDATA[Fogspireが、Unreal Engine 5向けの無料UIフレームワーク「Folio」をGitHubで公開しています。HTML/CSSに似たマークアップとスタイルシートで、メニューやHUD、ゲーム内の端末画面などを作成できます。 Folio Unreal Engine 5向けのカスタムUIレン […]
-続きを読む]]></summary>
-        <author>
-            <name>Ymt3D -3dnchu-</name>
         </author>
     </entry>
     <entry>

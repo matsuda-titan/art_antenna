@@ -485,36 +485,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://cgbox.jp/wp-content/uploads/2026/11/image_processing20261121-2-60x5jf.jpeg"
-        },
-        {
-          "id": "https://cgbox.jp/?p=65974",
-          "author": "kasahara",
-          "description": "こんばんは！ 今回はアドオンの「OpenSet Connect」を紹介します。 こちらのリンクがアドオンの商品ページになります。 OpenSet Connect 「OpenSet Connect」は、10万点以上の無料3 […]",
-          "link": "https://cgbox.jp/2026/11/21/news-addon-openset-connect/",
-          "publishedOn": "2026-11-21T04:13:33.000Z",
-          "wordCount": 2021,
-          "title": "【アドオン紹介】OpenSet Connect – 10万点以上の無料3DモデルをBlender内から直接検索・追加できるアドオン！",
-          "enclosure": {
-            "url": "https://cgbox.jp/wp-content/uploads/2026/11/paperturning-2.mp4",
-            "length": "0",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://cgbox.jp/wp-content/uploads/2026/11/image_processing20261117-2-fumlg.jpeg"
-        },
-        {
-          "id": "https://cgbox.jp/?p=65970",
-          "author": "kasahara",
-          "description": "こんばんは！ 今回はアドオンの「TopoFit」を紹介します。 こちらのリンクがアドオンの商品ページになります。 TopoFit 「TopoFit」は、スカルプトした人型キャラクター上に数個のポイントを配置するだけで、四 […]",
-          "link": "https://cgbox.jp/2026/11/21/news-addon-topofit/",
-          "publishedOn": "2026-11-21T04:03:45.000Z",
-          "wordCount": 1967,
-          "title": "【アドオン紹介】TopoFit – 数点を指定するだけで人型キャラクターを自動リトポロジーできるアドオン！",
-          "enclosure": {
-            "url": "https://cgbox.jp/wp-content/uploads/2026/11/paperturning-smaller.mp4",
-            "length": "0",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://cgbox.jp/wp-content/uploads/2026/11/image_processing20261120-2-eh87af.jpeg"
         }
       ]
     },
@@ -529,6 +499,36 @@
       "feedUrl": "https://3dnchu.com/feed/",
       "siteUrl": "https://3dnchu.com",
       "articles": [
+        {
+          "id": "https://3dnchu.com/?p=1071809",
+          "author": "Ymt3D -3dnchu-",
+          "description": "2026年12月20日、SamG氏がブラウザで動くプロシージャル植生ツール「TreeGen Studio 2.20.0」を公開しました。樹木の幹や枝を調整するだけでなく、地形を作って森を植え、Blenderやゲームエンジン向けに書き出せます。",
+          "link": "https://3dnchu.com/archives/treegen-studio/",
+          "publishedOn": "2026-12-20T14:41:19.000Z",
+          "wordCount": 7623,
+          "title": "TreeGen Studio 2.20.0 | ブラウザで樹木の生成から森づくりまでできる無料＆オープンソースの3Dツール",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/treegen-studio-browser-capture.mp4",
+            "length": "439890",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/treegen-studio-browser-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1071742",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Cubebrushのチームが、Windows・macOS向けのペイント＆写真編集アプリ「Moko 1.0」を公開しました。絵の具のような混色や線画の塗り分けに加え、レイヤー付きPSDやPhotoshop・CLIP STUDIO PAINTのブラシにも対応しています。",
+          "link": "https://3dnchu.com/archives/moko-1-0/",
+          "publishedOn": "2026-12-20T13:34:48.000Z",
+          "wordCount": 7638,
+          "title": "Moko 1.0 | Cubebrushの買い切りペイント＆写真編集アプリが公開！Photoshop・CSPブラシに対応",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/moko-1-0-eyecatch.webp",
+            "length": "393582",
+            "type": "image/jpg"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/moko-1-0-eyecatch.webp"
+        },
         {
           "id": "https://3dnchu.com/?p=1071679",
           "author": "Ymt3D -3dnchu-",
@@ -2200,6 +2200,26 @@
       "siteUrl": "https://modelinghappy.com",
       "articles": [
         {
+          "id": "https://modelinghappy.com/?p=73231",
+          "author": "modelinghappy",
+          "description": "BlendBrowser monkibiznizさんが開発したBlendBrowserは、Blenderの画面内にGoogle ChromeやMicrosoft Edgeを表示して、動画を見ながら作業したり、ネットで見つ\nThe post BlendBrowser – Blenderの画面内にChromeやEdgeを表示して、コピーした画像をそのまま下絵に使える無料アドオン！ first appeared on 3DCG最新情報サイト MODELING HAPPY.",
+          "link": "https://modelinghappy.com/archives/73231",
+          "publishedOn": "2026-12-20T14:36:44.000Z",
+          "wordCount": 4541,
+          "title": "BlendBrowser – Blenderの画面内にChromeやEdgeを表示して、コピーした画像をそのまま下絵に使える無料アドオン！",
+          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/12/2026_12_20_BlendBrowser_02.jpeg"
+        },
+        {
+          "id": "https://modelinghappy.com/?p=73199",
+          "author": "modelinghappy",
+          "description": "Build Kit 3.0 Erik Lehmannさんが開発している、Mayaでメッシュの編集や選択、モデルの配置、カーブの作成など、モデリングに便利な様々な機能を1つのウィンドウにまとめた多機能ツール「RS Buil\nThe post RS Build Kit 3.0 – Maya用多機能モデリングツールが大型アップデート！曲面の歪みを整える機能やオブジェクトの一括置換、整列機能などが追加！ first appeared on 3DCG最新情報サイト MODELING HAPPY.",
+          "link": "https://modelinghappy.com/archives/73199",
+          "publishedOn": "2026-12-20T12:36:51.000Z",
+          "wordCount": 4707,
+          "title": "RS Build Kit 3.0 – Maya用多機能モデリングツールが大型アップデート！曲面の歪みを整える機能やオブジェクトの一括置換、整列機能などが追加！",
+          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/12/20261220_Build-Kit_30_00.jpg"
+        },
+        {
           "id": "https://modelinghappy.com/?p=72895",
           "author": "modelinghappy",
           "description": "O_Viewport Omar Leyvaさんが、3ds Maxのビューポート上でモデルに周囲の景色が映り込んだり、ガラス越しに見える物が屈折する様子をリアルタイムに確認出来る、軽量で高速なリアルタイムビューポートレンダ\nThe post O_Viewport – 3ds Maxのビューポートで車のボディへの映り込みやガラスの屈折をリアルタイムに確認出来るプラグイン！ first appeared on 3DCG最新情報サイト MODELING HAPPY.",
@@ -2988,16 +3008,6 @@
           "wordCount": 3065,
           "title": "TopoFit ー スカルプトした人物モデルにポイントを置くだけで、四角ポリゴンにリトポロジーできるBlender用アドオン",
           "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/11/20261122_topofit_01.jpg"
-        },
-        {
-          "id": "https://modelinghappy.com/?p=71577",
-          "author": "modelinghappy",
-          "description": "GrimTopo Pro GrimTopo Free Free Grim Edge Studioが、Blender用リトポロジーアドオン「GrimTopo Pro」を公開しました。 リトポロジーを描画するようにモデルの上\nThe post GrimTopo Pro ー モデル表面に線を描いてリトポロジー作成出来る多機能Blenderアドオン。無料版も公開中 first appeared on 3DCG最新情報サイト MODELING HAPPY.",
-          "link": "https://modelinghappy.com/archives/71577",
-          "publishedOn": "2026-11-21T01:38:32.000Z",
-          "wordCount": 3080,
-          "title": "GrimTopo Pro ー モデル表面に線を描いてリトポロジー作成出来る多機能Blenderアドオン。無料版も公開中",
-          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/11/20261121_grimtopo_01.jpg"
         }
       ]
     },
@@ -3861,6 +3871,16 @@
       "siteUrl": "https://qiita.com",
       "articles": [
         {
+          "id": "https://qiita.com/Yuu_you/items/7395e96b72f3463d5152",
+          "author": null,
+          "description": "みなさんはshaderのやる気があります（断定）\n\n皆さんはshaderのやる気があるのでしょうか＿＿＿？\nこの多忙を極める現代、わざわざこの記事に来たという事は皆さんはshaderをやる気があります。\n\\text{ ～Q.E.D.証明完了～ }\n\nみなさんはshad...",
+          "link": "https://qiita.com/Yuu_you/items/7395e96b72f3463d5152",
+          "publishedOn": "2026-12-20T15:13:48.000Z",
+          "wordCount": 2877,
+          "title": "shadertoyで入門するライティング",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MjQ5NDc5JTJGODU0MzJlNmQ2NDg2Y2NhODcwNjJmZDk4YWVmNWMzY2Y5NTUwMjNlZiUyRnhfbGFyZ2UucG5nJTNGMTc5NTMyMzc5ND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NzI0MjhkMjgyODc2YmEwYjFhZTVlYmYzNTQ5NDViOTE%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D65369ec7e9e5188e7b8ce0a1727693d6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9c2hhZGVydG95JUUzJTgxJUE3JUU1JTg1JUE1JUU5JTk2JTgwJUUzJTgxJTk5JUUzJTgyJThCJUUzJTgzJUE5JUUzJTgyJUE0JUUzJTgzJTg2JUUzJTgyJUEzJUUzJTgzJUIzJUUzJTgyJUIwJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NzA4ZmE3ZDIxYWEzODc1YmE0NWE2YTE3NWM3YjE3ZDc&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBZdXVfeW91JnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9Zjk4MTAyMDRhMThkNDUxYjI2OWY5MmQ0ZTFiMTkwZmQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=55f16d20c53735d5fae0b50ec79cee11"
+        },
+        {
           "id": "https://qiita.com/matumu20/items/e12855c6dafa4421de69",
           "author": null,
           "description": "PIM: Video Coding using Perceptual Importance Maps(Evgenya, 2023)\n\n3行要約\n\n本研究では、人間が動画内のどの領域を重要と感じるかをインタラクティブに注釈付けできるツール「PIMTool」を開発し、178...",
@@ -4593,6 +4613,16 @@
       "feedUrl": "https://qiita.com/tags/glsl/feed",
       "siteUrl": "https://qiita.com",
       "articles": [
+        {
+          "id": "https://qiita.com/Yuu_you/items/7395e96b72f3463d5152",
+          "author": null,
+          "description": "みなさんはshaderのやる気があります（断定）\n\n皆さんはshaderのやる気があるのでしょうか＿＿＿？\nこの多忙を極める現代、わざわざこの記事に来たという事は皆さんはshaderをやる気があります。\n\\text{ ～Q.E.D.証明完了～ }\n\nみなさんはshad...",
+          "link": "https://qiita.com/Yuu_you/items/7395e96b72f3463d5152",
+          "publishedOn": "2026-12-20T15:13:48.000Z",
+          "wordCount": 2877,
+          "title": "shadertoyで入門するライティング",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MjQ5NDc5JTJGODU0MzJlNmQ2NDg2Y2NhODcwNjJmZDk4YWVmNWMzY2Y5NTUwMjNlZiUyRnhfbGFyZ2UucG5nJTNGMTc5NTMyMzc5ND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NzI0MjhkMjgyODc2YmEwYjFhZTVlYmYzNTQ5NDViOTE%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D65369ec7e9e5188e7b8ce0a1727693d6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9c2hhZGVydG95JUUzJTgxJUE3JUU1JTg1JUE1JUU5JTk2JTgwJUUzJTgxJTk5JUUzJTgyJThCJUUzJTgzJUE5JUUzJTgyJUE0JUUzJTgzJTg2JUUzJTgyJUEzJUUzJTgzJUIzJUUzJTgyJUIwJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NzA4ZmE3ZDIxYWEzODc1YmE0NWE2YTE3NWM3YjE3ZDc&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBZdXVfeW91JnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9Zjk4MTAyMDRhMThkNDUxYjI2OWY5MmQ0ZTFiMTkwZmQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=55f16d20c53735d5fae0b50ec79cee11"
+        },
         {
           "id": "https://qiita.com/purplemaple/items/2d9dd63df9b78c2d4497",
           "author": null,
@@ -7119,21 +7149,6 @@
           "wordCount": 552,
           "title": "KeyShot Studio 2026.3 がリリース！AIエージェント、クラウドストレージ、Part Variationsなど",
           "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/keyshot-2026-3-eyecatch.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=68950",
-          "author": ".me",
-          "description": "2026年11月20日（現地時間）- 3Dアーティストの Joseph Fagan 氏が始めた、Blender の画面をモーションデザイン向けのレイアウトに組み替える無料のアドオン「Blenda 4D」が、オープンソース […]",
-          "link": "https://cginterest.com/2026/11/21/blenda-4d/",
-          "publishedOn": "2026-11-21T01:20:22.000Z",
-          "wordCount": 659,
-          "title": "Blender を Cinema 4D のようなUIにする無料アドオン「Blenda 4D」がオープンソースで公開！",
-          "enclosure": {
-            "url": "https://cginterest.com/wp-content/uploads/2026/11/Blende4d-Bend1.mp4",
-            "length": "102899",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/blenda4d-eyecatch-d.webp"
         }
       ]
     }

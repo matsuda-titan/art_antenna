@@ -530,6 +530,126 @@
       "siteUrl": "https://3dnchu.com",
       "articles": [
         {
+          "id": "https://3dnchu.com/?p=1071679",
+          "author": "Ymt3D -3dnchu-",
+          "description": "2026年12月17日、Hyperbond Studioが「Angelo 3.0」を公開しました。AIエージェントと一緒に3D制作を進められるBlenderフォークで、通常の手作業も高速化。3.0ではUnreal Engine 5.9によるレンダリング連携や、レイヤー式のPBRペイントが加わりました […]\n続きを読む",
+          "link": "https://3dnchu.com/archives/angelo-3-0/",
+          "publishedOn": "2026-12-20T06:41:52.000Z",
+          "wordCount": 7788,
+          "title": "Angelo 3.0 | AIエージェント内蔵の高速Blenderフォーク！UE5.9レンダリング連携を追加",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/angelo-3-0-news-pickup.mp4",
+            "length": "4878816",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/angelo-3-0-eyecatch-1.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1071342",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Prithvi-Web氏が、Claude Codeを使ってマンハッタンの街並みをBlender上に再構築した短編「Cinematic City」を公開しています。10秒の完成映像に加え、Blenderシーン、生成コード、15章の制作ガイドも配布されています。",
+          "link": "https://3dnchu.com/archives/cinematic-city-blender/",
+          "publishedOn": "2026-12-20T04:30:06.000Z",
+          "wordCount": 7863,
+          "title": "Cinematic City | コードでAbrar Ahmed氏の作品を完成動画から再構築！マンハッタンの映像とBlenderシーンを公開！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/cinematic-city-blender-news-pickup.mp4",
+            "length": "1752009",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/cinematic-city-blender-eyecatch-1.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1071337",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Voyagerが、Blenderの剛体シーンをベイクし、破砕や破片・粉じんの表現も扱えるオープンソースの物理エンジン「Physika」を公開しています。",
+          "link": "https://3dnchu.com/archives/physika/",
+          "publishedOn": "2026-12-20T04:02:26.000Z",
+          "wordCount": 7594,
+          "title": "Physika 0.2.1 | Blenderの剛体シミュレーションをJoltでベイクできる無料の物理エンジン！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/physika-official-preview-news-pickup.mp4",
+            "length": "3749056",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/physika-official-montage-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1071411",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Appleとカリフォルニア大学リバーサイド校の研究チームが、1枚の画像から3Dを生成する「FLiTo」のデモ用コードと学習済みモデルを公開しました。",
+          "link": "https://3dnchu.com/archives/apple-flito/",
+          "publishedOn": "2026-12-20T03:59:46.000Z",
+          "wordCount": 7573,
+          "title": "FLiTo | Appleらが画像1枚を1ステップで3D化するモデルを公開！AppleシリコンのMacでも実行可能",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/apple-flito-news-pickup-1.mp4",
+            "length": "708736",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/apple-flito-eyecatch-1.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1071416",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Avetis Zakharyan氏のオープンソース3Dキャラクターエディター「Humanoit」が1.1に更新。顔・髪・衣装をブラウザーで編集できるツールに、足の筋肉・脂肪・腱を扱う詳細な構造モデルが加わりました。",
+          "link": "https://3dnchu.com/archives/humanoit/",
+          "publishedOn": "2026-12-20T03:52:09.000Z",
+          "wordCount": 7771,
+          "title": "Humanoit 1.1 | 顔・髪・服をブラウザーで編集できるOSSの3Dキャラクターエディター！足の筋肉・脂肪・腱もモデル化",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/humanoit-news-pickup.mp4",
+            "length": "1112051",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/humanoit-eyecatch-1.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1071404",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Bohan Zeng氏らが、形の異なる3Dモデルにリグを付け、指示どおりの動きを生成する研究「3AGameFactory-Motion」を公開。実装と評価用データ「DivDynBench」も公開されています。",
+          "link": "https://3dnchu.com/archives/3agamefactory-motion/",
+          "publishedOn": "2026-12-20T03:39:46.000Z",
+          "wordCount": 7536,
+          "title": "3AGameFactory-Motion | 人型から翼のある生物や機械まで！AIエージェントでリグと複雑な動きを生成する研究",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/3agamefactory-motion-news-pickup.mp4",
+            "length": "917416",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/3agamefactory-motion-eyecatch-1.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1071375",
+          "author": "Ymt3D -3dnchu-",
+          "description": "HarukiExplorer氏が、火花や煙、アニメーションするシェーダーを組み合わせてゲーム用の3Dエフェクトを作れる「TsubuNova」をMITライセンスで公開しています！ローカル版はオフラインで動作し、ゲームエンジンやBlender、APIキーなしで制作できます。インストール不要のWebデモも公開されています！",
+          "link": "https://3dnchu.com/archives/tsubunova/",
+          "publishedOn": "2026-12-20T03:06:21.000Z",
+          "wordCount": 7685,
+          "title": "TsubuNova | ブラウザーで3Dエフェクトを作れる無料＆オープンソースのVFXエディタ！Unreal Engine・Unity・Godotへの出力や透過PNGフリップブックに対応！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/tsubunova-news-pickup.mp4",
+            "length": "3140810",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/tsubunova-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1071334",
+          "author": "Ymt3D -3dnchu-",
+          "description": "TiElixir氏が、スマホで撮影した動画から実空間をBlender上に再構築するAIエージェント向けスキル「blender-anything」をGitHubで公開しています。",
+          "link": "https://3dnchu.com/archives/blender-anything/",
+          "publishedOn": "2026-12-20T03:05:07.000Z",
+          "wordCount": 7524,
+          "title": "blender-anything | スマホ動画から編集できるBlenderシーンを再構築するAIエージェントスキル",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/blender-anything-news-pickup.mp4",
+            "length": "3006243",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/blender-anything-eyecatch.webp"
+        },
+        {
           "id": "https://3dnchu.com/?p=1071281",
           "author": "Ymt3D -3dnchu-",
           "description": "2026年12月15日、Sean Pinnock氏が、AIエージェントによるゲームの制作・実行・検証を前提に設計されたRust製ゲームエンジン「Talos Engine」を発表しました！現在は招待制の早期アクセスを提供中です！ Talos Engine Talos Engineは、AIエージェントに […]\n続きを読む",
@@ -4474,6 +4594,16 @@
       "siteUrl": "https://qiita.com",
       "articles": [
         {
+          "id": "https://qiita.com/purplemaple/items/2d9dd63df9b78c2d4497",
+          "author": null,
+          "description": "こんにちは、台湾の個人開発者・紫楓（Purple Maple）です。Qiita への初投稿として、先日公開したブラウザ完結型の無料ライブ壁紙メーカー Live Wallpaper Studio v1.2.4 で実際につまずいたシェーダー設計と改修ログをまとめます。\nお気に入...",
+          "link": "https://qiita.com/purplemaple/items/2d9dd63df9b78c2d4497",
+          "publishedOn": "2026-12-20T07:15:59.000Z",
+          "wordCount": 867,
+          "title": "登録不要・ブラウザ完結で立ち絵を動かすWebGL2シェーダー設計（まばたき＆水波紋防止マスク実録）",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSXBLSVBFYV94VER0V01BOUVVbXJYeURHOTd6TXdWV0w2MHZ2N1k4TkhRTUFLckd2c01PQSUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz00YjM4ZGU0N2MwY2U2ZjdiN2FhMzk5NmI1OWI0YzU2Yw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df71569f0a0e56f5bea8f31d565ab73df?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JTk5JUJCJUU5JThDJUIyJUU0JUI4JThEJUU4JUE2JTgxJUUzJTgzJUJCJUUzJTgzJTk2JUUzJTgzJUE5JUUzJTgyJUE2JUUzJTgyJUI2JUU1JUFFJThDJUU3JUI1JTkwJUUzJTgxJUE3JUU3JUFCJThCJUUzJTgxJUExJUU3JUI1JUI1JUUzJTgyJTkyJUU1JThCJTk1JUUzJTgxJThCJUUzJTgxJTk5V2ViR0wyJUUzJTgyJUI3JUUzJTgyJUE3JUUzJTgzJUJDJUUzJTgzJTgwJUUzJTgzJUJDJUU4JUE4JUFEJUU4JUE4JTg4JUVGJUJDJTg4JUUzJTgxJUJFJUUzJTgxJUIwJUUzJTgxJTlGJUUzJTgxJThEJUVGJUJDJTg2JUU2JUIwJUI0JUU2JUIzJUEyJUU3JUI0JThCJUU5JTk4JUIyJUU2JUFEJUEyJUUzJTgzJTlFJUUzJTgyJUI5JUUzJTgyJUFGJUU1JUFFJTlGJUU5JThDJUIyJUVGJUJDJTg5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZjQ1MjgxNmM3ZWY3NTEyYWI5ODZjYWU1MzFhYjc0MTA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBwdXJwbGVtYXBsZSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWY4ZTExMGY5MmNhYWI5Y2FhMGEzNTYzYmQ0NTk3NTNm&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a88ae3bfe8d7414edacccf047c9f0730"
+        },
+        {
           "id": "https://qiita.com/unz47/items/4e62a2c6993f50142118",
           "author": null,
           "description": "Three.js Advent Calendar 2026 の 17 日目の記事です。\n\nはじめに\nunz47 です。GLSL のフラグメントシェーダーを書いて、ブラウザで動く作品として公開できるサイト shaders.art を、個人で作っています。\n\n投稿する人が書...",
@@ -5015,6 +5145,71 @@
       "feedUrl": "https://cginterest.com/feed/",
       "siteUrl": "https://cginterest.com",
       "articles": [
+        {
+          "id": "https://cginterest.com/?p=73525",
+          "author": ".me",
+          "description": "無料で使えるCG制作のツールやアドオンをまとめて紹介するコーナーです。 今回は、12月上旬から中旬にかけて公開・更新されたものをまとめています。MayaのビューポートにUnreal Engineの絵を出す「Live Un […]",
+          "link": "https://cginterest.com/2026/12/20/cg-tools-roundup-2026-12-20/",
+          "publishedOn": "2026-12-20T02:19:00.000Z",
+          "wordCount": 636,
+          "title": "無料のCGツール・アドオン新着まとめ（2026年12月20日）",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/luv-playblast-compare.mp4",
+            "length": "671912",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/cg-tools-roundup-2026-12-20-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=73532",
+          "author": ".me",
+          "description": "2026年12月17日（現地時間）- Blenderの公式開発者ブログで、「Story Tools」の解説記事が公開されました。Habib Gahbiche氏による記事で、制作事例からワークフローを支える機能、今後の改善 […]",
+          "link": "https://cginterest.com/2026/12/20/blender-story-tools/",
+          "publishedOn": "2026-12-19T23:37:00.000Z",
+          "wordCount": 461,
+          "title": "Blenderで2Dと3Dを融合したストーリーボード制作「Story Tools」解説と今後の予定",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/storytools-cowboi.mp4",
+            "length": "480251",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/blender-story-tools-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=73547",
+          "author": ".me",
+          "description": "2026年12月17日（現地時間）- 3D生成AI「Meshy」を手がけるMeshyは、three.jsのプロジェクトをパストレーシングやネイティブアプリで動かすオープンソースのランタイム「ThreeRT」のクライアント […]",
+          "link": "https://cginterest.com/2026/12/20/threert-0-6-0/",
+          "publishedOn": "2026-12-19T22:29:00.000Z",
+          "wordCount": 471,
+          "title": "Meshy、three.jsをパストレース＆アプリ化するOSS「ThreeRT 0.6.0」を公開！",
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/threert-eyecatch-v2.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=73343",
+          "author": ".me",
+          "description": "2026年12月15日（現地時間）- Physical Addonsは、Blender向けの物理ベースの空と大気のアドオン「Physical Atmosphere²」の大型アップデート、バージョン4.0のベータ（4.0. […]",
+          "link": "https://cginterest.com/2026/12/19/physical-atmosphere-4-0-beta/",
+          "publishedOn": "2026-12-19T09:05:48.000Z",
+          "wordCount": 478,
+          "title": "Physical Atmosphere² 4.0 ベータが公開！雲の全面刷新やオーロラの追加など",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/physical-atmosphere-4-0-new-ui.mp4",
+            "length": "0",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/physical-atmosphere-4-0-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=73498",
+          "author": ".me",
+          "description": "2026年12月7日（現地時間）- Appleの研究者らは、1枚の写真を、物体ごとの透明度付きのレイヤーと、物体を取り除いた背景に分ける手法「PhotoPeel」の論文を公開しました。 PhotoPeel とは Phot […]",
+          "link": "https://cginterest.com/2026/12/19/apple-photopeel/",
+          "publishedOn": "2026-12-19T08:47:06.000Z",
+          "wordCount": 353,
+          "title": "Apple、写真を物体ごとの透明レイヤーと背景に分ける「PhotoPeel」を公開！",
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/photopeel-eyecatch.webp"
+        },
         {
           "id": "https://cginterest.com/?p=73344",
           "author": ".me",
@@ -6939,96 +7134,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/blenda4d-eyecatch-d.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=68931",
-          "author": ".me",
-          "description": "Xane Studiosは、Blender向けのキャラクター作成アドオン「Eden | Ultimate Character Studio」を、Superhiveでリリースしました。 Eden とは Edenは、Blen […]",
-          "link": "https://cginterest.com/2026/11/20/eden-blender/",
-          "publishedOn": "2026-11-20T10:59:00.000Z",
-          "wordCount": 423,
-          "title": "Blender向けキャラクター作成アドオン「Eden」が登場！AIで生成したモデルを取り込む「Eden Wrap」も",
-          "enclosure": {
-            "url": "https://cginterest.com/wp-content/uploads/2026/11/eden-create-base.mp4",
-            "length": "224840",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/eden-eyecatch.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=68883",
-          "author": ".me",
-          "description": "2026年10月21日（現地時間） – 3Dペイント・スカルプトソフト「3DCoat」で知られる Pilgway は、STEPなどのCADデータを四角ポリゴン中心のメッシュに変換する新しいツール「CADQua […]",
-          "link": "https://cginterest.com/2026/11/20/cadquader-beta/",
-          "publishedOn": "2026-11-20T10:14:59.000Z",
-          "wordCount": 523,
-          "title": "CADデータをクアッドメッシュに変換する「CADQuader」、Pilgway が無料ベータを公開中",
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/cadquader-beta-eyecatch.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=68887",
-          "author": ".me",
-          "description": "全国のパソコン工房・グッドウィルの店舗とWEBサイトにて、「超 ブラックフライデーセール」が開催されています。BTOパソコンは12月4日（金）まで、WEBのPCパーツ・周辺機器は11月21日（土）から11月27日（金）ま […]",
-          "link": "https://cginterest.com/2026/11/20/pckoubou-black-friday-2026/",
-          "publishedOn": "2026-11-20T09:54:33.000Z",
-          "wordCount": 482,
-          "title": "パソコン工房「超 ブラックフライデーセール」が開催！最大50,000円引きのクリエイター向けパソコンとPCパーツをピックアップ",
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/pckobo-blackfriday-2026-eyecatch-frame.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=68842",
-          "author": ".me",
-          "description": "2026年11月18日（現地時間）- Comfy Orgは、ノードベースの画像・動画生成ツール「ComfyUI」のクラウド版「Comfy Cloud」で、チームが用意したカスタムノードやモデル、LoRAをまとめた独自の環 […]",
-          "link": "https://cginterest.com/2026/11/20/comfy-cloud-custom-builds/",
-          "publishedOn": "2026-11-20T08:40:44.000Z",
-          "wordCount": 471,
-          "title": "Comfy Cloud に「Custom Build」が登場！独自のカスタムノードやLoRAをクラウドのGPUで実行",
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/comfy-cloud-custom-build-youtube.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=68861",
-          "author": ".me",
-          "description": "2026年11月9日（現地時間）- Comfy Orgは、ノードベースの画像・動画生成ツール「ComfyUI」に10月に加えた細かな改善についての説明をブログで公開しました。 10月の改善の概要とハイライト ComfyU […]",
-          "link": "https://cginterest.com/2026/11/20/comfyui-october-2026-updates/",
-          "publishedOn": "2026-11-20T08:37:32.000Z",
-          "wordCount": 481,
-          "title": "ComfyUI 10月の改善まとめ！Branchノード、LoRAスタック、LLM生成が最大約2倍に",
-          "enclosure": {
-            "url": "https://cginterest.com/wp-content/uploads/2026/11/comfyui-branch-node.mp4",
-            "length": "86930",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/comfyui-october-november-2026-eyecatch-d.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=68395",
-          "author": ".me",
-          "description": "CG・映像・生成AIのソフトや素材、PCのブラックフライデー・サイバーマンデーのセールをまとめました。見つけたセールから順に足していきます。",
-          "link": "https://cginterest.com/2026/11/20/black-friday-2026/",
-          "publishedOn": "2026-11-20T02:31:30.000Z",
-          "wordCount": 535,
-          "title": "ブラックフライデー 2026 CG・映像ソフトとアセットのセールまとめ（随時更新）",
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/bf2026-eyecatch-gold-1280x720-1.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=68827",
-          "author": ".me",
-          "description": "2026年11月19日（現地時間）- Boris FX は、ロトスコープ・デジタルペイントソフト「Silhouette」の最新バージョン「Silhouette 2027」をリリースしました。 主な新機能 Silhouet […]",
-          "link": "https://cginterest.com/2026/11/20/silhouette-2027/",
-          "publishedOn": "2026-11-20T01:10:43.000Z",
-          "wordCount": 925,
-          "title": "Silhouette 2027 がリリース！人体のロトを自動で作る Body ML、AIで不要物を消す Video Inpaint ML など",
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/silhouette-2027-eyecatch.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=68812",
-          "author": ".me",
-          "description": "2026年11月18日（現地時間）- Googleは、Gemini 4 シリーズの新しいモデル「Gemini 4 Neon」を発表し、Gemini API や Gemini アプリなどで提供を開始しました。 Gemini […]",
-          "link": "https://cginterest.com/2026/11/20/gemini-4-neon/",
-          "publishedOn": "2026-11-20T00:17:14.000Z",
-          "wordCount": 776,
-          "title": "Google、Gemini 4 Neon を発表！Blender MCP での3Dシーン作成やスキーシミュレーター、先に出た Carbon の Blender 活用例も",
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/gemini-4-neon-eyecatch.webp"
         }
       ]
     }

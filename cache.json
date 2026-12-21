@@ -500,6 +500,21 @@
       "siteUrl": "https://3dnchu.com",
       "articles": [
         {
+          "id": "https://3dnchu.com/?p=1071863",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Juggernaute氏が開発する、リアルタイムパストレーシング専用のゲームエンジン「RayEngine」がアルファ公開。空や雲、霧、水面まで同じ光の計算で描画し、シーン編集からWindows向けゲームの書き出しまで行えます。",
+          "link": "https://3dnchu.com/archives/rayengine/",
+          "publishedOn": "2026-12-21T08:38:29.000Z",
+          "wordCount": 7644,
+          "title": "RayEngine 0.1.7 Alpha | リアルタイムパストレーシングを標準にした無料＆オープンソースのゲームエンジン",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/rayengine-eyecatch.webp",
+            "length": "799476",
+            "type": "image/jpg"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/rayengine-eyecatch.webp"
+        },
+        {
           "id": "https://3dnchu.com/?p=1071809",
           "author": "Ymt3D -3dnchu-",
           "description": "2026年12月20日、SamG氏がブラウザで動くプロシージャル植生ツール「TreeGen Studio 2.20.0」を公開しました。樹木の幹や枝を調整するだけでなく、地形を作って森を植え、Blenderやゲームエンジン向けに書き出せます。",
@@ -1346,6 +1361,26 @@
       "feedUrl": "https://cgworld.jp/atom.xml",
       "siteUrl": "https://cgworld.jp/",
       "articles": [
+        {
+          "id": "https://cgworld.jp/special-feature/2612-unity-meetup-2.html",
+          "author": null,
+          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
+          "link": "https://cgworld.jp/special-feature/2612-unity-meetup-2.html",
+          "publishedOn": "2026-12-21T08:45:00.000Z",
+          "wordCount": 717,
+          "title": "スキャンから自律生成、ドローン×XR、空間シミュレーションまで――現実空間を取り込み動かすUnity最前線「Unity Industry Meetup Tokyo #2」レポート - スペシャルコンテンツ",
+          "imageUrl": "https://cgworld.jp/special-feature/assets_c/2026/12/94f6526f983bb928acd367b1cc87d2e14d8ac209-thumb-1200x675-92198.jpg"
+        },
+        {
+          "id": "https://cgworld.jp/regular/202612-ueui-05.html",
+          "author": null,
+          "description": "",
+          "link": "https://cgworld.jp/regular/202612-ueui-05.html",
+          "publishedOn": "2026-12-21T05:04:00.000Z",
+          "wordCount": 898,
+          "title": "第5回：UIを動かそう！（4）ボタンの配置と個別設定 - 連載",
+          "imageUrl": "https://cgworld.jp/regular/assets_c/2026/09/9804d85a201551bc4cd90cc539ec941f8bef6e3f-thumb-1000x570-89402.jpg"
+        },
         {
           "id": "https://cgworld.jp/article/202612-dorohedoro-1.html",
           "author": null,
@@ -2203,6 +2238,16 @@
       "siteUrl": "https://tech.spark-creative.co.jp/",
       "articles": [
         {
+          "id": "https://tech.spark-creative.co.jp/entry/2026/12/21/153551",
+          "author": null,
+          "description": "🌟Introduction 🌟Always start a new session for a new topic. 🌟Always reference a file by its path rather than using '@' Why this hurts token usage: Test Project Setup Project copies to check file references Test Run Results 🌟Choose model and its efforts Compare Claude models with High effort Compare C…",
+          "link": "https://tech.spark-creative.co.jp/entry/2026/12/21/153551",
+          "publishedOn": "2026-12-21T06:35:51.000Z",
+          "wordCount": 1723,
+          "title": "Practical Token Optimization for Agentic AI",
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/7505913fd233574613adfa52ffaae7e100f76d2c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fspark-nitnaware-piyush%2F20261209%2F20261209211115.png"
+        },
+        {
           "id": "https://tech.spark-creative.co.jp/entry/2026/11/27/104035",
           "author": null,
           "description": "はじめに 前提 PCG(Procedural Content Generation Framework) 記事一覧 構造物を生やす PCGでメッシュ生成 PCGアセットの生成 建物を複数生やす タグを使った部分調整 タグをつける 個別調整 終わり はじめに こんにちは、クライアントエンジニアの下野です。 だいぶ期間が空きましたが今回も前回までに引き続きPCGで、複数のメッシュが一纏めになっているものを生やしていきます。 何か前回の記事でサブグラフやるとか書いてますが、気分が乗らなかったので次回以降に流します。（やらないかもしれない） 前提 エンジンのバージョンは5.7です。バージョンによっては…",
@@ -2219,6 +2264,16 @@
       "feedUrl": "https://modelinghappy.com/feed",
       "siteUrl": "https://modelinghappy.com",
       "articles": [
+        {
+          "id": "https://modelinghappy.com/?p=73242",
+          "author": "modelinghappy",
+          "description": "SG Adjacent Select Borschberry_さんが開発したSG Adjacent Selectは、Blenderで選択している頂点や辺、面の選択を解除して、その隣にある頂点や辺、面だけを選択出来る無料ア\nThe post SG Adjacent Select – Blenderで選択した頂点・辺・面から隣接する部分だけに選択範囲を移動出来る無料アドオン！ first appeared on 3DCG最新情報サイト MODELING HAPPY.",
+          "link": "https://modelinghappy.com/archives/73242",
+          "publishedOn": "2026-12-21T04:38:18.000Z",
+          "wordCount": 4602,
+          "title": "SG Adjacent Select – Blenderで選択した頂点・辺・面から隣接する部分だけに選択範囲を移動出来る無料アドオン！",
+          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/12/2026_12_21_SG_Adjacent_Select_001_01.jpg"
+        },
         {
           "id": "https://modelinghappy.com/?p=73238",
           "author": "modelinghappy",
@@ -3369,6 +3424,51 @@
       "siteUrl": "https://zenn.dev/topics/3dcg",
       "articles": [
         {
+          "id": "https://zenn.dev/regonn/articles/openusd-livrps-python",
+          "author": "regonn",
+          "description": "OpenUSD を勉強していると、同じ属性に複数の場所から値が書かれていて「結局どの値が使われるのか」で迷うことがあります。そのときの手がかりになるのが、合成の強さの順番を表す LIVRPS です。 ただ、文字で順番を覚えても、実際にどう効くのかはなかなか実感できません。そこでこの記事では、6種類の合成を1つのステージに全部入れ、一番強いものを1つずつ外しながら値がどう変わるかを Python で確かめます。私自身も学びながら書いているので、同じところでつまずいている方の参考になればうれしいです。 usd-core（OpenUSD の Python パッケージ）だけで動きます。ファイルは...",
+          "link": "https://zenn.dev/regonn/articles/openusd-livrps-python",
+          "publishedOn": "2026-12-21T01:51:46.000Z",
+          "wordCount": 1451,
+          "title": "OpenUSD の合成の強さ「LIVRPS」を Python で1つずつ確かめる",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--XDf3An4X--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:OpenUSD%2520%25E3%2581%25AE%25E5%2590%2588%25E6%2588%2590%25E3%2581%25AE%25E5%25BC%25B7%25E3%2581%2595%25E3%2580%258CLIVRPS%25E3%2580%258D%25E3%2582%2592%2520Python%2520%25E3%2581%25A71%25E3%2581%25A4%25E3%2581%259A%25E3%2581%25A4%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:regonn%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2h1bl9tOWplUnNpV2ZSUEJ0SDVSMkZoenJwaXFPc0dueTRyaHJoQ3VRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--XDf3An4X--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:OpenUSD%2520%25E3%2581%25AE%25E5%2590%2588%25E6%2588%2590%25E3%2581%25AE%25E5%25BC%25B7%25E3%2581%2595%25E3%2580%258CLIVRPS%25E3%2580%258D%25E3%2582%2592%2520Python%2520%25E3%2581%25A71%25E3%2581%25A4%25E3%2581%259A%25E3%2581%25A4%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:regonn%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2h1bl9tOWplUnNpV2ZSUEJ0SDVSMkZoenJwaXFPc0dueTRyaHJoQ3VRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
+          "id": "https://zenn.dev/s_hashida/articles/c2b106b243411d",
+          "author": "s_hashida",
+          "description": "前回は、点群の位置合わせ結果を評価する方法について説明しました。 その中で、最近傍点までの距離が閾値以内に入った点の割合を、 として求めました。 ただし、この割合は点密度の影響を受けます。 例えば、建物の正面と側面の面積が同じであっても、正面に900点、側面に100点が分布していたとします。 このとき、正面の点だけが閾値以内に入れば、その割合は90%になります。 しかし、建物の正面と側面という2つの面に注目すれば、閾値以内に入った点が分布しているのは、片方の面だけです。 では、点が多く存在する場所も、少なく存在する場所も、同じ大きさの空間を単位として扱うことはできないでしょうか。 例えば...",
+          "link": "https://zenn.dev/s_hashida/articles/c2b106b243411d",
+          "publishedOn": "2026-12-20T21:56:05.000Z",
+          "wordCount": 2213,
+          "title": "フォトグラメトリ数学｜76　Voxelとは何か～空間を格子に区切って点群を整理する～",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--Dg2kSosR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2595%25E3%2582%25A9%25E3%2583%2588%25E3%2582%25B0%25E3%2583%25A9%25E3%2583%25A1%25E3%2583%2588%25E3%2583%25AA%25E6%2595%25B0%25E5%25AD%25A6%25EF%25BD%259C76%25E3%2580%2580Voxel%25E3%2581%25A8%25E3%2581%25AF%25E4%25BD%2595%25E3%2581%258B%25EF%25BD%259E%25E7%25A9%25BA%25E9%2596%2593%25E3%2582%2592%25E6%25A0%25BC%25E5%25AD%2590%25E3%2581%25AB%25E5%258C%25BA%25E5%2588%2587%25E3%2581%25A3%25E3%2581%25A6%25E7%2582%25B9%25E7%25BE%25A4%25E3%2582%2592%25E6%2595%25B4%25E7%2590%2586%25E3%2581%2599%25E3%2582%258B%25EF%25BD%259E%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:s_hashida%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2QwNzQxMzlkMjguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--Dg2kSosR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2595%25E3%2582%25A9%25E3%2583%2588%25E3%2582%25B0%25E3%2583%25A9%25E3%2583%25A1%25E3%2583%2588%25E3%2583%25AA%25E6%2595%25B0%25E5%25AD%25A6%25EF%25BD%259C76%25E3%2580%2580Voxel%25E3%2581%25A8%25E3%2581%25AF%25E4%25BD%2595%25E3%2581%258B%25EF%25BD%259E%25E7%25A9%25BA%25E9%2596%2593%25E3%2582%2592%25E6%25A0%25BC%25E5%25AD%2590%25E3%2581%25AB%25E5%258C%25BA%25E5%2588%2587%25E3%2581%25A3%25E3%2581%25A6%25E7%2582%25B9%25E7%25BE%25A4%25E3%2582%2592%25E6%2595%25B4%25E7%2590%2586%25E3%2581%2599%25E3%2582%258B%25EF%25BD%259E%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:s_hashida%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2QwNzQxMzlkMjguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
+          "id": "https://zenn.dev/motionclerk/articles/beb5c3e7de4b31",
+          "author": "Motion Clerk",
+          "description": "私たちは、3Dキャラクターにリグを設定してアニメーションを付ける、ブラウザ上のツール Motion Clerk を作っています。私たちの自動フェイシャルリグを、テスト用に運用しているAIエージェントの GPT-6.3 Astra に渡して、確認してもらいました。彼女に渡したのは、素のキャラクターファイルと、4文の指示です。彼女はエクスポートを Blender で確認し、1回目のテストを5点満点中3.5点、2回目のテストを4点と採点しました。2本のレポートを、彼女が挙げた欠点をすべて添えて、以下に載せます。 執筆：Motion Clerk チーム。テストは2026年12月17日に実施しまし...",
+          "link": "https://zenn.dev/motionclerk/articles/beb5c3e7de4b31",
+          "publishedOn": "2026-12-20T16:53:53.000Z",
+          "wordCount": 1069,
+          "title": "GPT-6.3 Astra に自動フェイシャルリグをテストしてもらいました：星3.5",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--M-CJihWa--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:GPT-6.3%2520Astra%2520%25E3%2581%25AB%25E8%2587%25AA%25E5%258B%2595%25E3%2583%2595%25E3%2582%25A7%25E3%2582%25A4%25E3%2582%25B7%25E3%2583%25A3%25E3%2583%25AB%25E3%2583%25AA%25E3%2582%25B0%25E3%2582%2592%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%2597%25E3%2581%25A6%25E3%2582%2582%25E3%2582%2589%25E3%2581%2584%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%25EF%25BC%259A%25E6%2598%259F3.5%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Motion%2520Clerk%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2YwZTRkNjdmNGEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--M-CJihWa--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:GPT-6.3%2520Astra%2520%25E3%2581%25AB%25E8%2587%25AA%25E5%258B%2595%25E3%2583%2595%25E3%2582%25A7%25E3%2582%25A4%25E3%2582%25B7%25E3%2583%25A3%25E3%2583%25AB%25E3%2583%25AA%25E3%2582%25B0%25E3%2582%2592%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%2597%25E3%2581%25A6%25E3%2582%2582%25E3%2582%2589%25E3%2581%2584%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%25EF%25BC%259A%25E6%2598%259F3.5%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Motion%2520Clerk%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2YwZTRkNjdmNGEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
           "id": "https://zenn.dev/renderjanction/articles/a87e7edef9a2be",
           "author": "render.janction.jp",
           "description": "JANCTION Render（AI エージェントから Blender をクラウドの GPU で描くサービス）で、よくある頼み方を 10 通り試しました。12 月 15 日と 17 日に本番で描いた実測です。料金は定価（GPU 秒 × 0.1 円）で書いています。 「頼んでから完成まで」は GPU の空き待ちを含みます。混んでいるときは待ちが延びます。 手元の PC が遅くて外観の案を見せられない、という場面です。Claude Code に「この家の外観を 1 枚描いて」と台本ごと頼むと、まず数秒の試し描きで構図を確かめ、それから 1920x1080 の 1 枚を描きました。1 円、6 ...",
@@ -3767,6 +3867,21 @@
       "feedUrl": "https://zenn.dev/topics/usd/feed",
       "siteUrl": "https://zenn.dev/topics/usd",
       "articles": [
+        {
+          "id": "https://zenn.dev/regonn/articles/openusd-livrps-python",
+          "author": "regonn",
+          "description": "OpenUSD を勉強していると、同じ属性に複数の場所から値が書かれていて「結局どの値が使われるのか」で迷うことがあります。そのときの手がかりになるのが、合成の強さの順番を表す LIVRPS です。 ただ、文字で順番を覚えても、実際にどう効くのかはなかなか実感できません。そこでこの記事では、6種類の合成を1つのステージに全部入れ、一番強いものを1つずつ外しながら値がどう変わるかを Python で確かめます。私自身も学びながら書いているので、同じところでつまずいている方の参考になればうれしいです。 usd-core（OpenUSD の Python パッケージ）だけで動きます。ファイルは...",
+          "link": "https://zenn.dev/regonn/articles/openusd-livrps-python",
+          "publishedOn": "2026-12-21T01:51:46.000Z",
+          "wordCount": 1451,
+          "title": "OpenUSD の合成の強さ「LIVRPS」を Python で1つずつ確かめる",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--XDf3An4X--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:OpenUSD%2520%25E3%2581%25AE%25E5%2590%2588%25E6%2588%2590%25E3%2581%25AE%25E5%25BC%25B7%25E3%2581%2595%25E3%2580%258CLIVRPS%25E3%2580%258D%25E3%2582%2592%2520Python%2520%25E3%2581%25A71%25E3%2581%25A4%25E3%2581%259A%25E3%2581%25A4%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:regonn%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2h1bl9tOWplUnNpV2ZSUEJ0SDVSMkZoenJwaXFPc0dueTRyaHJoQ3VRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--XDf3An4X--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:OpenUSD%2520%25E3%2581%25AE%25E5%2590%2588%25E6%2588%2590%25E3%2581%25AE%25E5%25BC%25B7%25E3%2581%2595%25E3%2580%258CLIVRPS%25E3%2580%258D%25E3%2582%2592%2520Python%2520%25E3%2581%25A71%25E3%2581%25A4%25E3%2581%259A%25E3%2581%25A4%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:regonn%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2h1bl9tOWplUnNpV2ZSUEJ0SDVSMkZoenJwaXFPc0dueTRyaHJoQ3VRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
         {
           "id": "https://zenn.dev/yohawing/articles/ai-3d-scene-workflow",
           "author": "yohawing",
@@ -4722,16 +4837,6 @@
           "wordCount": 2972,
           "title": "Three.jsで幻想的な夜の風景を描く",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTI3OTg5JTJGNGRkNmU4NzFiYTAzMzUxN2ViYWE3OGJmNjViYzYwNGFmYzg3NWZkYiUyRnhfbGFyZ2UucG5nJTNGMTc5NDQ3MDk2Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NDFmMzc4MGMxZGY4ODhjMzMzYTMwZmQ3Yzk0NTBiNzQ%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY1ZTI1YmZmZDE5MzQwZDc1ZWQzM2YyY2FkNzQ3NDMyODIzOTdiODA3JTJGb3JpZ2luYWwuanBnJTNGMTc2MTkxMzI1Mj9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz04ZWE5YjAzMzdiMTE0NjM1MzZmOWJjMzc3NGQ1NDBiMg%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D60df4e232541a8391d3f7e45e3d9d4b1?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VGhyZWUuanMlRTMlODElQTclRTUlQjklQkIlRTYlODMlQjMlRTclOUElODQlRTMlODElQUElRTUlQTQlOUMlRTMlODElQUUlRTklQTIlQTglRTYlOTklQUYlRTMlODIlOTIlRTYlOEYlOEYlRTMlODElOEYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz02N2JlMzI4YTkxNTYyZDZkMTg1NzJlNjdiNzZjYjE5ZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmdWppbWl5YS1kZXYmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz01OGVkOTYyNzVlOTY1ZDkyZmY0YmI5MjYwZDU0NzFiYQ&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=SkFJU1QgVGVjaCDjgrXjg7zjgq_jg6s&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%233A3C3C&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=4f37f6cfd2f7e93a86179ad89ce7b46d"
-        },
-        {
-          "id": "https://qiita.com/YKVKDX12/items/3f259fd485398e4839e4",
-          "author": null,
-          "description": "コンピュートシェーダーとは？\nGPUで3DCGに限らず汎用的な計算をできるシェーダーのことを言う\nGPUで汎用的な計算をすることをGPGPUとよぶ\nコンピュートシェーダーの実行空間は、ホストAPIから起動される「ワークグループ（Work Group）」の集合からなるグロー...",
-          "link": "https://qiita.com/YKVKDX12/items/3f259fd485398e4839e4",
-          "publishedOn": "2026-11-21T21:20:40.000Z",
-          "wordCount": 683,
-          "title": "Vulkan Basic Programming GLSL ComputeShader",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnBicy50d2ltZy5jb20lMkZwcm9maWxlX2ltYWdlcyUyRjk1NjUzNTU5Mzc3NjgyNDMyMSUyRjZKUkVNZ1BpX25vcm1hbC5qcGc_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTFlNGQwMTBjYTFkZTU5OWNmNzdmZDVhYTI3NjMwM2I0%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D373a03db911f7af0ce88b6917ff32871?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VnVsa2FuJTIwQmFzaWMlMjBQcm9ncmFtbWluZyUyMEdMU0wlMjBDb21wdXRlU2hhZGVyJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NzY0ODEzZGRjZDQ1YTYwMzk0M2FmMWRlYzFmYzQ3YzA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBZS1ZLRFgxMiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTg5MDU4ZmFjYTkxMzE2Yjk4ZjA0NDYzZDdhZDQ4NDli&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=64d94f1090e54140315afc5090c31899"
         }
       ]
     },
@@ -5149,6 +5254,16 @@
       "siteUrl": "https://3d.crdg.jp/env/",
       "articles": [
         {
+          "id": "https://3d.crdg.jp/env/?p=11051",
+          "author": "Makito.Noguchi",
+          "description": "今記事の目的 ・Vellumを使用した布の作り方を紹介します。 Vellumの基本的な仕組み ① Geometry シミュレーションさせたいモデルです […]\n続きを読む\n投稿 【Houdini】布のシミュレーション① は エンホリ - ENVIRONMENT HOLIC｜C&R Creative Studios に最初に表示されました。",
+          "link": "https://3d.crdg.jp/env/2026/12/21/11051/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2580%2590houdini%25e3%2580%2591%25e5%25b8%2583%25e3%2581%25ae%25e3%2582%25b7%25e3%2583%259f%25e3%2583%25a5%25e3%2583%25ac%25e3%2583%25bc%25e3%2582%25b7%25e3%2583%25a7%25e3%2583%25b3%25e2%2591%25a0",
+          "publishedOn": "2026-12-21T10:00:00.000Z",
+          "wordCount": 3285,
+          "title": "【Houdini】布のシミュレーション①",
+          "imageUrl": "https://3d.crdg.jp/env/wp-content/uploads/2026/12/11_Vellum_top.png"
+        },
+        {
           "id": "https://3d.crdg.jp/env/?p=10913",
           "author": "Kaho.Nobukawa",
           "description": "アルファ抜きのテクスチャを作成する時は、opacityを1にしたいレイヤーの下にその色に近しいベースカラーを設定したレイヤーを作りましょう。 例えば  […]\n続きを読む\n投稿 【Substance Painter】アルファ抜きテクスチャを作成する時の注意点 は エンホリ - ENVIRONMENT HOLIC｜C&R Creative Studios に最初に表示されました。",
@@ -5215,6 +5330,46 @@
       "feedUrl": "https://cginterest.com/feed/",
       "siteUrl": "https://cginterest.com",
       "articles": [
+        {
+          "id": "https://cginterest.com/?p=73771",
+          "author": ".me",
+          "description": "2026年12月20日（現地時間）- Tyson Ibele氏が開発する3ds Max向けのパーティクル・物理シミュレーションプラグイン「tyFlow」が、バージョン2.500へとアップデートされました。 tyFlow  […]",
+          "link": "https://cginterest.com/2026/12/21/tyflow-2-500/",
+          "publishedOn": "2026-12-21T06:02:29.000Z",
+          "wordCount": 463,
+          "title": "tyFlow v2.500 がリリース！GPU剛体エンジンIMPACT、V-Ray 7.5対応など",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/tyflow-impact-millions.mp4",
+            "length": "236235",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/tyflow-2-500-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=73754",
+          "author": ".me",
+          "description": "2026年12月17日（現地時間）- 『ブラザー・ベア』の共同監督として知られるアニメーターの Aaron Blaise 氏とプロデューサーの Nick Burch 氏が設立した「Creature Art Teacher […]",
+          "link": "https://cginterest.com/2026/12/21/paperpop/",
+          "publishedOn": "2026-12-21T05:57:46.000Z",
+          "wordCount": 483,
+          "title": "元ディズニーの監督が開発、ブラウザで手描きアニメを作れる「PaperPop」公開",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/paperpop-onion-skin.mp4",
+            "length": "127609",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/paperpop-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=73738",
+          "author": ".me",
+          "description": "2026年11月4日（現地時間）- Sandflowは、LLMが短いPythonのコードで3Dモデルを書くためのライブラリ「sand3d」と、そのコードで書き直した約10万点の3Dモデルのデータセットを、オープンソースで […]",
+          "link": "https://cginterest.com/2026/12/21/sand3d/",
+          "publishedOn": "2026-12-21T05:46:28.000Z",
+          "wordCount": 630,
+          "title": "AIがPythonで可動部付きの3Dモデルを作れる「sand3d」！約10万点のデータセットも",
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/sand3d-eyecatch.webp"
+        },
         {
           "id": "https://cginterest.com/?p=73713",
           "author": ".me",
@@ -7194,6 +7349,23 @@
           "wordCount": 595,
           "title": "無料のCGツール・アドオン新着まとめ（2026年11月22日）",
           "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/cg-tools-roundup-2026-11-22-eyecatch.webp"
+        }
+      ]
+    },
+    {
+      "title": "生成AIモデルくらべ 更新情報",
+      "feedUrl": "https://matsuda-titan.github.io/ArtResourceAIDiff/feed.xml",
+      "siteUrl": "https://matsuda-titan.github.io/ArtResourceAIDiff/",
+      "articles": [
+        {
+          "id": "20261221T100033209032Z",
+          "author": null,
+          "description": "現在 58 モデルを掲載しています。",
+          "link": "https://matsuda-titan.github.io/ArtResourceAIDiff/",
+          "publishedOn": "2026-12-21T10:00:33.000Z",
+          "wordCount": 118,
+          "title": "更新フィードを開始しました",
+          "imageUrl": null
         }
       ]
     }

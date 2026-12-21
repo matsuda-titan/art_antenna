@@ -2,10 +2,85 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-21T10:02:54.962Z</updated>
+    <updated>2026-12-21T17:23:34.132Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[屋外LEDキューブに自分のジェネラティブアート作品を映して楽しんだ話]]></title>
+        <id>https://zenn.dev/matsunagak/articles/b7219f5a7cc228</id>
+        <link href="https://zenn.dev/matsunagak/articles/b7219f5a7cc228"/>
+        <updated>2026-12-21T15:10:49.000Z</updated>
+        <summary type="html"><![CDATA[この記事はヌーラボブログリレー2026 冬 Techの21日目として投稿しています。 玉川高島屋S.C. 南館にある「LEDキューブ」を舞台にした、ジェネラティブアートのワークショップ「Open Cube Vol.3」に参加しました。この記事では、そこで制作した作品について、フラグメントシェーダーでやったことを中心に振り返ります。 実際にLEDキューブに作品が映っている様子 今回はいわゆるVibe Codingで実装しました。AIに見た目の要望を伝えて動かしてみて、気になるところをまた伝える、というやり取りを繰り返しました。最後はGUIで色や動きの速さなどを微調整しています。短い期間でも...]]></summary>
+        <author>
+            <name>matsunagak</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【Maya】MayaのUIを魔改造！PySideでMayaのUIをカスタマイズしてみた]]></title>
+        <id>https://3d.crdg.jp/tech/?p=7414</id>
+        <link href="https://3d.crdg.jp/tech/archives/7414"/>
+        <updated>2026-12-21T15:00:50.000Z</updated>
+        <summary type="html"><![CDATA[この記事はMaya Advent Calendar 2026 22日目の記事です 皆さん初めまして。 C&R Creative Studios […]
+続きを読む
+投稿 【Maya】MayaのUIを魔改造！PySideでMayaのUIをカスタマイズしてみた は TECH-COYOTE｜C&R Creative Studios に最初に表示されました。]]></summary>
+        <author>
+            <name>tozawa naoshige</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[自動演奏パイプオルガンを作る]]></title>
+        <id>https://zenn.dev/luup_developers/articles/iot-yamaguchi-20261222</id>
+        <link href="https://zenn.dev/luup_developers/articles/iot-yamaguchi-20261222"/>
+        <updated>2026-12-21T15:00:07.000Z</updated>
+        <summary type="html"><![CDATA[※この記事は Luup Advent Calendar 2026 の 22 日目の記事です。 だいぶ昔の話ですが、駅前の雑踏で不思議な楽器を演奏している人を見かけました。おじさんが木箱についたハンドルを回すと、オルゴールのように音楽が鳴るのです。あの楽器は手回しオルガンと呼ばれるもので、ふいごの風をパンチカードで振り分けて、笛のパイプを鳴らす仕組みになっています。 手回しオルガンを参考に 16 音の自動演奏パイプオルガンを作ってみました。 ブロワの風を風箱にためて、パンチカードの代わりにソレノイドで弁を開閉し、弁が開いたパイプにだけ風を通して鳴らしています。ソレノイドは、PC から MI...]]></summary>
+        <author>
+            <name>Takeshi Yamaguchi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MayaでMMDを扱おうとした記録]]></title>
+        <id>https://zenn.dev/yohawing/articles/maya-mmd-tools</id>
+        <link href="https://zenn.dev/yohawing/articles/maya-mmd-tools"/>
+        <updated>2026-12-21T14:19:33.000Z</updated>
+        <summary type="html"><![CDATA[この記事は「Maya Advent Calendar 2026」の21日目の記事です。 こんにちは、PYのテクニカルアーティストの与羽です。 「Blenderには定番の blender_mmd_tools があるのに、Mayaにはちゃんとしたのがないな」。そんな思い付きから、MayaでMikuMikuDance（MMD）のモデルやモーションを扱うプラグイン maya_mmd_tools を作り始めたのが1年半ほど前です。 最初はMayaの勉強も兼ねて「Pythonでモデルとモーションをインポートできればいいかな」くらいの軽い気持ちでした。が次々とMayaの深い沼へ踏み込むことになり、気づ...]]></summary>
+        <author>
+            <name>yohawing</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[C と SDL3 を使ったグラフィックス入門]]></title>
+        <id>https://qiita.com/itsakeyfut/items/eccae777786b88695a1c</id>
+        <link href="https://qiita.com/itsakeyfut/items/eccae777786b88695a1c"/>
+        <updated>2026-12-21T12:54:57.000Z</updated>
+        <summary type="html"><![CDATA[はじめに
+いきなりですが、ゲーム画面はどうやって描かれているか知っていますか？
+Unity や Unreal Engine を使っていると、画面の 1 ピクセルに色を置く処理を自分で書くことはまずありません。
+この記事では、C と SDL3 を使って 1 ピクセルずつ自分...]]></summary>
+        <author>
+            <name>グラフィックスタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LiquiGen 1.3 がリリース！頂点カラーのマスクや大容量OBJ・FBXの高速読み込みに対応]]></title>
+        <id>https://cginterest.com/?p=73803</id>
+        <link href="https://cginterest.com/2026/12/21/liquigen-1-3/"/>
+        <updated>2026-12-21T11:08:04.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月16日（現地時間）- JangaFXのリアルタイム液体シミュレーションツール「LiquiGen」が、バージョン1.3.0へとアップデートされました。 主な新機能 LiquiGenは、EmberGenやIl […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[南米をシンセサイザーにした：C++で地形を音と3D映像に変える]]></title>
+        <id>https://zenn.dev/curious_dev/articles/f0abd78e734a16</id>
+        <link href="https://zenn.dev/curious_dev/articles/f0abd78e734a16"/>
+        <updated>2026-12-21T10:50:45.000Z</updated>
+        <summary type="html"><![CDATA[太平洋の海溝には低い音が似合う。アンデスには明るいリード、森林にはエレピ。川を渡ると、鳴っているコードの響きがふっと開く。どれも現地の録音ではありません。南米の地形データでC++のシンセサイザーを演奏させた結果です。 YouTubeで見る · Instagramで見る ルートは南緯23度。太平洋の西経76.8度から大西洋の西経38.3度までを東へ進みます。地図上を等速で進むのではなく、時刻と経度の対応をキーフレームで設定し、その間を補間しました。海・山・川それぞれに耳を傾ける時間を取った48秒の演奏です。 PythonでNOAAのETOPO1から緯線上の標高・水深を取得し、演奏時間に沿っ...]]></summary>
+        <author>
+            <name>Curious Dev</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[更新フィードを開始しました]]></title>
         <id>20261221T100033209032Z</id>
@@ -6421,36 +6496,6 @@ The post Smart Clipping ー ガイド線を見ながらオブジェクトや頂�
 The post TopoFit ー スカルプトした人物モデルにポイントを置くだけで、四角ポリゴンにリトポロジーできるBlender用アドオン first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
         <author>
             <name>modelinghappy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【アドオン紹介】PolyTailor – 面の追加・穴埋め・整形をまとめて行える無料リトポロジー用Blenderアドオン！]]></title>
-        <id>https://cgbox.jp/?p=65984</id>
-        <link href="https://cgbox.jp/2026/11/22/news-addon-polytailor/"/>
-        <updated>2026-11-22T04:41:58.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「PolyTailor」を紹介します。 こちらのリンクがアドオンの商品ページになります。 PolyTailor 「PolyTailor」は、四角ポリゴンを中心としたリトポロジーやメッシュ作成 […]]]></summary>
-        <author>
-            <name>kasahara</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【アドオン紹介】Materialify Pro – 5,500種類以上の素材とAIテクスチャ生成をまとめて使えるアドオン！]]></title>
-        <id>https://cgbox.jp/?p=65979</id>
-        <link href="https://cgbox.jp/2026/11/22/news-addon-materialify-pro/"/>
-        <updated>2026-11-22T04:36:42.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「Materialify Pro」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Materialify Pro 「Materialify Pro」は、5,000種類以上の […]]]></summary>
-        <author>
-            <name>kasahara</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[無料のCGツール・アドオン新着まとめ（2026年11月22日）]]></title>
-        <id>https://cginterest.com/?p=69038</id>
-        <link href="https://cginterest.com/2026/11/22/cg-tools-roundup-2026-11-22/"/>
-        <updated>2026-11-22T04:02:44.000Z</updated>
-        <summary type="html"><![CDATA[無料で使えるCG制作のツールやアドオンをまとめて紹介するコーナーです。 今回は、11月上旬から中旬にかけて公開・更新されたものをまとめています。Blenderでアニメの背景のような草原を作る「Harappa」や、Subs […]]]></summary>
-        <author>
-            <name>.me</name>
         </author>
     </entry>
 </feed>

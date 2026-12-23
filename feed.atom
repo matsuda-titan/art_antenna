@@ -2,10 +2,103 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-23T03:58:35.227Z</updated>
+    <updated>2026-12-23T10:17:50.807Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ペイントソフト Rebelle 8.5 がリリース！ Linux対応、パースやワープを確定せずに続けて変形可能に]]></title>
+        <id>https://cginterest.com/?p=74153</id>
+        <link href="https://cginterest.com/2026/12/23/rebelle-8-5/"/>
+        <updated>2026-12-23T10:16:07.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月11日（現地時間）- Escape Motions は、水彩や油彩などの画材の動きを再現するペイントソフト「Rebelle 8」の最新バージョン「Rebelle 8.5」をリリースしました。 今回から新た […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[山崎 貴監督自らが制作した瓦礫のミニチュアを3DCG化。ソニー、映画『ゴジラ-0.0』のメイキング映像を公開 - ニュース]]></title>
+        <id>https://cgworld.jp/flashnews/01-202612-sony-godzilla-zero.html</id>
+        <link href="https://cgworld.jp/flashnews/01-202612-sony-godzilla-zero.html"/>
+        <updated>2026-12-23T10:00:00.000Z</updated>
+        <author>
+            <name>CGWORLD</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ブラウザだけでOpenEXRを開くWebGL2実装：NaN/Inf検出とACEScg→sRGB変換]]></title>
+        <id>https://qiita.com/oddwavelab/items/2463b859f0966ef609fe</id>
+        <link href="https://qiita.com/oddwavelab/items/2463b859f0966ef609fe"/>
+        <updated>2026-12-23T09:44:00.000Z</updated>
+        <summary type="html"><![CDATA[はじめに
+16bit half / 32bit floatのOpenEXRを、ブラウザ上で開いて露出やチャンネルを確認したい場面があります。Blenderのレンダ結果、VFXのマルチレイヤー、ゲーム用HDRIなどが典型です。サーバーへアップロードせずローカルだけで確認でき...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[宇宙シーンの二重太陽反射を解消するSplit-IBL：HDRIとSunの共存設計]]></title>
+        <id>https://zenn.dev/oddwavelab/articles/f8e69828cf0ec1</id>
+        <link href="https://zenn.dev/oddwavelab/articles/f8e69828cf0ec1"/>
+        <updated>2026-12-23T08:55:10.000Z</updated>
+        <summary type="html"><![CDATA[宇宙シーンをHDRIで照らすと、多くの人が同じ罠に嵌ります。環境マップに焼き込まれた太陽と、シーンに置いたDirectional Lightが同じ光源として二重に作用するのです。 光沢・金属面（クロム、ガラス、船体パネル）は、HDRIに焼き込まれたSunピクセルと解析的なSunライトの両方を反射します。たとえ両者が同じ方向を向いていても、スペキュラのエネルギーは二重に加算されます。拡散面も同様で、IBLの太陽とSunライトの二度照らしになります。 Sunランプを外せば解決かというと、そうもいきません。本物の太陽は極端に小さく（地球から約0.5°、木星から約0.1°）、2K/4Kの正距円筒...]]></summary>
+        <author>
+            <name>Oddwave Lab</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3DGSの学習を平均1秒未満で終える「InstantGS」が公開！]]></title>
+        <id>https://cginterest.com/?p=74131</id>
+        <link href="https://cginterest.com/2026/12/23/instantgs/"/>
+        <updated>2026-12-23T07:40:27.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月17日（現地時間）- ソウル大学の研究者は、写真から3D Gaussian Splatting（3DGS）のシーンを作る学習を、平均1秒未満で終える手法「InstantGS」の論文を公開しました。 コード […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blender短編映画「Charge」のアセット集がCC0で無料公開！クレジット表記は不要]]></title>
+        <id>https://cginterest.com/?p=74112</id>
+        <link href="https://cginterest.com/2026/12/23/blender-charge-cc0/"/>
+        <updated>2026-12-23T07:18:19.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月22日（現地時間）- Blenderのオープンムービーを制作するBlender Studioは、短編映画「Charge」のアセットをまとめたライブラリ「Charge Open Movie Library」 […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BlenderでSTLを読み込むと1000倍の大きさになるときの直し方（手動とPythonスクリプト）]]></title>
+        <id>https://qiita.com/hakoniwa_tech/items/62868e723804c83e7743</id>
+        <link href="https://qiita.com/hakoniwa_tech/items/62868e723804c83e7743"/>
+        <updated>2026-12-23T06:50:44.000Z</updated>
+        <summary type="html"><![CDATA[ミリ単位で作った STL を Blender に読み込むと、68mm の部品が 68m になることがあります。
+読み込むときにスケールを 0.001 にして、そのあとスケールを適用すれば直ります。手で直す手順と、部品の分割や位置合わせまで済ませるスクリプトを載せます。
+確認...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[テンセント、「Hy World 3」を発表 — 3D世界生成は「見る」から「編集する」へ]]></title>
+        <id>https://zenn.dev/moonwalker/articles/tencent-hy-world-3-3d-world-model</id>
+        <link href="https://zenn.dev/moonwalker/articles/tencent-hy-world-3-3d-world-model"/>
+        <updated>2026-12-23T04:29:10.000Z</updated>
+        <summary type="html"><![CDATA[公開日：2026年12月22日｜対象：Tencent Hunyuan「Hy World 3（Hunyuan World Model 3.0）」 2026年12月22日、テンセント（Tencent）のAI研究チームHunyuanは、新しい3D世界生成モデル 「Hy World 3（Hunyuan World Model 3.0）」 を発表しました。テキストや画像を入力すると、自由に歩き回れて、オブジェクト単位で編集できる3D空間を生成します。技術レポートとオンラインデモページも同時に公開されました。 本記事は、公式プロジェクトページおよび技術レポート（arXiv:2612.34622）など...]]></summary>
+        <author>
+            <name>moonwalker</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[テンセント、「Hy World 3」を発表 — 3D世界生成は「見る」から「編集する」へ]]></title>
+        <id>https://qiita.com/moonwalker/items/11540602284a0b26adca</id>
+        <link href="https://qiita.com/moonwalker/items/11540602284a0b26adca"/>
+        <updated>2026-12-23T04:14:41.000Z</updated>
+        <summary type="html"><![CDATA[公開日：2026年12月22日｜対象：Tencent Hunyuan「Hy World 3（Hunyuan World Model 3.0）」
+2026年12月22日、テンセント（Tencent）のAI研究チームHunyuanは、新しい3D世界生成モデル**「Hy Worl...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[AC9 Cloth Sim が公開！Blenderで型紙から服を縫って着せる無料アドオン]]></title>
         <id>https://cginterest.com/?p=73944</id>
@@ -76,6 +169,18 @@ The post Charge Open Movie Library – Blenderの短編映画「Charge」で使�
         <summary type="html"><![CDATA[『ガールズ＆パンツァー 最終章』第5話のアニメCGメイキング。]]></summary>
         <author>
             <name>CGWORLD</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3件の更新]]></title>
+        <id>20261223T004802352678Z</id>
+        <link href="https://matsuda-titan.github.io/ArtResourceAIDiff/?u=20261223T004802352678Z"/>
+        <updated>2026-12-23T00:48:02.000Z</updated>
+        <summary type="html"><![CDATA[追加: 読み上げ / Voxtral Mini TTS 3.1($13/100万文字（$0.013/1,000文字）)
+追加: 動画 / Kling 4.5 Preview(約$0.197/秒（1080p、期間限定。通常$0.246）※第三者の確認)
+追加: 動画 / Seedance 2.6 Flash($0.102/秒（720p）、$0.204（1080p）。BytePlusのAPI料金（提供予定）)]]></summary>
+        <author>
+            <name>生成AIモデルくらべ 更新情報</name>
         </author>
     </entry>
     <entry>
@@ -6748,20 +6853,6 @@ tranp紹介記事 #8「マテリアル関数作成編 #7」です
 The post Maxon Plusが登場 ー AIで3Dモデル・テクスチャを生成、ブラウザで3D作品のレビュー・クラウドレンダリングも可能に first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
         <author>
             <name>modelinghappy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[33種類のWebGLシェーダーを1つのカスタム要素にまとめた話]]></title>
-        <id>https://zenn.dev/studiotreo/articles/ccf67099845dde</id>
-        <link href="https://zenn.dev/studiotreo/articles/ccf67099845dde"/>
-        <updated>2026-11-23T18:44:00.000Z</updated>
-        <summary type="html"><![CDATA[ドイツでデザイナーをしているTobiasです。ここ2か月ほど、Macの壁紙とスクリーンセーバをGPUのシェーダーでリアルタイムに描くアプリ「Sula」を作ってきました。その途中でシェーダー部分を小さなWebランタイムとして切り出せたので、無料のブラウザツール「Sula Designer」として公開しました。
-https://sula.ink/designer?lang=ja
-33種類のシェーダーから1つを選んで色や動きを調整すると、Webflow・Framer・HTML・React・Vue・Svelte向けに、動く背景の埋め込みコードをコピーできます。アカウント登録は不要です。
-
- 埋め...]]></summary>
-        <author>
-            <name>Tobias (Studio Treo)</name>
         </author>
     </entry>
 </feed>

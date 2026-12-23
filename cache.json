@@ -1402,6 +1402,16 @@
       "siteUrl": "https://cgworld.jp/",
       "articles": [
         {
+          "id": "https://cgworld.jp/flashnews/01-202612-sony-godzilla-zero.html",
+          "author": null,
+          "description": "",
+          "link": "https://cgworld.jp/flashnews/01-202612-sony-godzilla-zero.html",
+          "publishedOn": "2026-12-23T10:00:00.000Z",
+          "wordCount": null,
+          "title": "山崎 貴監督自らが制作した瓦礫のミニチュアを3DCG化。ソニー、映画『ゴジラ-0.0』のメイキング映像を公開 - ニュース",
+          "imageUrl": null
+        },
+        {
           "id": "https://cgworld.jp/article/202612-dorohedoro-3.html",
           "author": null,
           "description": "関連記事 ・【全5回・第1回】『ドロヘドロ Season2』林監督の求める画を...",
@@ -3664,6 +3674,36 @@
       "siteUrl": "https://zenn.dev/topics/3dcg",
       "articles": [
         {
+          "id": "https://zenn.dev/oddwavelab/articles/f8e69828cf0ec1",
+          "author": "Oddwave Lab",
+          "description": "宇宙シーンをHDRIで照らすと、多くの人が同じ罠に嵌ります。環境マップに焼き込まれた太陽と、シーンに置いたDirectional Lightが同じ光源として二重に作用するのです。 光沢・金属面（クロム、ガラス、船体パネル）は、HDRIに焼き込まれたSunピクセルと解析的なSunライトの両方を反射します。たとえ両者が同じ方向を向いていても、スペキュラのエネルギーは二重に加算されます。拡散面も同様で、IBLの太陽とSunライトの二度照らしになります。 Sunランプを外せば解決かというと、そうもいきません。本物の太陽は極端に小さく（地球から約0.5°、木星から約0.1°）、2K/4Kの正距円筒...",
+          "link": "https://zenn.dev/oddwavelab/articles/f8e69828cf0ec1",
+          "publishedOn": "2026-12-23T08:55:10.000Z",
+          "wordCount": 713,
+          "title": "宇宙シーンの二重太陽反射を解消するSplit-IBL：HDRIとSunの共存設計",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--MkeKFVAm--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25AE%2587%25E5%25AE%2599%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%25B3%25E3%2581%25AE%25E4%25BA%258C%25E9%2587%258D%25E5%25A4%25AA%25E9%2599%25BD%25E5%258F%258D%25E5%25B0%2584%25E3%2582%2592%25E8%25A7%25A3%25E6%25B6%2588%25E3%2581%2599%25E3%2582%258BSplit-IBL%25EF%25BC%259AHDRI%25E3%2581%25A8Sun%25E3%2581%25AE%25E5%2585%25B1%25E5%25AD%2598%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Oddwave%2520Lab%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NiZDdmNmIyNjUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--MkeKFVAm--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25AE%2587%25E5%25AE%2599%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%25B3%25E3%2581%25AE%25E4%25BA%258C%25E9%2587%258D%25E5%25A4%25AA%25E9%2599%25BD%25E5%258F%258D%25E5%25B0%2584%25E3%2582%2592%25E8%25A7%25A3%25E6%25B6%2588%25E3%2581%2599%25E3%2582%258BSplit-IBL%25EF%25BC%259AHDRI%25E3%2581%25A8Sun%25E3%2581%25AE%25E5%2585%25B1%25E5%25AD%2598%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Oddwave%2520Lab%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NiZDdmNmIyNjUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
+          "id": "https://zenn.dev/moonwalker/articles/tencent-hy-world-3-3d-world-model",
+          "author": "moonwalker",
+          "description": "公開日：2026年12月22日｜対象：Tencent Hunyuan「Hy World 3（Hunyuan World Model 3.0）」 2026年12月22日、テンセント（Tencent）のAI研究チームHunyuanは、新しい3D世界生成モデル 「Hy World 3（Hunyuan World Model 3.0）」 を発表しました。テキストや画像を入力すると、自由に歩き回れて、オブジェクト単位で編集できる3D空間を生成します。技術レポートとオンラインデモページも同時に公開されました。 本記事は、公式プロジェクトページおよび技術レポート（arXiv:2612.34622）など...",
+          "link": "https://zenn.dev/moonwalker/articles/tencent-hy-world-3-3d-world-model",
+          "publishedOn": "2026-12-23T04:29:10.000Z",
+          "wordCount": 842,
+          "title": "テンセント、「Hy World 3」を発表 — 3D世界生成は「見る」から「編集する」へ",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--l3CHlhUX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2586%25E3%2583%25B3%25E3%2582%25BB%25E3%2583%25B3%25E3%2583%2588%25E3%2580%2581%25E3%2580%258CHy%2520World%25203%25E3%2580%258D%25E3%2582%2592%25E7%2599%25BA%25E8%25A1%25A8%2520%25E2%2580%2594%25203D%25E4%25B8%2596%25E7%2595%258C%25E7%2594%259F%25E6%2588%2590%25E3%2581%25AF%25E3%2580%258C%25E8%25A6%258B%25E3%2582%258B%25E3%2580%258D%25E3%2581%258B%25E3%2582%2589%25E3%2580%258C%25E7%25B7%25A8%25E9%259B%2586%25E3%2581%2599%25E3%2582%258B%25E3%2580%258D%25E3%2581%25B8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:moonwalker%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzViZDIzZTYyNjcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--l3CHlhUX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2586%25E3%2583%25B3%25E3%2582%25BB%25E3%2583%25B3%25E3%2583%2588%25E3%2580%2581%25E3%2580%258CHy%2520World%25203%25E3%2580%258D%25E3%2582%2592%25E7%2599%25BA%25E8%25A1%25A8%2520%25E2%2580%2594%25203D%25E4%25B8%2596%25E7%2595%258C%25E7%2594%259F%25E6%2588%2590%25E3%2581%25AF%25E3%2580%258C%25E8%25A6%258B%25E3%2582%258B%25E3%2580%258D%25E3%2581%258B%25E3%2582%2589%25E3%2580%258C%25E7%25B7%25A8%25E9%259B%2586%25E3%2581%2599%25E3%2582%258B%25E3%2580%258D%25E3%2581%25B8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:moonwalker%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzViZDIzZTYyNjcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
           "id": "https://zenn.dev/renderjanction/articles/771a2a40d5e7aa",
           "author": "render.janction.jp",
           "description": "公式: グラフィックカードのチップの上に街がある、という 30 秒の短編です。街が目を覚ますと、屋上の灯りが画素になって 1 枚の絵を描きはじめます。描き上がった絵に写っているのは、その街が入っているカードです。 3DCG は 648 コマで、すべて 3840x2160 です。形も材質も光もカメラも音も、Claude Code（Opus 5.6）が Python で書きました。約 5,900 行で、外から持ってきたモデルやテクスチャ、音源はありません。本編の描画は 443 GPU 分、1,729 円でした。 コードは全部 GitHub に置いてあります。 この記事は、描画に使った JAN...",
@@ -4330,6 +4370,36 @@
       "feedUrl": "https://qiita.com/tags/3dcg/feed",
       "siteUrl": "https://qiita.com",
       "articles": [
+        {
+          "id": "https://qiita.com/oddwavelab/items/2463b859f0966ef609fe",
+          "author": null,
+          "description": "はじめに\n16bit half / 32bit floatのOpenEXRを、ブラウザ上で開いて露出やチャンネルを確認したい場面があります。Blenderのレンダ結果、VFXのマルチレイヤー、ゲーム用HDRIなどが典型です。サーバーへアップロードせずローカルだけで確認でき...",
+          "link": "https://qiita.com/oddwavelab/items/2463b859f0966ef609fe",
+          "publishedOn": "2026-12-23T09:44:00.000Z",
+          "wordCount": 893,
+          "title": "ブラウザだけでOpenEXRを開くWebGL2実装：NaN/Inf検出とACEScg→sRGB変換",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTUzNTE5JTJGOWQ0MWJkNmUxNTRjY2UwMTZhZDNhMWU1NGViODYzNDZmZDYzMDgxMyUyRnhfbGFyZ2UucG5nJTNGMTc5ODAxNzg2Nz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NzZhYmM4OGVhZjRhMjE4MWJlODEzMjY2OWY4MjZlYzM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3a428a7d0aba91944e4f29d02673ea73?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJTk2JUUzJTgzJUE5JUUzJTgyJUE2JUUzJTgyJUI2JUUzJTgxJUEwJUUzJTgxJTkxJUUzJTgxJUE3T3BlbkVYUiVFMyU4MiU5MiVFOSU5NiU4QiVFMyU4MSU4RldlYkdMMiVFNSVBRSU5RiVFOCVBMyU4NSVFRiVCQyU5QU5hTiUyRkluZiVFNiVBNCU5QyVFNSU4NyVCQSVFMyU4MSVBOEFDRVNjZyVFMiU4NiU5MnNSR0IlRTUlQTQlODklRTYlOEYlOUImdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1kY2VmMmY1NjE5YTIyOTJjODEwNjlmMTJkYzZkMjM1NA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBvZGR3YXZlbGFiJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9YTQxMGIzMjU5OGYzZjE5YWVjNDY2MDg4Y2MxMjAwYWY&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a238d1b4236be4f27565d7abe64b0148"
+        },
+        {
+          "id": "https://qiita.com/hakoniwa_tech/items/62868e723804c83e7743",
+          "author": null,
+          "description": "ミリ単位で作った STL を Blender に読み込むと、68mm の部品が 68m になることがあります。\n読み込むときにスケールを 0.001 にして、そのあとスケールを適用すれば直ります。手で直す手順と、部品の分割や位置合わせまで済ませるスクリプトを載せます。\n確認...",
+          "link": "https://qiita.com/hakoniwa_tech/items/62868e723804c83e7743",
+          "publishedOn": "2026-12-23T06:50:44.000Z",
+          "wordCount": 1630,
+          "title": "BlenderでSTLを読み込むと1000倍の大きさになるときの直し方（手動とPythonスクリプト）",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTUyOTE0JTJGZDdjNzBmMjIxN2M1M2JlYTY2OThlNTcwOWRhMmNkOTljZDNmNzMyNSUyRnhfbGFyZ2UucG5nJTNGMTc5NzkzNzc2MD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZDhiY2I2NjQ4YWRhYzI2OTAwZmQzOTY4NWI1YmMyNjA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8505372abf1a3d7532c582c487da2bd9?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QmxlbmRlciVFMyU4MSVBN1NUTCVFMyU4MiU5MiVFOCVBQSVBRCVFMyU4MSVCRiVFOCVCRSVCQyVFMyU4MiU4MCVFMyU4MSVBODEwMDAlRTUlODAlOEQlRTMlODElQUUlRTUlQTQlQTclRTMlODElOEQlRTMlODElOTUlRTMlODElQUIlRTMlODElQUElRTMlODIlOEIlRTMlODElQTglRTMlODElOEQlRTMlODElQUUlRTclOUIlQjQlRTMlODElOTclRTYlOTYlQjklRUYlQkMlODglRTYlODklOEIlRTUlOEIlOTUlRTMlODElQThQeXRob24lRTMlODIlQjklRTMlODIlQUYlRTMlODMlQUElRTMlODMlOTclRTMlODMlODglRUYlQkMlODkmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1hZDI4NDU4NzYwOWQ3MDNjMDExNDlmOGI2MWFhYzliYw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBoYWtvbml3YV90ZWNoJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MDY0YjQzN2NlOTE2MTg5YTQ5MjcwMjNhNjMwNmY1YjE&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=5cd1fbdc7a39d51fe6ebd5b01763035e"
+        },
+        {
+          "id": "https://qiita.com/moonwalker/items/11540602284a0b26adca",
+          "author": null,
+          "description": "公開日：2026年12月22日｜対象：Tencent Hunyuan「Hy World 3（Hunyuan World Model 3.0）」\n2026年12月22日、テンセント（Tencent）のAI研究チームHunyuanは、新しい3D世界生成モデル**「Hy Worl...",
+          "link": "https://qiita.com/moonwalker/items/11540602284a0b26adca",
+          "publishedOn": "2026-12-23T04:14:41.000Z",
+          "wordCount": 1122,
+          "title": "テンセント、「Hy World 3」を発表 — 3D世界生成は「見る」から「編集する」へ",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzOTI4MjczJTJGNzNhYjJjOGU5ZWZmNmYwYWEwZGNhMTQwZDBkNzk2YjJiNjZjM2VhYiUyRnhfbGFyZ2UucG5nJTNGMTc4NzAzMjk1OT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YjNjYTFiNmIwOWNiMjI4NTUwYjk5ZWI0NDZiNzU1ODQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3De508adcc6cb85d9c55c5fdb3a114513a?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJTg2JUUzJTgzJUIzJUUzJTgyJUJCJUUzJTgzJUIzJUUzJTgzJTg4JUUzJTgwJTgxJUUzJTgwJThDSHklMjBXb3JsZCUyMDMlRTMlODAlOEQlRTMlODIlOTIlRTclOTklQkElRTglQTElQTglMjAlRTIlODAlOTQlMjAzRCVFNCVCOCU5NiVFNyU5NSU4QyVFNyU5NCU5RiVFNiU4OCU5MCVFMyU4MSVBRiVFMyU4MCU4QyVFOCVBNiU4QiVFMyU4MiU4QiVFMyU4MCU4RCVFMyU4MSU4QiVFMyU4MiU4OSVFMyU4MCU4QyVFNyVCNyVBOCVFOSU5QiU4NiVFMyU4MSU5OSVFMyU4MiU4QiVFMyU4MCU4RCVFMyU4MSVCOCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTY0MzM4MDVmNzY4ZThmM2QyZGM5YzJlYzk0NmVkOGNi&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtb29ud2Fsa2VyJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9Yjk2NmJmZTRiYmVmYTU1Y2ViMzkxYWNkODc5MGUwYjI&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=22a43958434728a0f4fa165ef31e327d"
+        },
         {
           "id": "https://qiita.com/hamaguchimmm/items/716fa0076b26e5e78f3f",
           "author": null,
@@ -5346,21 +5416,6 @@
             "type": "false"
           },
           "imageUrl": null
-        },
-        {
-          "id": "https://zenn.dev/studiotreo/articles/ccf67099845dde",
-          "author": "Tobias (Studio Treo)",
-          "description": "ドイツでデザイナーをしているTobiasです。ここ2か月ほど、Macの壁紙とスクリーンセーバをGPUのシェーダーでリアルタイムに描くアプリ「Sula」を作ってきました。その途中でシェーダー部分を小さなWebランタイムとして切り出せたので、無料のブラウザツール「Sula Designer」として公開しました。\nhttps://sula.ink/designer?lang=ja\n33種類のシェーダーから1つを選んで色や動きを調整すると、Webflow・Framer・HTML・React・Vue・Svelte向けに、動く背景の埋め込みコードをコピーできます。アカウント登録は不要です。\n\n 埋め...",
-          "link": "https://zenn.dev/studiotreo/articles/ccf67099845dde",
-          "publishedOn": "2026-11-23T18:44:00.000Z",
-          "wordCount": 590,
-          "title": "33種類のWebGLシェーダーを1つのカスタム要素にまとめた話",
-          "enclosure": {
-            "url": "https://res.cloudinary.com/zenn/image/upload/s--YfJfBP1k--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:33%25E7%25A8%25AE%25E9%25A1%259E%25E3%2581%25AEWebGL%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2582%25921%25E3%2581%25A4%25E3%2581%25AE%25E3%2582%25AB%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25A0%25E8%25A6%2581%25E7%25B4%25A0%25E3%2581%25AB%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Tobias%2520%2528Studio%2520Treo%2529%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-            "length": "0",
-            "type": "false"
-          },
-          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--YfJfBP1k--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:33%25E7%25A8%25AE%25E9%25A1%259E%25E3%2581%25AEWebGL%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2582%25921%25E3%2581%25A4%25E3%2581%25AE%25E3%2582%25AB%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25A0%25E8%25A6%2581%25E7%25B4%25A0%25E3%2581%25AB%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Tobias%2520%2528Studio%2520Treo%2529%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
         }
       ]
     },
@@ -5665,6 +5720,51 @@
       "feedUrl": "https://cginterest.com/feed/",
       "siteUrl": "https://cginterest.com",
       "articles": [
+        {
+          "id": "https://cginterest.com/?p=74153",
+          "author": ".me",
+          "description": "2026年12月11日（現地時間）- Escape Motions は、水彩や油彩などの画材の動きを再現するペイントソフト「Rebelle 8」の最新バージョン「Rebelle 8.5」をリリースしました。 今回から新た […]",
+          "link": "https://cginterest.com/2026/12/23/rebelle-8-5/",
+          "publishedOn": "2026-12-23T10:16:07.000Z",
+          "wordCount": 548,
+          "title": "ペイントソフト Rebelle 8.5 がリリース！ Linux対応、パースやワープを確定せずに続けて変形可能に",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/rebelle85-switch-modes.mp4",
+            "length": "0",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/rebelle-8-5-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=74131",
+          "author": ".me",
+          "description": "2026年12月17日（現地時間）- ソウル大学の研究者は、写真から3D Gaussian Splatting（3DGS）のシーンを作る学習を、平均1秒未満で終える手法「InstantGS」の論文を公開しました。 コード […]",
+          "link": "https://cginterest.com/2026/12/23/instantgs/",
+          "publishedOn": "2026-12-23T07:40:27.000Z",
+          "wordCount": 361,
+          "title": "3DGSの学習を平均1秒未満で終える「InstantGS」が公開！",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/instantgs-scenes.mp4",
+            "length": "196698",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/instantgs-eyecatch-scenes.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=74112",
+          "author": ".me",
+          "description": "2026年12月22日（現地時間）- Blenderのオープンムービーを制作するBlender Studioは、短編映画「Charge」のアセットをまとめたライブラリ「Charge Open Movie Library」 […]",
+          "link": "https://cginterest.com/2026/12/23/blender-charge-cc0/",
+          "publishedOn": "2026-12-23T07:18:19.000Z",
+          "wordCount": 385,
+          "title": "Blender短編映画「Charge」のアセット集がCC0で無料公開！クレジット表記は不要",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/charge-assets-showcase.mp4",
+            "length": "354376",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/charge-cc0-eyecatch.webp"
+        },
         {
           "id": "https://cginterest.com/?p=73944",
           "author": ".me",
@@ -7782,6 +7882,16 @@
       "feedUrl": "https://matsuda-titan.github.io/ArtResourceAIDiff/feed.xml",
       "siteUrl": "https://matsuda-titan.github.io/ArtResourceAIDiff/",
       "articles": [
+        {
+          "id": "20261223T004802352678Z",
+          "author": null,
+          "description": "追加: 読み上げ / Voxtral Mini TTS 3.1($13/100万文字（$0.013/1,000文字）)\n追加: 動画 / Kling 4.5 Preview(約$0.197/秒（1080p、期間限定。通常$0.246）※第三者の確認)\n追加: 動画 / Seedance 2.6 Flash($0.102/秒（720p）、$0.204（1080p）。BytePlusのAPI料金（提供予定）)",
+          "link": "https://matsuda-titan.github.io/ArtResourceAIDiff/?u=20261223T004802352678Z",
+          "publishedOn": "2026-12-23T00:48:02.000Z",
+          "wordCount": 118,
+          "title": "3件の更新",
+          "imageUrl": null
+        },
         {
           "id": "20261221T100033209032Z",
           "author": null,

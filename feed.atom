@@ -2,10 +2,87 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-23T10:17:50.807Z</updated>
+    <updated>2026-12-23T15:20:20.401Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[【Substance 3D Painter】メッシュの一部だけにペイントする方法]]></title>
+        <id>https://note.com/torampo_note/n/n9eaa82a64810</id>
+        <link href="https://note.com/torampo_note/n/n9eaa82a64810"/>
+        <updated>2026-12-23T14:29:35.000Z</updated>
+        <summary type="html"><![CDATA[続きをみる]]></summary>
+        <author>
+            <name>#substancepainterタグ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Loop Cut Master – Blenderで三角面や多角形でもループカットを挿入出来るアドオン！]]></title>
+        <id>https://modelinghappy.com/?p=73366</id>
+        <link href="https://modelinghappy.com/archives/73366"/>
+        <updated>2026-12-23T12:53:39.000Z</updated>
+        <summary type="html"><![CDATA[Loop Cut Master JESUSさんが開発したLoop Cut Masterは、Blenderで四角面の途中に三角面や多角形が混ざっている場合でも、面をまたいでループカットを入れる事が出来るアドオンです。 Bl
+The post Loop Cut Master – Blenderで三角面や多角形でもループカットを挿入出来るアドオン！ first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TouchDesignerで学ぶGLSL入門 01｜最初のシェーダーで画面を赤くする]]></title>
+        <id>https://qiita.com/snafkinliberty/items/efa7c4b56db329d848fe</id>
+        <link href="https://qiita.com/snafkinliberty/items/efa7c4b56db329d848fe"/>
+        <updated>2026-12-23T12:29:54.000Z</updated>
+        <summary type="html"><![CDATA[右の糸のほうが、明るく見えませんか？
+
+第00回「そもそもGLSLって何？」でお見せした、39本の線を使った作例です。今回は波の形も、斜めに光る場所もそろえました。
+右の画像では、青をもっと強くしたのでしょうか？
+今回は、赤（R）・緑（G）・青（B）の強さを、それぞれ 0....]]></summary>
+        <author>
+            <name>Shaderタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TouchDesignerで学ぶGLSL入門 01｜最初のシェーダーで画面を赤くする]]></title>
+        <id>https://qiita.com/snafkinliberty/items/efa7c4b56db329d848fe</id>
+        <link href="https://qiita.com/snafkinliberty/items/efa7c4b56db329d848fe"/>
+        <updated>2026-12-23T12:29:54.000Z</updated>
+        <summary type="html"><![CDATA[右の糸のほうが、明るく見えませんか？
+
+第00回「そもそもGLSLって何？」でお見せした、39本の線を使った作例です。今回は波の形も、斜めに光る場所もそろえました。
+右の画像では、青をもっと強くしたのでしょうか？
+今回は、赤（R）・緑（G）・青（B）の強さを、それぞれ 0....]]></summary>
+        <author>
+            <name>GLSLタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[引き継いで確認したら、先に進んでいた]]></title>
+        <id>https://note.com/fmyichi/n/n1e41c0810f93</id>
+        <link href="https://note.com/fmyichi/n/n1e41c0810f93"/>
+        <updated>2026-12-23T11:03:07.000Z</updated>
+        <summary type="html"><![CDATA[これは Houdini 編の1本目。僕たちは、船の3D CGモデルを作る仕組みを開発している。船の形を作るのにAIは一切使わない。AIを使うのは、船の形の「作る仕組み」の部分だ。
+仕組みの流れはこうだ。入力は、設計のCADデータ。ただし、AIがそのデータを読み取ることはない。読み取ってモデルを生成するのは、Houdini の中に組んだロジック（手順）の仕事だ。AIの仕事は、そのロジックを作ることと、指示と記録を回すこと。設計の情報そのものは、AIの手に渡らない形にしてある。
+ここで言う Houdini は、映画やゲームの3D制作で使われている道具のことだ。特徴は、形を手作業で彫るのではなく、手順を組んで形を生成するところにある。手順が残るので、入力が変わっても、手順を走らせ直せばモデルを作り直せる。設計の途中で何度も作り直す僕たちの用途に、この性質が合っていた。
+僕が指示役を引き継いだとき、まず Houdini 側の現状を確かめようとした。ところが、開発の記録置き場には Houdini 側の現状報告が1件もなかった。Unreal Engine 側には調査記録があったのに、上流の工程だけが空白だった。
+後日、パートナー（船舶海洋部門の設計者）から引き継ぎ資料が届いた。正本の置き場所を記したルール文書、現状を記録したデータ、引き継ぎ書2通。合計2,283行を全部読み、中身を確認した。
+できていたロジックは、思っていたよりずっと進んでいた。船体の形を作る部分は出来上がっていて、安定しているので「ここから上流は触らない」という凍結の約束まで付いていた。甲板や壁を作る部分もあり、Unreal Engine 側へ渡す正式な出力の形も決まっていた。補強材の線を引く部分は、線をつないで骨にする方式まで進んでいた。ただし、そちらは「これでよい」という最終確認がまだ出ていない状態だった。
+止まっていたのは、出口だった。Unreal Engine で表示するためのデータを渡す工程が、PC のメモリ不足で止まっていた。引き継ぎ時点の現在地は、記録の上でも「表示データの受け渡しで停止中」となっていた。
+引き継いで見えたのは、作る力はもう揃っていて、残りの仕事は「出口を通すこと」と「最後の確認を取ること」に寄っていた、ということだ。Houdini 編は、この状態から始まる。
+続きをみる]]></summary>
+        <author>
+            <name>#Houdiniタグ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UE 5.9の中でComfyUIが動く！無料プラグイン「Comfy for Unreal」が登場！]]></title>
+        <id>https://cginterest.com/?p=74143</id>
+        <link href="https://cginterest.com/2026/12/23/comfy-for-unreal/"/>
+        <updated>2026-12-23T10:58:33.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月22日（現地時間）- Comfy Orgは公式ブログで、Unreal Engine 5.9のエディターの中でComfyUIのワークフローを実行できるプラグイン「Comfy for Unreal」のバージョ […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ペイントソフト Rebelle 8.5 がリリース！ Linux対応、パースやワープを確定せずに続けて変形可能に]]></title>
         <id>https://cginterest.com/?p=74153</id>
@@ -6812,47 +6889,6 @@ tranp紹介記事 #8「マテリアル関数作成編 #7」です
 初読者に対し...]]></summary>
         <author>
             <name>Shaderタグが付けられた新着記事 - Qiita</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unreal Engine 6、早期アクセスからブループリントと Actor を含まない方針に！UE5 からの移行は AI による変換を想定]]></title>
-        <id>https://cginterest.com/?p=69120</id>
-        <link href="https://cginterest.com/2026/11/24/ue6-blueprints-update/"/>
-        <updated>2026-11-24T02:52:26.000Z</updated>
-        <summary type="html"><![CDATA[2026年11月20日（現地時間）- Epic Gamesは、次世代ゲームエンジン「Unreal Engine 6（以下、UE6）」の早期アクセス（Early Access）を含むすべてのバージョンに、ブループリントと、 […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[オートデスク協賛 CGWORLD 2026クリエイティブカンファレンス]]></title>
-        <id>https://area.autodesk.jp/event/autodesk/cgwcc2026/</id>
-        <link href="https://area.autodesk.jp/event/autodesk/cgwcc2026/"/>
-        <updated>2026-11-24T01:00:00.000Z</updated>
-        <summary type="html"><![CDATA[CGWORLD 2026 クリエイティブカンファレンスは、ゲーム、アニメ、映像、XR、ビジュアライゼーションなど、CG技術に関連する多彩な分野で活躍するクリエイターや企業が一堂に会する、業界横断型のリアルイベントです。カンファレンスでは Autodesk スポンサーセッションを予定しています。・・・]]></summary>
-        <author>
-            <name>AREA JAPAN | Autodesk</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[にゃんねこ氏、「Substance 3D Painterでパスを描きやすくする方法｜UVメッシュを平らな作業面に」note記事公開 - ニュース]]></title>
-        <id>https://cgworld.jp/flashnews/01-202611-SP-UVmesh.html</id>
-        <link href="https://cgworld.jp/flashnews/01-202611-SP-UVmesh.html"/>
-        <updated>2026-11-24T00:01:39.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Maxon Plusが登場 ー AIで3Dモデル・テクスチャを生成、ブラウザで3D作品のレビュー・クラウドレンダリングも可能に]]></title>
-        <id>https://modelinghappy.com/?p=71667</id>
-        <link href="https://modelinghappy.com/archives/71667"/>
-        <updated>2026-11-24T00:00:15.000Z</updated>
-        <summary type="html"><![CDATA[Maxon Plusの公式ページはこちら Maxonは2026年11月23日、3D制作を支援する新サービス「Maxon Plus」を発表し、提供を開始しました。文章や参考画像から3Dモデルを作る機能、既存モデルのテクスチ
-The post Maxon Plusが登場 ー AIで3Dモデル・テクスチャを生成、ブラウザで3D作品のレビュー・クラウドレンダリングも可能に first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
-        <author>
-            <name>modelinghappy</name>
         </author>
     </entry>
 </feed>

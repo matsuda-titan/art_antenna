@@ -12,6 +12,31 @@
       "siteUrl": "https://cgbox.jp",
       "articles": [
         {
+          "id": "https://cgbox.jp/?p=66297",
+          "author": "kasahara",
+          "description": "こんばんは！ 今回は、Unityでアバターのポーズや表情、マテリアルを編集できる無料ツール集「Yan-K Avatar Toolbox 2.0」を紹介します。 2人のアバターに手をつながせたあと、片方の立ち位置を少し変え […]",
+          "link": "https://cgbox.jp/2026/12/24/cgnews-yan-k-avatar-toolbox/",
+          "publishedOn": "2026-12-24T06:45:54.000Z",
+          "wordCount": 2001,
+          "title": "【CGニュース】Yan-K Avatar Toolbox 2.0 – Unityで2人のアバターの手をつないでポーズを作れる無料の「Pose Editor」が登場！",
+          "imageUrl": "https://cgbox.jp/wp-content/uploads/2022/05/cropped-favicon.png"
+        },
+        {
+          "id": "https://cgbox.jp/?p=66296",
+          "author": "kasahara",
+          "description": "こんばんは！ 今回は、3Dモデリングやゲーム開発の用語を動く見本で学べる「コトカタ」を紹介します。 「立方体の角を少しだけ丸くしたい」とき、どの辺をどれくらい削ればよいでしょうか？　コトカタでは、形が変わる過程と、その形 […]",
+          "link": "https://cgbox.jp/2026/12/24/cgnews-kotokata/",
+          "publishedOn": "2026-12-24T06:32:32.000Z",
+          "wordCount": 1950,
+          "title": "【CGニュース】コトカタ – 立体が変わる様子を見ながら3D用語とAIへの指示の書き方を学べる無料サイト！",
+          "enclosure": {
+            "url": "https://cgbox.jp/wp-content/uploads/2026/12/cgbox-kotokata-modeling-20261224.mp4",
+            "length": "0",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cgbox.jp/wp-content/uploads/2022/05/cropped-favicon.png"
+        },
+        {
           "id": "https://cgbox.jp/?p=66256",
           "author": "kasahara",
           "description": "こんばんは！ 今回はジオメトリノードツールの「Fracture Generator」を紹介します。 作者のGitHubから、Fracture Generatorを収録したアセットライブラリを無料でダウンロードできます。  […]",
@@ -1503,21 +1528,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "https://3dnchu.com/wp-content/uploads/hardcuts.webp"
-        },
-        {
-          "id": "https://3dnchu.com/?p=1069907",
-          "author": "Ymt3D -3dnchu-",
-          "description": "Luis Diaz-Faes氏が、デジタルファブリケーション向けの3Dモデラー「FORJA」をリリースしました！CADのように寸法を指定して部品を設計できるほか、ポリゴンモデリングやスカルプトで滑らかな曲面も作れます。3Dプリント前の造形チェックからレーザー切断用データの出力、CNC切削用のGコード生成まで、ひとつのアプリで行えます。",
-          "link": "https://3dnchu.com/archives/forja/",
-          "publishedOn": "2026-11-24T18:21:52.000Z",
-          "wordCount": 8398,
-          "title": "FORJA | 寸法を決めて形を作り加工データまで出せる3Dモデリングツール！3Dプリント＆レーザー切断＆CNC切削に対応！Mac＆iPad＆iPhone！",
-          "enclosure": {
-            "url": "https://3dnchu.com/wp-content/uploads/FORJA-.webp",
-            "length": "377652",
-            "type": "image/jpg"
-          },
-          "imageUrl": "https://3dnchu.com/wp-content/uploads/FORJA-.webp"
         }
       ]
     },
@@ -2385,46 +2395,6 @@
           "wordCount": 702,
           "title": "ミマキエンジニアリング、フルカラー3Dプリンタ「3DUJ-553MkII」を発表。従来機から表現力、コストパフォーマンス、生産性が向上 - ニュース",
           "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/11/d838c52deddbd6439e3a80ce1cfe7132784fa6cc4327ed954cce420a4588e3c2-thumb-690x388-91308.jpg"
-        },
-        {
-          "id": "https://cgworld.jp/special-feature/2611-mouse-kameyama.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/special-feature/2611-mouse-kameyama.html",
-          "publishedOn": "2026-11-25T02:00:35.000Z",
-          "wordCount": 603,
-          "title": "低予算ならではの手触りを描きたい。インディー作家・亀山陽平が語る、小規模制作とDAIV - スペシャルコンテンツ",
-          "imageUrl": "https://cgworld.jp/special-feature/assets_c/2026/11/0c460d2d2c06179d4187b700e9d19e0192588096-thumb-1000x563-91029.jpg"
-        },
-        {
-          "id": "https://cgworld.jp/regular/202611-chiyama-t-15-2.html",
-          "author": null,
-          "description": "本連載では、CG映像制作におけるテクニカル系スタッフの仕事の現状と課題を、パイプライン開発の専門家である痴山紘史氏（日本CGサービス（JCGS）代表）が探っていく。第15回では、豊橋技術科学大学 情報・知能工学系 グラフィックメディア研究室の教授とサイバーエージェント AI Lab（以下、AI Lab）の研究者という2つの立場で活動する栗山 繁先生と、同社で研究者の採用や組織づくり、産学連携を担う大沢朋子氏を取材。前編では、クロスアポイントメント制度を活用した働き方と、研究者の自主性を尊重するAI Lab",
-          "link": "https://cgworld.jp/regular/202611-chiyama-t-15-2.html",
-          "publishedOn": "2026-11-25T01:30:00.000Z",
-          "wordCount": 764,
-          "title": "第15回 後編：生成AIで変わる学びと研究。豊橋技術科学大学・栗山 繁先生が語る技術者に求められる力 - 連載",
-          "imageUrl": "https://cgworld.jp/regular/assets_c/2026/11/202611-chiyama-t-15-2_a1-thumb-1000x667-90846.jpg"
-        },
-        {
-          "id": "https://cgworld.jp/flashnews/02-2611-rizomuv.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/flashnews/02-2611-rizomuv.html",
-          "publishedOn": "2026-11-25T01:14:15.000Z",
-          "wordCount": 608,
-          "title": "RizomUV 2027が最大30％オフ！ 11月25日からブラックフライデーセール開催 - ニュース",
-          "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/11/194d618f1709b742e7e896e3e6bf5f9d7cedb192-thumb-1000x563-90973.jpg"
-        },
-        {
-          "id": "https://cgworld.jp/flashnews/01-202611-CC2-Effect.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/flashnews/01-202611-CC2-Effect.html",
-          "publishedOn": "2026-11-25T00:16:14.000Z",
-          "wordCount": 748,
-          "title": "サイバーコネクトツー、note記事「\"良いエフェクト\"を作る考え方― エフェクト研修課題を徹底解剖！」公開　テンポと説得力を高める制作術 - ニュース",
-          "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/11/CC2_Effect-01-thumb-1920x1080-91441.jpg"
         }
       ]
     },
@@ -2525,6 +2495,26 @@
       "feedUrl": "https://modelinghappy.com/feed",
       "siteUrl": "https://modelinghappy.com",
       "articles": [
+        {
+          "id": "https://modelinghappy.com/?p=73416",
+          "author": "modelinghappy",
+          "description": "Gaussian Splat Lite たくさんの小さな粒を使って立体的な景色や物を表示する「3D Gaussian Splatting」のデータを、Webサイト上で軽快に表示出来る無料ブラウザツール「Gaussian\nThe post Gaussian Splat Lite – 3D Gaussian Splattingをブラウザで軽快に表示！水を揺らしたり色を塗ったり出来る20種類のサンプルに加えて、自分のデータも読み込める無料ツール！ first appeared on 3DCG最新情報サイト MODELING HAPPY.",
+          "link": "https://modelinghappy.com/archives/73416",
+          "publishedOn": "2026-12-24T14:02:28.000Z",
+          "wordCount": 4724,
+          "title": "Gaussian Splat Lite – 3D Gaussian Splattingをブラウザで軽快に表示！水を揺らしたり色を塗ったり出来る20種類のサンプルに加えて、自分のデータも読み込める無料ツール！",
+          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/12/2026_12_24_Gaussian_Splat_Lite_01.jpeg"
+        },
+        {
+          "id": "https://modelinghappy.com/?p=73402",
+          "author": "modelinghappy",
+          "description": "Strict-CC0 3D Scans 博物館や研究機関が公開している彫刻や化石、動物の骨などの3Dスキャンデータの中から、商用利用出来るものだけをまとめて検索出来るサイト「Strict-CC0 3D Scans」がVe\nThe post Strict-CC0 3D Scans – 博物館の彫刻や化石、NASAの宇宙望遠鏡まで商用利用可能な3Dスキャンデータだけを検索出来る無料サイト！ first appeared on 3DCG最新情報サイト MODELING HAPPY.",
+          "link": "https://modelinghappy.com/archives/73402",
+          "publishedOn": "2026-12-24T13:48:01.000Z",
+          "wordCount": 4595,
+          "title": "Strict-CC0 3D Scans – 博物館の彫刻や化石、NASAの宇宙望遠鏡まで商用利用可能な3Dスキャンデータだけを検索出来る無料サイト！",
+          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/12/2026_12_24_VeriBulletin_CC0_3D_01.jpeg"
+        },
         {
           "id": "https://modelinghappy.com/?p=73380",
           "author": "modelinghappy",
@@ -3354,26 +3344,6 @@
           "wordCount": 4086,
           "title": "Maya 2026でアニメーションの12原則を学べる書籍「チートMayaアニメーション！」が発売！プロの時短テクニックも収録",
           "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/11/20261126_cheat_maya_animation_00.jpg"
-        },
-        {
-          "id": "https://modelinghappy.com/?p=71748",
-          "author": "modelinghappy",
-          "description": "MaxDrop MaxDropは、3ds Maxの「.max」ファイルをBlenderに読み込める無料アドオンです。3ds Maxをインストールしていなくても、モデルだけでなく、UV、階層構造、マテリアル、ライト、カメラ\nThe post MaxDrop ー 3ds Maxの.maxファイルを3ds MaxなしでBlenderに読み込める無料アドオン first appeared on 3DCG最新情報サイト MODELING HAPPY.",
-          "link": "https://modelinghappy.com/archives/71748",
-          "publishedOn": "2026-11-25T01:11:10.000Z",
-          "wordCount": 3072,
-          "title": "MaxDrop ー 3ds Maxの.maxファイルを3ds MaxなしでBlenderに読み込める無料アドオン",
-          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/11/2026_11_25_MaxDrop_00.jpg"
-        },
-        {
-          "id": "https://modelinghappy.com/?p=71730",
-          "author": "modelinghappy",
-          "description": "RS Free Tool Pack 3 RS Free Tool Pack 3は、Mayaでモデリング作業に使えるPythonツールを3種類まとめた無料パックです。 Nゴンなどの面を探す「RS Select Topolo\nThe post RS Free Tool Pack 3 ー 面の構成チェック・45度の形状作成・エッジからカーブ作成出来るMaya用無料ツール3種類セット first appeared on 3DCG最新情報サイト MODELING HAPPY.",
-          "link": "https://modelinghappy.com/archives/71730",
-          "publishedOn": "2026-11-25T00:17:51.000Z",
-          "wordCount": 3143,
-          "title": "RS Free Tool Pack 3 ー 面の構成チェック・45度の形状作成・エッジからカーブ作成出来るMaya用無料ツール3種類セット",
-          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/11/20261125_rsfreetoolpack3_01.jpg"
         }
       ]
     },
@@ -3809,6 +3779,21 @@
       "feedUrl": "https://zenn.dev/topics/3dcg/feed",
       "siteUrl": "https://zenn.dev/topics/3dcg",
       "articles": [
+        {
+          "id": "https://zenn.dev/cvl/articles/claude-3d-builds",
+          "author": "cvl",
+          "description": "2026年12月21日に、Claude で 3D モデルを作れる「Claude 3D Builds」のベータ版が出ました。作りたいものを文章で伝えると、Claude が部品を設計して、ブラウザーの中で動かして試せる形にしてくれます。 YouTube に出している科学動画で使える 3D 素材がほしかったので、さっそく作ってもらいました。できたのが「ねこの問いガチャ」です。しっぽを 1 回転させると、「問い」の入ったカプセルが 1 つ出てきます。 Claude 3D Builds で作った部品を、Blender に持っていって動画にしたもの（GIF 用に小さくして、コマ数と色を減らしています...",
+          "link": "https://zenn.dev/cvl/articles/claude-3d-builds",
+          "publishedOn": "2026-12-24T11:13:20.000Z",
+          "wordCount": 1529,
+          "title": "Claude 3D Build使ってみた",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--yXSpRGhe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%25203D%2520Build%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:cvl%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I0ZDUyZjgwZTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--yXSpRGhe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%25203D%2520Build%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:cvl%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I0ZDUyZjgwZTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
         {
           "id": "https://zenn.dev/oddwavelab/articles/f8e69828cf0ec1",
           "author": "Oddwave Lab",
@@ -4865,16 +4850,6 @@
           "wordCount": 3782,
           "title": "Three.jsにおけるオブジェクトインポート時に画面内に収める方法について",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jTFBSeXJVZGtjVXZ6dVEtVDNuNG5PNnJvQUtDekJzc21zeDRZdm9LZXl0VTRFdTAxbyUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz04ZDIzYTg5ZWU4NGY3MjFjNjgzMDA0NzZiN2IwZTMzMw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D794ab828c1d365855f880c13e4532a9a?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VGhyZWUuanMlRTMlODElQUIlRTMlODElOEElRTMlODElOTElRTMlODIlOEIlRTMlODIlQUElRTMlODMlOTYlRTMlODIlQjglRTMlODIlQTclRTMlODIlQUYlRTMlODMlODglRTMlODIlQTQlRTMlODMlQjMlRTMlODMlOUQlRTMlODMlQkMlRTMlODMlODglRTYlOTklODIlRTMlODElQUIlRTclOTQlQkIlRTklOUQlQTIlRTUlODYlODUlRTMlODElQUIlRTUlOEYlOEUlRTMlODIlODElRTMlODIlOEIlRTYlOTYlQjklRTYlQjMlOTUlRTMlODElQUIlRTMlODElQTQlRTMlODElODQlRTMlODElQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz00MzJhOTc5MDYyNDQyMWI4NzdiM2NiMWI1YWVhM2MxMA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBUYW5ha2FNaXp1a2lpJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9N2NlNGI4OGZiYzE2YzhjYmZmZWUyMzRkM2Y3MzczNmU&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=b288792057583045a83b51cadde7db63"
-        },
-        {
-          "id": "https://qiita.com/matumu20/items/0d71892e08bae39a2884",
-          "author": null,
-          "description": "Effective User Studies in Computer Graphics(Eurographics 2023) 後半(4章～6章)\n\n3行要約\n\n本チュートリアルは、コンピュータグラフィックスおよびVirtual Reality（VR）研究において、被...",
-          "link": "https://qiita.com/matumu20/items/0d71892e08bae39a2884",
-          "publishedOn": "2026-11-24T23:59:23.000Z",
-          "wordCount": 3018,
-          "title": "Effective User Studies in Computer Graphics(2023) 後半",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyOTgxNjYwJTJGOTViNDExMjY5MmU5NDc5M2U2NTY5ODQ5MzdmM2I4ZjliMmE3MDc2YSUyRmxhcmdlLnBuZyUzRjE2Njg2MDM2MDk_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWE1ZTgxNGYzYWQ2OTFjZmM4MWVmYjBlODkwMzg4NjNk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Db091fc7b27b7f70f9fcc9261423415bf?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9RWZmZWN0aXZlJTIwVXNlciUyMFN0dWRpZXMlMjBpbiUyMENvbXB1dGVyJTIwR3JhcGhpY3MlMjgyMDIzJTI5JTIwJUU1JUJFJThDJUU1JThEJThBJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NGQ5MTg2MDExMjhlOWNlM2UzYThkNmUxOGQyNWJmMmI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYXR1bXUyMCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTUwYzYyYzVhMmI4MTU4MWE3ZTg2NGY0YmMyNWRkOGQ3&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=c2a8a9b786121ea4ca3542f904b766d2"
         }
       ]
     },
@@ -4901,6 +4876,26 @@
       "feedUrl": "https://qiita.com/tags/shader/feed",
       "siteUrl": "https://qiita.com",
       "articles": [
+        {
+          "id": "https://qiita.com/snafkinliberty/items/ca7f15e2ae10308b925c",
+          "author": null,
+          "description": "波の形はそのままで、糸が消えていく向きだけを逆にするには、どうすればいいでしょう？\n\n第01回で青からシアンに変えた39本の糸です。左の画像では左端に向かって、右の画像では右端に向かって、糸がすっと消えていきます。斜めに光る筋の向きも見比べてみてください。\nたとえば、ライブ...",
+          "link": "https://qiita.com/snafkinliberty/items/ca7f15e2ae10308b925c",
+          "publishedOn": "2026-12-24T12:44:16.000Z",
+          "wordCount": 1891,
+          "title": "TouchDesignerで学ぶGLSL入門 02｜画面の左と右で、違う赤を出す",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzExNjUzJTJGcHJvZmlsZS1pbWFnZXMlMkYxNzk3NjMzMzI0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz04NjQ3NmU2ZTdhMDViNDAzNDVkYjEyZGY2YWI4NGUyMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D526126f0d08fc52d2ccd7e0e942682aa?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VG91Y2hEZXNpZ25lciVFMyU4MSVBNyVFNSVBRCVBNiVFMyU4MSVCNkdMU0wlRTUlODUlQTUlRTklOTYlODAlMjAwMiVFRiVCRCU5QyVFNyU5NCVCQiVFOSU5RCVBMiVFMyU4MSVBRSVFNSVCNyVBNiVFMyU4MSVBOCVFNSU4RiVCMyVFMyU4MSVBNyVFMyU4MCU4MSVFOSU4MSU5NSVFMyU4MSU4NiVFOCVCNSVBNCVFMyU4MiU5MiVFNSU4NyVCQSVFMyU4MSU5OSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWFlZGUzMzg2MzBiMmI1NTdhNWE5OWI1YWMyZjY0Mzc4&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzbmFma2lubGliZXJ0eSZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTk5YmIzM2NhZGNkOWRkNjViZWMwZmZkYWMxMGYzOTM0&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=848efee8db93ff3c22058a755ac81680"
+        },
+        {
+          "id": "https://qiita.com/numachi0622/items/12af929e6f001352bb3a",
+          "author": null,
+          "description": "はじめに\nメリークリスマス、株式会社QualiArtsに今年新卒入社しましたぬまちと申します。\nこの記事は QualiArts Advent Calendar 2026 の24日目の記事となっております。\n昨年も内定者アドカレとして24日に書いたのですが、自分はクリスマス...",
+          "link": "https://qiita.com/numachi0622/items/12af929e6f001352bb3a",
+          "publishedOn": "2026-12-24T09:57:21.000Z",
+          "wordCount": 5471,
+          "title": "【Unity】新しいSSAOの手法「CORTAO」を実装してみた",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzNzUzNzc2JTJGYjUwMzRjYzk2YjNmMmNiZGMxNmI0ZjY2MmNkODIzMWY3Yjc1NDJjNiUyRmxhcmdlLnBuZyUzRjE3NjYyNDMwMjc_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWQ1MzljMzhkZGJiZjY2MTQ0YzcwN2ZkYjIzODAzMDRm%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZhYmU1YmI2YmQwOGQ2ODgzZDA2NGRhODlkNmM2MWQ4MDg2NDlmNjVlJTJGb3JpZ2luYWwuanBnJTNGMTU3MzYxODIyNT9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz00NjY3NDdlYTFhMTBmYzc3YmU3YWZmMGQwYWIwZmE2Zg%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Dbef17074b8b197f0e1499e6bd9a38ff7?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwVW5pdHklRTMlODAlOTElRTYlOTYlQjAlRTMlODElOTclRTMlODElODRTU0FPJUUzJTgxJUFFJUU2JTg5JThCJUU2JUIzJTk1JUUzJTgwJThDQ09SVEFPJUUzJTgwJThEJUUzJTgyJTkyJUU1JUFFJTlGJUU4JUEzJTg1JUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YzQ3MTRkMTZlZWMzYWQ1ZDg4YjM3NWU4NTM4ZTgwNTA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBudW1hY2hpMDYyMiZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTI2NDcxNzVkYzVlOTgwYjhmZDJhNTljNzk3NGE0YmIw&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=UXVhbGlBcnRz&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%233A3C3C&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=dbad5c5b0750b63792d5d16869fb0e9e"
+        },
         {
           "id": "https://qiita.com/snafkinliberty/items/efa7c4b56db329d848fe",
           "author": null,
@@ -5060,16 +5055,6 @@
           "wordCount": 1536,
           "title": "【Unity】ジオメトリシェーダの MaxVertexCount の決め方",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzODI1NzczJTJGZTUzOGI2MGJkYTY3M2ZhOWQwMTdhMzg5NThlNDhiM2ZhOGYwMzg5MyUyRnhfbGFyZ2UucG5nJTNGMTcxOTQ5Njg2OT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NWVlZTJmYTQ3NTJiMzIzYzZlZmVlYjU4YjAxM2JkMGY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3df90dbd88583f43550ea58fa52f9c0f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwVW5pdHklRTMlODAlOTElRTMlODIlQjglRTMlODIlQUElRTMlODMlQTElRTMlODMlODglRTMlODMlQUElRTMlODIlQjclRTMlODIlQTclRTMlODMlQkMlRTMlODMlODAlRTMlODElQUUlMjBNYXhWZXJ0ZXhDb3VudCUyMCVFMyU4MSVBRSVFNiVCMSVCQSVFMyU4MiU4MSVFNiU5NiVCOSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTMzMmY0Y2M1OGNkOWEwMmI1MjU4ZTdkOWEzMGU2NTFi&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5dXJpX3RzdWtpbWkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05YzI3NzViZmUxZjg2OTI3MTc0ODM0YTY1YWQ3MWY0MQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=57fa25426a01830b3b45bc09d9011436"
-        },
-        {
-          "id": "https://qiita.com/YYYGame/items/e59485469244adb57237",
-          "author": null,
-          "description": "ファンタジーRPGの魔法詠唱リングや、ボスの範囲攻撃の予兆サークルを作るとき、画像を貼った板ポリゴンだと、大きく表示したときに線がボケたり、斜めから見たときに薄っぺらく見えたりしがちです。具体的には、こんな壁にぶつかります。\n\n巨大ボスの全体攻撃などでスケールを大きくすると...",
-          "link": "https://qiita.com/YYYGame/items/e59485469244adb57237",
-          "publishedOn": "2026-11-25T02:34:45.000Z",
-          "wordCount": 2123,
-          "title": "テクスチャなしで魔法陣を描くHLSL実装（SDF／自動ルーン／3D多層視差）",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSm9VZWZ3MDliRXZ4RmNMZnJHUnVxOGxWUXg3OWQxa0s4clU2VlAzZ09GUWxYOGdKdyUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1lOWNjNGIxZmM4MWVhMmZiY2EyMjUyZjBkOTFhNDNhMg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8742580d33e47730d96f7793430d225c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJTg2JUUzJTgyJUFGJUUzJTgyJUI5JUUzJTgzJTgxJUUzJTgzJUEzJUUzJTgxJUFBJUUzJTgxJTk3JUUzJTgxJUE3JUU5JUFEJTk0JUU2JUIzJTk1JUU5JTk5JUEzJUUzJTgyJTkyJUU2JThGJThGJUUzJTgxJThGSExTTCVFNSVBRSU5RiVFOCVBMyU4NSVFRiVCQyU4OFNERiVFRiVCQyU4RiVFOCU4NyVBQSVFNSU4QiU5NSVFMyU4MyVBQiVFMyU4MyVCQyVFMyU4MyVCMyVFRiVCQyU4RjNEJUU1JUE0JTlBJUU1JUIxJUE0JUU4JUE2JTk2JUU1JUI3JUFFJUVGJUJDJTg5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YjNlYzFlMGIxODE1ZWM0Nzc2YmM1N2ViMjY2Mzc1YjI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBZWVlHYW1lJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MDNjZWU0ZGE2ZmIyYmI2NmVmODFjOTJhNmMxYTFjZWQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=17ff55343e90b3808184e1062a4cf846"
         }
       ]
     },
@@ -5251,16 +5236,6 @@
           "wordCount": 1812,
           "title": "キーワード10個でバリアント1024個 — URPシェーダーの切替をfloat分岐に変えた話",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSm9VZWZ3MDliRXZ4RmNMZnJHUnVxOGxWUXg3OWQxa0s4clU2VlAzZ09GUWxYOGdKdyUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1lOWNjNGIxZmM4MWVhMmZiY2EyMjUyZjBkOTFhNDNhMg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8742580d33e47730d96f7793430d225c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUFEJUUzJTgzJUJDJUUzJTgzJUFGJUUzJTgzJUJDJUUzJTgzJTg5MTAlRTUlODAlOEIlRTMlODElQTclRTMlODMlOTAlRTMlODMlQUElRTMlODIlQTIlRTMlODMlQjMlRTMlODMlODgxMDI0JUU1JTgwJThCJTIwJUUyJTgwJTk0JTIwVVJQJUUzJTgyJUI3JUUzJTgyJUE3JUUzJTgzJUJDJUUzJTgzJTgwJUUzJTgzJUJDJUUzJTgxJUFFJUU1JTg4JTg3JUU2JTlCJUJGJUUzJTgyJTkyZmxvYXQlRTUlODglODYlRTUlQjIlOTAlRTMlODElQUIlRTUlQTQlODklRTMlODElODglRTMlODElOUYlRTglQTklQjEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1kNGMxZjNjZmU2NTg2YTUxMTI3MDdhNjY4NDVhY2FiZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBZWVlHYW1lJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MDNjZWU0ZGE2ZmIyYmI2NmVmODFjOTJhNmMxYTFjZWQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a10b420adc706da3bcceba67a3d8191b"
-        },
-        {
-          "id": "https://qiita.com/YYYGame/items/e59485469244adb57237",
-          "author": null,
-          "description": "ファンタジーRPGの魔法詠唱リングや、ボスの範囲攻撃の予兆サークルを作るとき、画像を貼った板ポリゴンだと、大きく表示したときに線がボケたり、斜めから見たときに薄っぺらく見えたりしがちです。具体的には、こんな壁にぶつかります。\n\n巨大ボスの全体攻撃などでスケールを大きくすると...",
-          "link": "https://qiita.com/YYYGame/items/e59485469244adb57237",
-          "publishedOn": "2026-11-25T02:34:45.000Z",
-          "wordCount": 2123,
-          "title": "テクスチャなしで魔法陣を描くHLSL実装（SDF／自動ルーン／3D多層視差）",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSm9VZWZ3MDliRXZ4RmNMZnJHUnVxOGxWUXg3OWQxa0s4clU2VlAzZ09GUWxYOGdKdyUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1lOWNjNGIxZmM4MWVhMmZiY2EyMjUyZjBkOTFhNDNhMg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8742580d33e47730d96f7793430d225c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJTg2JUUzJTgyJUFGJUUzJTgyJUI5JUUzJTgzJTgxJUUzJTgzJUEzJUUzJTgxJUFBJUUzJTgxJTk3JUUzJTgxJUE3JUU5JUFEJTk0JUU2JUIzJTk1JUU5JTk5JUEzJUUzJTgyJTkyJUU2JThGJThGJUUzJTgxJThGSExTTCVFNSVBRSU5RiVFOCVBMyU4NSVFRiVCQyU4OFNERiVFRiVCQyU4RiVFOCU4NyVBQSVFNSU4QiU5NSVFMyU4MyVBQiVFMyU4MyVCQyVFMyU4MyVCMyVFRiVCQyU4RjNEJUU1JUE0JTlBJUU1JUIxJUE0JUU4JUE2JTk2JUU1JUI3JUFFJUVGJUJDJTg5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YjNlYzFlMGIxODE1ZWM0Nzc2YmM1N2ViMjY2Mzc1YjI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBZWVlHYW1lJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MDNjZWU0ZGE2ZmIyYmI2NmVmODFjOTJhNmMxYTFjZWQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=17ff55343e90b3808184e1062a4cf846"
         }
       ]
     },
@@ -5269,6 +5244,16 @@
       "feedUrl": "https://qiita.com/tags/glsl/feed",
       "siteUrl": "https://qiita.com",
       "articles": [
+        {
+          "id": "https://qiita.com/snafkinliberty/items/ca7f15e2ae10308b925c",
+          "author": null,
+          "description": "波の形はそのままで、糸が消えていく向きだけを逆にするには、どうすればいいでしょう？\n\n第01回で青からシアンに変えた39本の糸です。左の画像では左端に向かって、右の画像では右端に向かって、糸がすっと消えていきます。斜めに光る筋の向きも見比べてみてください。\nたとえば、ライブ...",
+          "link": "https://qiita.com/snafkinliberty/items/ca7f15e2ae10308b925c",
+          "publishedOn": "2026-12-24T12:44:16.000Z",
+          "wordCount": 1891,
+          "title": "TouchDesignerで学ぶGLSL入門 02｜画面の左と右で、違う赤を出す",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzExNjUzJTJGcHJvZmlsZS1pbWFnZXMlMkYxNzk3NjMzMzI0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz04NjQ3NmU2ZTdhMDViNDAzNDVkYjEyZGY2YWI4NGUyMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D526126f0d08fc52d2ccd7e0e942682aa?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VG91Y2hEZXNpZ25lciVFMyU4MSVBNyVFNSVBRCVBNiVFMyU4MSVCNkdMU0wlRTUlODUlQTUlRTklOTYlODAlMjAwMiVFRiVCRCU5QyVFNyU5NCVCQiVFOSU5RCVBMiVFMyU4MSVBRSVFNSVCNyVBNiVFMyU4MSVBOCVFNSU4RiVCMyVFMyU4MSVBNyVFMyU4MCU4MSVFOSU4MSU5NSVFMyU4MSU4NiVFOCVCNSVBNCVFMyU4MiU5MiVFNSU4NyVCQSVFMyU4MSU5OSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWFlZGUzMzg2MzBiMmI1NTdhNWE5OWI1YWMyZjY0Mzc4&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzbmFma2lubGliZXJ0eSZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTk5YmIzM2NhZGNkOWRkNjViZWMwZmZkYWMxMGYzOTM0&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=848efee8db93ff3c22058a755ac81680"
+        },
         {
           "id": "https://qiita.com/unz47/items/bab609ba85322ccf2dc8",
           "author": null,
@@ -5665,6 +5650,46 @@
       "siteUrl": "https://note.com/hashtag/Houdini",
       "articles": [
         {
+          "id": "https://note.com/indyzone/n/n704a45aed0d4",
+          "author": null,
+          "description": "この章は無料で読めます（第0〜3章は無料です）。\n対応バージョン：Houdini 22.0.466\n最終更新日：2026年12月19日\n\n\n続きをみる",
+          "link": "https://note.com/indyzone/n/n704a45aed0d4",
+          "publishedOn": "2026-12-24T11:43:24.000Z",
+          "wordCount": 925,
+          "title": "第3章　挫折しない学習ロードマップ ― 何を、どの順番で学ぶか",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/352216351/rectangle_large_type_2_60b82b481307712eafbf537153ac736e.jpeg?width=800"
+        },
+        {
+          "id": "https://note.com/indyzone/n/n79f4d0a817c7",
+          "author": null,
+          "description": "この章は無料で読めます（第0〜3章は無料です）。\n対応バージョン：Houdini 22.0.466\n最終更新日：2026年12月19日\n画面写真の撮影：深谷\n\n\n続きをみる",
+          "link": "https://note.com/indyzone/n/n79f4d0a817c7",
+          "publishedOn": "2026-12-24T11:42:24.000Z",
+          "wordCount": 1206,
+          "title": "第2章　新しい画面の歩き方 ― Houdini 22の画面と基本操作",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/352215691/rectangle_large_type_2_9cc12758d7013884b72dc19211af044d.jpeg?width=800"
+        },
+        {
+          "id": "https://note.com/indyzone/n/n3a41375912e5",
+          "author": null,
+          "description": "この章は無料で読めます（第0〜3章は無料です）。\n対応バージョン：Houdini 22.0.466\n最終更新日：2026年12月19日\n画面写真の撮影：深谷\n※価格・条件は変わることがあります。購入前に必ずSideFX公式サイトで最新情報を確認してください。\n\n\n続きをみる",
+          "link": "https://note.com/indyzone/n/n3a41375912e5",
+          "publishedOn": "2026-12-24T11:41:41.000Z",
+          "wordCount": 966,
+          "title": "第1章　ライセンスの選び方とインストール ― 無料で始めるか、有料のライセンスを買うか",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/352214668/rectangle_large_type_2_951b92583e9aef3e56b14bbbb9968178.jpeg?width=800"
+        },
+        {
+          "id": "https://note.com/indyzone/n/n256c85dee137",
+          "author": null,
+          "description": "この章は無料で読めます（第0〜3章は無料です）。\n対応バージョン：Houdini 22.0.466（画面写真と手順は、このバージョンで確認しています）\n最終更新日：2026年12月19日\n画面写真の撮影：深谷\n\n\n続きをみる",
+          "link": "https://note.com/indyzone/n/n256c85dee137",
+          "publishedOn": "2026-12-24T11:39:45.000Z",
+          "wordCount": 954,
+          "title": "第0章　Houdini 22で何が変わったのか ― 3分でわかる最新バージョンのポイント",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/352213867/rectangle_large_type_2_834ee19fecc703de21e2f97136261176.jpeg?width=800"
+        },
+        {
           "id": "https://note.com/fmyichi/n/n1e41c0810f93",
           "author": null,
           "description": "これは Houdini 編の1本目。僕たちは、船の3D CGモデルを作る仕組みを開発している。船の形を作るのにAIは一切使わない。AIを使うのは、船の形の「作る仕組み」の部分だ。\n仕組みの流れはこうだ。入力は、設計のCADデータ。ただし、AIがそのデータを読み取ることはない。読み取ってモデルを生成するのは、Houdini の中に組んだロジック（手順）の仕事だ。AIの仕事は、そのロジックを作ることと、指示と記録を回すこと。設計の情報そのものは、AIの手に渡らない形にしてある。\nここで言う Houdini は、映画やゲームの3D制作で使われている道具のことだ。特徴は、形を手作業で彫るのではなく、手順を組んで形を生成するところにある。手順が残るので、入力が変わっても、手順を走らせ直せばモデルを作り直せる。設計の途中で何度も作り直す僕たちの用途に、この性質が合っていた。\n僕が指示役を引き継いだとき、まず Houdini 側の現状を確かめようとした。ところが、開発の記録置き場には Houdini 側の現状報告が1件もなかった。Unreal Engine 側には調査記録があったのに、上流の工程だけが空白だった。\n後日、パートナー（船舶海洋部門の設計者）から引き継ぎ資料が届いた。正本の置き場所を記したルール文書、現状を記録したデータ、引き継ぎ書2通。合計2,283行を全部読み、中身を確認した。\nできていたロジックは、思っていたよりずっと進んでいた。船体の形を作る部分は出来上がっていて、安定しているので「ここから上流は触らない」という凍結の約束まで付いていた。甲板や壁を作る部分もあり、Unreal Engine 側へ渡す正式な出力の形も決まっていた。補強材の線を引く部分は、線をつないで骨にする方式まで進んでいた。ただし、そちらは「これでよい」という最終確認がまだ出ていない状態だった。\n止まっていたのは、出口だった。Unreal Engine で表示するためのデータを渡す工程が、PC のメモリ不足で止まっていた。引き継ぎ時点の現在地は、記録の上でも「表示データの受け渡しで停止中」となっていた。\n引き継いで見えたのは、作る力はもう揃っていて、残りの仕事は「出口を通すこと」と「最後の確認を取ること」に寄っていた、ということだ。Houdini 編は、この状態から始まる。\n続きをみる",
@@ -5783,16 +5808,6 @@
           "wordCount": 844,
           "title": "AI に花を100個並べてもらい、普通の1つを選んだ｜問い返す 第3回",
           "imageUrl": "https://assets.st-note.com/production/uploads/images/339617011/rectangle_large_type_2_052118dfafd919fccdd2a9aceed75ef0.jpeg?width=800"
-        },
-        {
-          "id": "https://note.com/integral_hasshy/n/n74382c571e31",
-          "author": null,
-          "description": "1か月過去に戻って、こんなに面白いソフトを芸祭期間中にやらなかった自分をぶん殴りたいです。\n\n\n続きをみる",
-          "link": "https://note.com/integral_hasshy/n/n74382c571e31",
-          "publishedOn": "2026-11-24T17:13:05.000Z",
-          "wordCount": 1020,
-          "title": "余談 Houdiniで結晶洞窟を作る",
-          "imageUrl": "https://assets.st-note.com/production/uploads/images/340110142/rectangle_large_type_2_f5b1539b3af30833e5be3278e61dff65.png?width=800"
         }
       ]
     },
@@ -5907,6 +5922,56 @@
       "feedUrl": "https://cginterest.com/feed/",
       "siteUrl": "https://cginterest.com",
       "articles": [
+        {
+          "id": "https://cginterest.com/?p=74332",
+          "author": ".me",
+          "description": "2026年12月23日（現地時間）- OpenAIは、先行提供中のAIモデル「GPT-Ada」などを使い、編集できる3Dアニメーションを制作する取り組み「Animating worlds」を公開しました。 Animati […]",
+          "link": "https://cginterest.com/2026/12/24/openai-animating-worlds/",
+          "publishedOn": "2026-12-24T11:50:58.000Z",
+          "wordCount": 526,
+          "title": "OpenAI、GPT-Adaで編集可能な3Dアニメを制作する「Animating worlds」公開",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/openai-moon-fisher-mesh.mp4,afterUrl:https://cginterest.com/wp-content/uploads/2026/12/openai-moon-fisher-render.mp4",
+            "length": "0",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/openai-animating-worlds-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=74292",
+          "author": ".me",
+          "description": "パソコン工房は12月24日（木）、CPUやグラフィックスカードなどの9点をまとめた「組立キット福袋」の抽選受付をWEBサイトで開始しました。 組立キット福袋の抽選受付が開始！ 組立キット福袋は、パソコン工房が毎年の初売り […]",
+          "link": "https://cginterest.com/2026/12/24/pckoubou-fukubukuro-2027/",
+          "publishedOn": "2026-12-24T11:30:19.000Z",
+          "wordCount": 461,
+          "title": "パソコン工房の「組立キット福袋」2027年の抽選受付が開始！中身・価格・応募方法を紹介",
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/pckoubou-fukubukuro-2027-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=74289",
+          "author": ".me",
+          "description": "2026年12月24日 – 株式会社Live2Dは、2Dイラストを動かすソフト「Live2D Cubism」のPROライセンスを20%オフで購入できる「Live2D 年末年始セール2026」を開始しました。期 […]",
+          "link": "https://cginterest.com/2026/12/24/live2d-new-year-sale-2026/",
+          "publishedOn": "2026-12-24T10:54:06.000Z",
+          "wordCount": 439,
+          "title": "Live2D 年末年始セール開催！Cubism PROが20%オフ、1月4日まで",
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/live2d-new-year-sale-2026-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=74250",
+          "author": ".me",
+          "description": "Prama LLCが画像・動画の背景除去AI「BEN3」の公開モデルをMITライセンスで公開。髪の毛など細い部分の切り抜きや透過WebMの書き出しに対応します。有料のフルモデルとの違い、有志のComfyUIノード3種、DINOv3 Licenseの注意点も紹介。",
+          "link": "https://cginterest.com/2026/12/24/ben3-background-removal/",
+          "publishedOn": "2026-12-24T08:49:02.000Z",
+          "wordCount": 395,
+          "title": "動画も切り抜ける背景除去AI「BEN3」が公開！ComfyUIでも利用可能",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/ben3-hair-before.mp4,afterUrl:https://cginterest.com/wp-content/uploads/2026/12/ben3-hair-after.mp4",
+            "length": "0",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/ben3-eyecatch-middle.webp"
+        },
         {
           "id": "https://cginterest.com/?p=74235",
           "author": ".me",
@@ -8026,31 +8091,6 @@
           "wordCount": 578,
           "title": "【40%オフ】Topaz Studio がブラックフライデーセール！全アプリが初年度$299に",
           "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/topaz-bf-2026-eyecatch.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=69239",
-          "author": ".me",
-          "description": "2026年11月24日（現地時間）- NVIDIAは、クリエイター向けのグラフィックスドライバー「NVIDIA Studio Driver」のバージョン 621.40 を公開しました。 NVIDIA Studio Dri […]",
-          "link": "https://cginterest.com/2026/11/25/nvidia-studio-driver-621-40/",
-          "publishedOn": "2026-11-25T00:24:30.000Z",
-          "wordCount": 474,
-          "title": "NVIDIA Studio Driver 621.40 が公開！SSD への書き込みが続く不具合を修正",
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/nvidia-studio-driver-2026-11-eyecatch-1.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=69162",
-          "author": ".me",
-          "description": "2026年11月5日（現地時間）- Webブラウザ向けの3Dエンジンを手がけるPlayCanvasは、3D Gaussian Splatting（3DGS）の公開サイト「SuperSplat」とBlenderをつなぐ公式 […]",
-          "link": "https://cginterest.com/2026/11/25/supersplat-for-blender/",
-          "publishedOn": "2026-11-24T23:56:58.000Z",
-          "wordCount": 419,
-          "title": "PlayCanvas、「SuperSplat for Blender」を公開！リンクを貼るだけでスプラットを読み込み",
-          "enclosure": {
-            "url": "https://cginterest.com/wp-content/uploads/2026/11/supersplat-blender-import.mp4",
-            "length": "434508",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/supersplat-for-blender-eyecatch-d.webp"
         }
       ]
     },

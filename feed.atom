@@ -2,10 +2,140 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-29T05:15:26.042Z</updated>
+    <updated>2026-12-29T16:04:14.167Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ACES3Dを創る 第8話 AIに書かせるための実装設計 ― MCP的ブートストラップ、オラクル検証、契約のコード化]]></title>
+        <id>https://note.com/alive_bobcat1617/n/n0eea5cc480d8</id>
+        <link href="https://note.com/alive_bobcat1617/n/n0eea5cc480d8"/>
+        <updated>2026-12-29T15:23:19.000Z</updated>
+        <summary type="html"><![CDATA[はじめに
+続きをみる]]></summary>
+        <author>
+            <name>#Houdiniタグ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Unityで「蹴ると砕けるガラス」を表現してみた]]></title>
+        <id>https://qiita.com/kei013144/items/5b61d6447bc9a03c6618</id>
+        <link href="https://qiita.com/kei013144/items/5b61d6447bc9a03c6618"/>
+        <updated>2026-12-29T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[キャラクターの回し蹴りで、ガラスと鏡が合計1,030枚の破片に砕けるエフェクトをUnityで作りました。破片にも、周りの景色がリアルタイムに映り込みます。
+蹴った瞬間に飛び散る火花は、破片とは別の仕組みで動かしています。今回はガラスに絞り、火花は次回の記事で説明します。
+...]]></summary>
+        <author>
+            <name>Shaderタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Unityで「蹴ると砕けるガラス」を表現してみた]]></title>
+        <id>https://qiita.com/kei013144/items/5b61d6447bc9a03c6618</id>
+        <link href="https://qiita.com/kei013144/items/5b61d6447bc9a03c6618"/>
+        <updated>2026-12-29T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[キャラクターの回し蹴りで、ガラスと鏡が合計1,030枚の破片に砕けるエフェクトをUnityで作りました。破片にも、周りの景色がリアルタイムに映り込みます。
+蹴った瞬間に飛び散る火花は、破片とは別の仕組みで動かしています。今回はガラスに絞り、火花は次回の記事で説明します。
+...]]></summary>
+        <author>
+            <name>HLSLタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[消す・足す・リライト・流体生成まで！EXR/OCIO対応の無料VFXアプリ「Paint a plate 1.12」]]></title>
+        <id>https://cginterest.com/?p=74947</id>
+        <link href="https://cginterest.com/2026/12/29/paint-a-plate/"/>
+        <updated>2026-12-29T09:06:21.000Z</updated>
+        <summary type="html"><![CDATA[2026年11月28日（現地時間）- AIを使ったVFXの研修やコンサルティングを手がけるAInVFXは、ComfyUI上で動く無料のオープンソースのVFXアプリ「Paint a plate」のバージョン1.12を公開し […]]]></summary>
+        <author>
+            <name>.me</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[anime-body ー 身長や体型を数値で変更してアニメ調の3Dキャラクターを作成出来る無料ツールが公開！]]></title>
+        <id>https://modelinghappy.com/?p=73614</id>
+        <link href="https://modelinghappy.com/archives/73614"/>
+        <updated>2026-12-29T08:47:40.000Z</updated>
+        <summary type="html"><![CDATA[WEBブラウザ版 anime-body GitHub anime-body anime-bodyは、pillo916さんが作成した、ブラウザ上で身長やウエスト、手足の長さ、顔の形状などを数値で変更しながら、アニメ調の3D
+The post anime-body ー 身長や体型を数値で変更してアニメ調の3Dキャラクターを作成出来る無料ツールが公開！ first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【初心者向け】DirectX 12のコンピュートシェーダーとGPUパーティクルの仕組みを理解する]]></title>
+        <id>https://zenn.dev/yorumunnnnnn/articles/0dac8b036d72bf</id>
+        <link href="https://zenn.dev/yorumunnnnnn/articles/0dac8b036d72bf"/>
+        <updated>2026-12-29T08:35:07.000Z</updated>
+        <summary type="html"><![CDATA[C++とDirectX 12で自作ゲームエンジン「IAengine」を開発しています。パーティクルシステムへのコンピュートシェーダーの導入をきっかけに、GPUによる並列計算と粒子の管理方法を学習しました。 この記事では、初心者向けに基本用語からGPUパーティクルの全体像まで整理します。 コードは説明用に簡略化した例です。IAengineの実装そのものではなく、単独でビルドできる完全なプログラムでもありません。 CPU（Central Processing Unit）はゲーム進行や入力処理などの汎用的な処理を担当します。GPU（Graphics Processing Unit）は大量のデー...]]></summary>
+        <author>
+            <name>あんず</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【無料ツール紹介】Neural Clouds – 雲の影が明るく見えるのはなぜ？光の散乱をブラウザで比較！]]></title>
+        <id>https://cgbox.jp/?p=66410</id>
+        <link href="https://cgbox.jp/2026/12/29/cgnews-neural-clouds/"/>
+        <updated>2026-12-29T08:23:56.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回は、雲の中で光が何度も散乱すると、影の色や明るさがどう変わるかを比べられる無料Webデモ「Neural Clouds」を紹介します。 Neural Clouds 「Neural Clouds」は、海に浮 […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【無料ツール紹介】Snow – 雪に足跡をつけて仕組みを学べる！積雪や粉雪を12の要素に分けて比較]]></title>
+        <id>https://cgbox.jp/?p=66411</id>
+        <link href="https://cgbox.jp/2026/12/29/cgnews-snow/"/>
+        <updated>2026-12-29T08:21:59.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回は、雪面に足跡をつけたり、風で粉雪を舞い上げたりしながら雪の表現を学べる無料Webデモ「Snow」を紹介します。 Snow 「Snow」は、雪景色を12のレイヤーに分けて見比べられるThree.jsのデ […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Unityコンピュートシェーダー入門 #2：無限に続くフィールドを作ろう！]]></title>
+        <id>https://zenn.dev/kei013144/articles/ecc3a07bb8cc63</id>
+        <link href="https://zenn.dev/kei013144/articles/ecc3a07bb8cc63"/>
+        <updated>2026-12-29T08:17:09.000Z</updated>
+        <summary type="html"><![CDATA[Unity 6.7 LTSとURP 17.7.0で作った、どこまでも走り続けられる草原です。前へ進むと、遠くの木や岩がフェードで現れます。草も木も岩も、コンピュートシェーダーで作っています。 第1回では、コンピュートシェーダーで画像に波を描きました。1ピクセル分の処理だけを書いておけば、100万ピクセル分をGPUが並列に計算してくれる、という内容でした。 この記事も第1回と同じく、シェーダー表現の備忘録です。今回は、オープンワールドのような広いフィールドを、途切れさせずに表示する方法をまとめました。 第1回の「1ピクセル」を、今回は「草1本」に置き換えます。草を1本作り、それをn本に増や...]]></summary>
+        <author>
+            <name>kei013144</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[電子部品 3Dライブラリ – スイッチやモーター、基板など303種類の電子部品の3Dモデルが無料公開！商用利用も可能]]></title>
+        <id>https://modelinghappy.com/?p=73601</id>
+        <link href="https://modelinghappy.com/archives/73601"/>
+        <updated>2026-12-29T08:14:40.000Z</updated>
+        <summary type="html"><![CDATA[電子部品 3Dライブラリ sin1さんが、秋月電子通商で販売されている部品を中心に、スイッチやコネクタ、モーター、センサー、基板など303種類の電子部品の3DモデルをGitHubで無料公開しています。 メーカーのデータシ
+The post 電子部品 3Dライブラリ – スイッチやモーター、基板など303種類の電子部品の3Dモデルが無料公開！商用利用も可能 first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【無料ツール紹介】anime-body – 身長や顔立ちを調整して、骨と表情付きの3DモデルをGLB・VRMで出力！]]></title>
+        <id>https://cgbox.jp/?p=66409</id>
+        <link href="https://cgbox.jp/2026/12/29/cgnews-anime-body/"/>
+        <updated>2026-12-29T08:13:25.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回は、身長や手足の長さを数値で指定して、アニメ調の3Dモデルを作れる無料ツール「anime-body」を紹介します。 anime-body 「anime-body」は、体格や顔立ちの数値から骨と表情が入っ […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Adopting Research in Production at Netflix Animation Studios(2025)]]></title>
+        <id>https://qiita.com/matumu20/items/9c8d50f96bb4a0af716d</id>
+        <link href="https://qiita.com/matumu20/items/9c8d50f96bb4a0af716d"/>
+        <updated>2026-12-29T06:33:08.000Z</updated>
+        <summary type="html"><![CDATA[Adopting Research in Production at Netflix Animation Studios(Netflix Animation Studios, 2025)
+
+3行要約
+1.Netflix Animation StudiosのR&Dチームは...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MeshRoll – Blenderでモデリング後に周囲のメッシュはそのまま、選択したエッジの分割数をマウスホイールで増減出来るアドオン！]]></title>
         <id>https://modelinghappy.com/?p=73588</id>
@@ -119,6 +249,16 @@ The post InteriorLab – Blenderで部屋の寸法を入力したり間取り図
 The post Hi3D MCPでオリジナルロボットをフィギュアに！Claudeに日本語でお願いして、3Dモデルの生成から3Dプリントまで試してみました！レビュー first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
         <author>
             <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Codexに一言お願いするだけで、Blenderでフォトリアルな3Dモデルを作れるようにした話]]></title>
+        <id>https://zenn.dev/lime_ivy/articles/codex-blender-aaa</id>
+        <link href="https://zenn.dev/lime_ivy/articles/codex-blender-aaa"/>
+        <updated>2026-12-29T00:00:06.000Z</updated>
+        <summary type="html"><![CDATA[はじめまして！ らいむと言います！ 趣味でゲーム開発とWebアプリケーション開発をしている大学生です！ 最近、CodexとBlenderを使って、指示を1つ出すだけでフォトリアルな3Dモデルを作れるワークフローを構築しました。フォトリアルとは、簡単に言うと「まるで実写のように見える」ということです。 フォトリアルな3Dモデルを作ってみたくて、最初は参考写真を渡して「これをAAA級の品質でモデリングして」とお願いしていました。「Astra 6.3すごいし、簡単なプロンプトでいけるやろ」と思ってました。 ところが、正面はいい感じなのに、裏を見たら「めっちゃ手抜きしてる～～～」みたいなことが多...]]></summary>
+        <author>
+            <name>らいむ</name>
         </author>
     </entry>
     <entry>
@@ -7108,87 +7248,6 @@ The post ShelfHistory – 押したシェルフボタンを履歴に並べて再
         <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「Real City Generator」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Real City Generator 「Real City Generator」 […]]]></summary>
         <author>
             <name>kasahara</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[第4回：UIを動かそう！（3）ボタンイベントの実装 - 連載]]></title>
-        <id>https://cgworld.jp/regular/202611-ueui-04.html</id>
-        <link href="https://cgworld.jp/regular/202611-ueui-04.html"/>
-        <updated>2026-11-30T03:31:00.000Z</updated>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Real City Generator – 地図から実在の街並みを3D化できるBlenderアドオン]]></title>
-        <id>https://modelinghappy.com/?p=72068</id>
-        <link href="https://modelinghappy.com/archives/72068"/>
-        <updated>2026-11-30T02:07:01.000Z</updated>
-        <summary type="html"><![CDATA[Real City Generator Real City Generatorは、地図上で場所を選ぶと、実際の道路や建物の位置をもとに3Dの街を作成できるBlender用アドオンです。OpenStreetMapのデータを
-The post Real City Generator – 地図から実在の街並みを3D化できるBlenderアドオン first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
-        <author>
-            <name>modelinghappy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[cvELD Cloth Pull Brush – 服のモデルを引っ張って洋服の裾やしわを整えられるBlenderアドオン]]></title>
-        <id>https://modelinghappy.com/?p=72059</id>
-        <link href="https://modelinghappy.com/archives/72059"/>
-        <updated>2026-11-30T01:34:01.000Z</updated>
-        <summary type="html"><![CDATA[cvELD Cloth Pull Brush cvELD Cloth Pull Brushは、cvELDさんが作成した、Blenderで服の一部をブラシでつまむように引っ張り、裾や袖の形を整えられるアドオンです。 ドラッ
-The post cvELD Cloth Pull Brush – 服のモデルを引っ張って洋服の裾やしわを整えられるBlenderアドオン first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
-        <author>
-            <name>modelinghappy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meshy 7.5 が公開！ハイポリとUV付きのローポリを1回の生成で作成]]></title>
-        <id>https://cginterest.com/?p=70347</id>
-        <link href="https://cginterest.com/2026/11/30/meshy-7-5/"/>
-        <updated>2026-11-30T01:25:55.000Z</updated>
-        <summary type="html"><![CDATA[2026年11月27日（現地時間）- 3D生成AIサービス「Meshy」は、1回の生成でハイポリとゲーム向けのローポリのメッシュを出力できる最新モデル「Meshy 7.5」を発表しました。 Meshy 7.5 について  […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cats なしで Blenderの表情シェイプキーを整理する手順（並べ替え・削除・FBX書き出し前の点検／4.5 LTS・5.1・5.2）]]></title>
-        <id>https://zenn.dev/sec_madoguchi/articles/blender-shapekeys-tidy-without-cats</id>
-        <link href="https://zenn.dev/sec_madoguchi/articles/blender-shapekeys-tidy-without-cats"/>
-        <updated>2026-11-30T01:21:38.000Z</updated>
-        <summary type="html"><![CDATA[VRChat 向けのアバター改変で、表情のシェイプキーの整理に Cats Blender Plugin を使っていた人もいると思います。その Cats は、公式の GitHub（ ）が 2026年11月10日にアーカイブされ、更新が止まりました（最終版は Blender 5.2・5.3 向けで、5.4 以降では読み込まない作りです）。この記事では、Cats を使わずに Blender の標準の機能と短い Python だけで、書き出し前のシェイプキーを整える手順を書きます。 確かめた版は Blender 4.5 LTS（4.5.14）・5.1（5.1.2）・5.2 LTS（5.2.2）で...]]></summary>
-        <author>
-            <name>情シス窓口</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[3DCGアニメーターは"小さな監督"、レイアウトで魅せるStudioGOONEYSの演出術～あにつく2026（3） - 特集]]></title>
-        <id>https://cgworld.jp/article/2610-anitsuc03-gooneys.html</id>
-        <link href="https://cgworld.jp/article/2610-anitsuc03-gooneys.html"/>
-        <updated>2026-11-30T01:00:19.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SideFX、全30本からなる動画チュートリアル「Intro to Copernicus Concepts」公開　プロジェクトファイルも提供 - ニュース]]></title>
-        <id>https://cgworld.jp/flashnews/01-202611-Houdini-IntroCOP.html</id>
-        <link href="https://cgworld.jp/flashnews/01-202611-Houdini-IntroCOP.html"/>
-        <updated>2026-11-29T23:38:27.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[フォトグラメトリ数学｜72：ICPとは何か～対応点の探索と位置合わせを繰り返す～]]></title>
-        <id>https://zenn.dev/s_hashida/articles/bbb536ef58966d</id>
-        <link href="https://zenn.dev/s_hashida/articles/bbb536ef58966d"/>
-        <updated>2026-11-29T21:52:05.000Z</updated>
-        <summary type="html"><![CDATA[前回は、 対応点を利用した剛体位置合わせ 重心を利用した平行移動の分離 回転行列と最小二乗法 SVDによる回転行列の推定 回転と重心からの並進ベクトルの計算 について説明しました。 その中で重要だったのが、 対応する点の組が分かっていれば、それらのずれを小さくする回転と並進を求められる という点です。 例えば、2つの点群に含まれる点について、 という対応が分かっていれば、 を最小にする回転行列 と並進ベクトル を求められます。 しかし、実際の点群では、 どの点とどの点が対応するのか、最初から分かっているとは限りません。 異なる位置から同じ建物を計測しても、得られる点の位置や数は異なります...]]></summary>
-        <author>
-            <name>s_hashida</name>
         </author>
     </entry>
 </feed>

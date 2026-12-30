@@ -675,6 +675,66 @@
       "siteUrl": "https://3dnchu.com",
       "articles": [
         {
+          "id": "https://3dnchu.com/?p=1073043",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Lionel - Game ArtによるUnreal Engineのレベル制作を便利にするツール「Teleport Selection to Mouse」がFabで無料公開されています！",
+          "link": "https://3dnchu.com/archives/teleport-selection-to-mouse/",
+          "publishedOn": "2026-12-30T14:52:36.000Z",
+          "wordCount": 7756,
+          "title": "Teleport Selection to Mouse | Ctrl+Tで選択したオブジェクトをマウスの位置へ瞬時に移動！UE向け無料プラグイン！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/teleport-selection-to-mouse-news-pickup-review.mp4",
+            "length": "101204",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/teleport-selection-to-mouse-eyecatch-review.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1073049",
+          "author": "Ymt3D -3dnchu-",
+          "description": "香港科技大学やTencent ARC LabなどのJiahao Lu氏、Minghao Yin氏、Wenbo Hu氏（ @wbhu_cuhk ）らによる、画像と3D形状を共通の潜在表現から生成する研究「GAE」が公開されています！",
+          "link": "https://3dnchu.com/archives/gae-geometric-autoencoder/",
+          "publishedOn": "2026-12-30T14:51:58.000Z",
+          "wordCount": 7787,
+          "title": "GAE | 画像と3D点群を同時に生成！共通の潜在表現から外観と3D形状を出力するワールド生成AI技術！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/gae-geometric-autoencoder-news-pickup-review.mp4",
+            "length": "868673",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/gae-geometric-autoencoder-eyecatch-review.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1073050",
+          "author": "Ymt3D -3dnchu-",
+          "description": "FSTRによるUnreal Engine向けリアルタイム描画プラグイン「FSTR AO」がFabで公開されています！",
+          "link": "https://3dnchu.com/archives/fstr-ao/",
+          "publishedOn": "2026-12-30T14:51:02.000Z",
+          "wordCount": 7679,
+          "title": "FSTR AO | ボリュームごとにアンビエントオクルージョンと色移りを調整できるUE5向けリアルタイム描画プラグイン！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/fstr-ao-news-pickup-review.mp4",
+            "length": "535841",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/fstr-ao-eyecatch-review.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1073063",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Han Interactive EntertaimentによるGame Animation Sample（GASP）向け一人称カメラプラグイン「Free Bodycam for GASP」がFabで公開されています！",
+          "link": "https://3dnchu.com/archives/free-bodycam-for-gasp/",
+          "publishedOn": "2026-12-30T14:46:55.000Z",
+          "wordCount": 7719,
+          "title": "Free Bodycam for GASP | UE5のGame Animation Sampleに全身連動の一人称ボディカム視点を手軽に追加できるプラグイン！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/free-bodycam-for-gasp-news-pickup-review.mp4",
+            "length": "1808085",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/free-bodycam-for-gasp-eyecatch-review.webp"
+        },
+        {
           "id": "https://3dnchu.com/?p=1072904",
           "author": "Ymt3D -3dnchu-",
           "description": "Hideki Suzuki氏（ @K240 ）が、Houdini SolarisなどのUSD対応アプリケーション内でUnreal Engineをレンダラーとして利用できる「hdUE」を2026年10月27日にオープンソース公開しました！",
@@ -1723,36 +1783,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://3dnchu.com/wp-content/uploads/Kvyverse-.webp"
-        },
-        {
-          "id": "https://3dnchu.com/?p=1070394",
-          "author": "Ymt3D -3dnchu-",
-          "description": "WinterCrownWORKSが2026年11月30日、Unreal Engine 5向けプラグイン「WCW SnapJump」の公式解説を公開しました。スクリーンショット撮影と共に座標や画角、GPU負荷を記録し、撮影時の視点へ戻れる開発支援ツールです。GitHubでベータ版が無償公開されています […]\n続きを読む",
-          "link": "https://3dnchu.com/archives/wcw-snapjump/",
-          "publishedOn": "2026-12-01T01:45:40.000Z",
-          "wordCount": 7654,
-          "title": "WCW SnapJump | スクショから撮影時の座標と画角へ戻れるUnreal Engine 5プラグイン！GPU負荷の記録＆Redmine起票にも対応！",
-          "enclosure": {
-            "url": "https://3dnchu.com/wp-content/uploads/WCWSnapJump.mp4",
-            "length": "624039",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://3dnchu.com/wp-content/uploads/WCWSnapJump.webp"
-        },
-        {
-          "id": "https://3dnchu.com/?p=1070365",
-          "author": "Ymt3D -3dnchu-",
-          "description": "Vladislav Kruteniuk（@vladkrutenyuk）が、遠景の樹木を画像で描画する「Octahedral Impostors」のthree.js TSLチュートリアルをKvyverseで公開しました。作者は、GTA6をきっかけに話題になったImpostorの最適化に着想を得て、このデモを制作したと説明しています。",
-          "link": "https://3dnchu.com/archives/octahedral-impostors-tutorial-in-three-js-tsl/",
-          "publishedOn": "2026-12-01T01:15:19.000Z",
-          "wordCount": 7624,
-          "title": "Octahedral Impostors Tutorial in three.js TSL | GTA6で話題になった遠景の樹木描画をthree.js TSLで独自実装！ライブデモ付き解説ページが公開！",
-          "enclosure": {
-            "url": "https://3dnchu.com/wp-content/uploads/octahedral-impostors-tutorial-in-three-js-tsl.mp4",
-            "length": "1543436",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://3dnchu.com/wp-content/uploads/octahedral-impostors-tutorial-in-three-js-tsl.webp"
         }
       ]
     },
@@ -2570,26 +2600,6 @@
           "wordCount": 821,
           "title": "OLM Open Toolsアップデート　After Effects用の新プラグイン「OLM UV Map」「OLM Anti Anti Alias」公開、既存4プラグイン更新 - ニュース",
           "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/12/OLMTools-01-thumb-1920x1079-91629.jpg"
-        },
-        {
-          "id": "https://cgworld.jp/flashnews/2612-plusone-kawamatsu.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/flashnews/2612-plusone-kawamatsu.html",
-          "publishedOn": "2026-12-01T01:33:11.000Z",
-          "wordCount": 714,
-          "title": "ホラー・コーディネーターが教える『本当にこわいアニメの作り方』12月23日オンライン開催 - ニュース",
-          "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/12/350_seminar_kawamatsu_full%20%281%29-thumb-1920x1080-91617.jpg"
-        },
-        {
-          "id": "https://cgworld.jp/flashnews/01-202612-Cinema4D-morph.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/flashnews/01-202612-Cinema4D-morph.html",
-          "publishedOn": "2026-11-30T22:45:11.000Z",
-          "wordCount": 775,
-          "title": "Motion And Design、チュートリアル動画「Morph Any Object in Cinema 4D」公開　シミュレーションとモーフィングを組み合わせた形状変化 - ニュース",
-          "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/12/Cinema4D_morph-01-thumb-1920x1080-91605.jpg"
         }
       ]
     },
@@ -4742,16 +4752,6 @@
           "wordCount": 1151,
           "title": "読解mayaシーンファイル",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMTcyMjAlMkZwcm9maWxlLWltYWdlcyUyRjE0NzM2ODIwOTQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTRkOGY0YjNhN2UwYjA1ZDcxN2Q3ODExNjA5MTg4MjU3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D770f03fccbd12d11f21eed3abe58e525?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JUFBJUFEJUU4JUE3JUEzbWF5YSVFMyU4MiVCNyVFMyU4MyVCQyVFMyU4MyVCMyVFMyU4MyU5NSVFMyU4MiVBMSVFMyU4MiVBNCVFMyU4MyVBQiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWY0MjZmMDAzYjM4NDMzMWJkYzk3NzVjMzkwZmVjODMz&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5YW1haGlnYXNoaSU0MGdpdGh1YiZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTBmOTE2ZDc5ODgzYmNkYWJlMTQ3MjJlOGQ4MDZhNjdl&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=4eedac77134aed89928067ff0410622a"
-        },
-        {
-          "id": "https://qiita.com/9boz/items/a08e6ddcad6b8f0026b9",
-          "author": null,
-          "description": "mayaの pencil+4 を使ってあれこれやってまして、\n特定のオブジェクトのラインだけを描画されないようにしたいなぁということがありまして。\n色々もやもややってましたところ、公式様が拾ってくださいました。\n\nこの方法で確かにできますね。\nんが、試行錯誤しなが...",
-          "link": "https://qiita.com/9boz/items/a08e6ddcad6b8f0026b9",
-          "publishedOn": "2026-11-30T22:04:19.000Z",
-          "wordCount": 2499,
-          "title": "renderSetup で　pencil+ 4 をオフにしたい",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnBicy50d2ltZy5jb20lMkZwcm9maWxlX2ltYWdlcyUyRjUzNzk1NjE0OTcwNjc3MjQ4MCUyRkZCUmk0WUVPX2JpZ2dlci5wbmc_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTA2NjgyNzVlZTNiNGE4YTNkYmIwOTI5MTVkYjMzY2Ji%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D45bfc2508fe2888f5dec39c3c4277879?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9cmVuZGVyU2V0dXAlMjAlRTMlODElQTclRTMlODAlODBwZW5jaWwlMkIlMjA0JTIwJUUzJTgyJTkyJUUzJTgyJUFBJUUzJTgzJTk1JUUzJTgxJUFCJUUzJTgxJTk3JUUzJTgxJTlGJUUzJTgxJTg0JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MmQyYmE3NDBjZWE1NmY5NmI5ZDBhMTNmYTU5ZjY5MjQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDA5Ym96JnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZTA5YjAyY2E4YWM5MmZhODNjZDA0ZDhjODcwZjE5ZDE&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=1181449a1b6aac13778edaff57c2eb19"
         }
       ]
     },
@@ -5153,16 +5153,6 @@
           "wordCount": 820,
           "title": "騰訊混元Hy3D 3.6：プロ向け3D資産生成のジオメトリとPBRマテリアルを強化",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMxLmdpdGh1YnVzZXJjb250ZW50LmNvbSUyRnUlMkY2OTMwNDE3JTNGdiUzRDQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTljY2UwMmFkN2FiZjMxZjE4NGQ3YWZiM2FiYTY4ZjE2%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8f5fb870828c0f11ca371172dadca843?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU5JUE4JUIwJUU4JUE4JThBJUU2JUI3JUI3JUU1JTg1JTgzSHkzRCUyMDMuNiVFRiVCQyU5QSVFMyU4MyU5NyVFMyU4MyVBRCVFNSU5MCU5MSVFMyU4MSU5MTNEJUU4JUIzJTg3JUU3JTk0JUEzJUU3JTk0JTlGJUU2JTg4JTkwJUUzJTgxJUFFJUUzJTgyJUI4JUUzJTgyJUFBJUUzJTgzJUExJUUzJTgzJTg4JUUzJTgzJUFBJUUzJTgxJUE4UEJSJUUzJTgzJTlFJUUzJTgzJTg2JUUzJTgzJUFBJUUzJTgyJUEyJUUzJTgzJUFCJUUzJTgyJTkyJUU1JUJDJUI3JUU1JThDJTk2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZGUzMDU0ODlhYzliMTMzMDAwNWU3ZThhYWQ0ZjZhNGU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBoaVNpcml1cyZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTJiZWQ0NGIxMTQzYmRkN2E0ZDg4MzkyMmYwMmIwZTc3&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=9c4fbf5fae48686078df0d1c96cfd64b"
-        },
-        {
-          "id": "https://qiita.com/matumu20/items/737c818074a5ba270c68",
-          "author": null,
-          "description": "Effects of Geometric Distortions on Visual Attention and Scanpath Dynamics in 3D Meshes(Jamil, 2026)\n\n3行要約\n\n本研究では、3Dメッシュの幾何学的歪みが視覚的注意およ...",
-          "link": "https://qiita.com/matumu20/items/737c818074a5ba270c68",
-          "publishedOn": "2026-11-30T22:11:34.000Z",
-          "wordCount": 1311,
-          "title": "Effects of Geometric Distortions on Visual Attention and Scanpath Dynamics in 3D Meshes(2026)",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyOTgxNjYwJTJGOTViNDExMjY5MmU5NDc5M2U2NTY5ODQ5MzdmM2I4ZjliMmE3MDc2YSUyRmxhcmdlLnBuZyUzRjE2Njg2MDM2MDk_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWE1ZTgxNGYzYWQ2OTFjZmM4MWVmYjBlODkwMzg4NjNk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8413ff53550e252f32b1e2767e3ec5f8?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9RWZmZWN0cyUyMG9mJTIwR2VvbWV0cmljJTIwRGlzdG9ydGlvbnMlMjBvbiUyMFZpc3VhbCUyMEF0dGVudGlvbiUyMGFuZCUyMFNjYW5wYXRoJTIwRHluYW1pY3MlMjBpbiUyMDNEJTIwTWVzaGVzJUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9Yjg1Yzg5MWFjYTk2YzdkNWJhMWRmZjNhYzM4NDBiZGQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYXR1bXUyMCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTc0MTM1NTIzNDg4Mzg2ODg1NDRmM2M4MDU1OGMwZTI3&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=39f3b4e0dfcd2be1e33defb2a5fced22"
         }
       ]
     },
@@ -5455,16 +5445,6 @@
           "wordCount": 1114,
           "title": "*【フロントエンド】PS1の歪むテクスチャとアフィン・テクスチャマッピングのメモ",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MjIyNTg5JTJGNTlkZmE2YjQ0MjJhNjI5OWYzYTZhNDg0OWVkMGRiZjQyYmEwZDliZSUyRmxhcmdlLnBuZyUzRjE3ODA0NDgyMDA_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTA3ZWQ0ZjkxOWVhMjA3M2I5NjExMWI0ODU0MWQzNTc3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D863e3bc5cd1532abd3a7f04c2c392f20?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JTJBJUUzJTgwJTkwJUUzJTgzJTk1JUUzJTgzJUFEJUUzJTgzJUIzJUUzJTgzJTg4JUUzJTgyJUE4JUUzJTgzJUIzJUUzJTgzJTg5JUUzJTgwJTkxUFMxJUUzJTgxJUFFJUU2JUFEJUFBJUUzJTgyJTgwJUUzJTgzJTg2JUUzJTgyJUFGJUUzJTgyJUI5JUUzJTgzJTgxJUUzJTgzJUEzJUUzJTgxJUE4JUUzJTgyJUEyJUUzJTgzJTk1JUUzJTgyJUEzJUUzJTgzJUIzJUUzJTgzJUJCJUUzJTgzJTg2JUUzJTgyJUFGJUUzJTgyJUI5JUUzJTgzJTgxJUUzJTgzJUEzJUUzJTgzJTlFJUUzJTgzJTgzJUUzJTgzJTk0JUUzJTgzJUIzJUUzJTgyJUIwJUUzJTgxJUFFJUUzJTgzJUExJUUzJTgzJUEyJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OTIwMGM4NzNlMTQ1NmE0MjMwZGMxZTZkMTVjMjAyYTM&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5bWwwMjQmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1hODQ4ZWI3NGI4OTcxM2ExMjgwMTI4MDUyYzkzMTE3Ng&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=cee15e7a21f880976ed870eec7de1c4b"
-        },
-        {
-          "id": "https://qiita.com/techsuwako/items/24e23f5df9b828edb5a8",
-          "author": null,
-          "description": "元： https://technicalsuwako.moe/blog/toon-pbr\n自社でゲームエンジンを開発する最大のメリットの一つは、従来の枠にとらわれないレンダリング技法を自由に試せる事です。\nあたし達は、パブリッシャーや投資家からクリエイティブ面や技術面での意...",
-          "link": "https://qiita.com/techsuwako/items/24e23f5df9b828edb5a8",
-          "publishedOn": "2026-12-01T03:31:13.000Z",
-          "wordCount": 893,
-          "title": "【グラフィックス】トゥーンPBR：アニメ表現と物理ベースレンダリングの融合",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDMyOTA0NiUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc4MTM2NDA4MT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NjZjNjlhNWRlN2IwNjM3YzQ3YzBjYzY4OWNmODJiMmU%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZiZjg0MDA1Mjc5YmE4ZWViNzZlYmZlN2E3OTkyYWVmMDk4NDJkNjcwJTJGb3JpZ2luYWwuanBnJTNGMTc2NzY5ODU3Nz9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz02YmVmNmUxODA1YWYwM2Q0ODg1ZTI3YTgzNTMxNzExNQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D4f06129e1b1d3feb3baf8a664528f0c6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwJUUzJTgyJUIwJUUzJTgzJUE5JUUzJTgzJTk1JUUzJTgyJUEzJUUzJTgzJTgzJUUzJTgyJUFGJUUzJTgyJUI5JUUzJTgwJTkxJUUzJTgzJTg4JUUzJTgyJUE1JUUzJTgzJUJDJUUzJTgzJUIzUEJSJUVGJUJDJTlBJUUzJTgyJUEyJUUzJTgzJThCJUUzJTgzJUExJUU4JUExJUE4JUU3JThGJUJFJUUzJTgxJUE4JUU3JTg5JUE5JUU3JTkwJTg2JUUzJTgzJTk5JUUzJTgzJUJDJUUzJTgyJUI5JUUzJTgzJUFDJUUzJTgzJUIzJUUzJTgzJTgwJUUzJTgzJUFBJUUzJTgzJUIzJUUzJTgyJUIwJUUzJTgxJUFFJUU4JTlFJThEJUU1JTkwJTg4JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OGU5Mzg4ZDM5MDBjZDI5MjMyYjU1MWFmNWY0MDcwYWU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0ZWNoc3V3YWtvJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NTEyOGRkN2RiYjgyZmVjOWNmN2FiNDE4MmY1ZGM3MDc&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=77yQ77yX77yW44K544K_44K444Kq5ZCI5ZCM5Lya56S-&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%231E2121&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=534110527d5a8a217fb808aefd9631bf"
         }
       ]
     },
@@ -5482,16 +5462,6 @@
           "wordCount": 1026,
           "title": "GPT6.2 Solが描いた夕暮れの湖をGPT6.3 Astraで作り直すと、波と桟橋はどう変わるか",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnBicy50d2ltZy5jb20lMkZwcm9maWxlX2ltYWdlcyUyRjc2NjI0MjUwNjMzNzk4ODYwOCUyRlJfWm5SdUMwX2JpZ2dlci5qcGc_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTkxZDA3YWUzMDQxMTZlN2ViZGJkNjMzMzA1ODYzODJl%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D1ab1ef8e98e67056556bc6beff614e4d?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9R1BUNi4yJTIwU29sJUUzJTgxJThDJUU2JThGJThGJUUzJTgxJTg0JUUzJTgxJTlGJUU1JUE0JTk1JUU2JTlBJUFFJUUzJTgyJThDJUUzJTgxJUFFJUU2JUI5JTk2JUUzJTgyJTkyR1BUNi4zJTIwQXN0cmElRTMlODElQTclRTQlQkQlOUMlRTMlODIlOEElRTclOUIlQjQlRTMlODElOTklRTMlODElQTglRTMlODAlODElRTYlQjMlQTIlRTMlODElQTglRTYlQTElOUYlRTYlQTklOEIlRTMlODElQUYlRTMlODElQTklRTMlODElODYlRTUlQTQlODklRTMlODIlOEYlRTMlODIlOEIlRTMlODElOEImdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1lZjQ4YjljNTgxZTVhMjA5ZWNiYmRmYTdmNGZhZjQxYw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrb3RldHN1X3lhbWEmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz04YjM1MTFiN2M3MjRlMjk0ZDVhZjE1ZGM4OTE1MzNkZg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=599f22db62721c9ece6e0ab2d0ae5b71"
-        },
-        {
-          "id": "https://qiita.com/techsuwako/items/24e23f5df9b828edb5a8",
-          "author": null,
-          "description": "元： https://technicalsuwako.moe/blog/toon-pbr\n自社でゲームエンジンを開発する最大のメリットの一つは、従来の枠にとらわれないレンダリング技法を自由に試せる事です。\nあたし達は、パブリッシャーや投資家からクリエイティブ面や技術面での意...",
-          "link": "https://qiita.com/techsuwako/items/24e23f5df9b828edb5a8",
-          "publishedOn": "2026-12-01T03:31:13.000Z",
-          "wordCount": 893,
-          "title": "【グラフィックス】トゥーンPBR：アニメ表現と物理ベースレンダリングの融合",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDMyOTA0NiUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc4MTM2NDA4MT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NjZjNjlhNWRlN2IwNjM3YzQ3YzBjYzY4OWNmODJiMmU%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZiZjg0MDA1Mjc5YmE4ZWViNzZlYmZlN2E3OTkyYWVmMDk4NDJkNjcwJTJGb3JpZ2luYWwuanBnJTNGMTc2NzY5ODU3Nz9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz02YmVmNmUxODA1YWYwM2Q0ODg1ZTI3YTgzNTMxNzExNQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D4f06129e1b1d3feb3baf8a664528f0c6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwJUUzJTgyJUIwJUUzJTgzJUE5JUUzJTgzJTk1JUUzJTgyJUEzJUUzJTgzJTgzJUUzJTgyJUFGJUUzJTgyJUI5JUUzJTgwJTkxJUUzJTgzJTg4JUUzJTgyJUE1JUUzJTgzJUJDJUUzJTgzJUIzUEJSJUVGJUJDJTlBJUUzJTgyJUEyJUUzJTgzJThCJUUzJTgzJUExJUU4JUExJUE4JUU3JThGJUJFJUUzJTgxJUE4JUU3JTg5JUE5JUU3JTkwJTg2JUUzJTgzJTk5JUUzJTgzJUJDJUUzJTgyJUI5JUUzJTgzJUFDJUUzJTgzJUIzJUUzJTgzJTgwJUUzJTgzJUFBJUUzJTgzJUIzJUUzJTgyJUIwJUUzJTgxJUFFJUU4JTlFJThEJUU1JTkwJTg4JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OGU5Mzg4ZDM5MDBjZDI5MjMyYjU1MWFmNWY0MDcwYWU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0ZWNoc3V3YWtvJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NTEyOGRkN2RiYjgyZmVjOWNmN2FiNDE4MmY1ZGM3MDc&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=77yQ77yX77yW44K544K_44K444Kq5ZCI5ZCM5Lya56S-&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%231E2121&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=534110527d5a8a217fb808aefd9631bf"
         }
       ]
     },
@@ -6088,6 +6058,16 @@
       "siteUrl": "https://note.com/hashtag/Houdini",
       "articles": [
         {
+          "id": "https://note.com/takion0105/n/n2e14d98dca50",
+          "author": null,
+          "description": "個人的に気になったニュースや自主制作などの週報メモです。\n\n\n続きをみる",
+          "link": "https://note.com/takion0105/n/n2e14d98dca50",
+          "publishedOn": "2026-12-30T11:31:47.000Z",
+          "wordCount": 7134,
+          "title": "Weekly Report 2026/12/30 (wed)",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/357480719/rectangle_large_type_2_ad51fb365dac2b955176b127ae6c660d.png?width=800"
+        },
+        {
           "id": "https://note.com/ohayo_modeler/n/n9199237c52e6",
           "author": null,
           "description": "今年は怒涛のAIラッシュでしたね。\n分野を問わず、AIの話題が尽きない一年でした。\n私の中でも、今後の人生観や生き方を考えさせられる一年でした。\n続きをみる",
@@ -6271,6 +6251,16 @@
       "siteUrl": "https://note.com/hashtag/substancepainter",
       "articles": [
         {
+          "id": "https://note.com/amanoja_nekko/n/ne3d277e26f57",
+          "author": null,
+          "description": "懐かしの作品を今の自分が見てどう思うか。\n昔の作品を振り返り、今の自分ならどうするかを考える。\nそうすることで、過去と今の自分の判断力の差を成長という形で認識できると思うんです。\n続きをみる",
+          "link": "https://note.com/amanoja_nekko/n/ne3d277e26f57",
+          "publishedOn": "2026-12-30T14:04:31.000Z",
+          "wordCount": 825,
+          "title": "3DCG｜過去作品を見直す①（Typewriter編）",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/358667177/rectangle_large_type_2_efd0aa05ba2a3db3bbb9c0a5522d3335.png?width=800"
+        },
+        {
           "id": "https://note.com/koro56maru3/n/nd26f39fc804b",
           "author": null,
           "description": "macでサブスタンスペインター使う時の\n「画面とオーディオの収録を許可」のアラートずっと出るのやっと直りました\n続きをみる",
@@ -6303,6 +6293,96 @@
       "feedUrl": "https://cginterest.com/feed/",
       "siteUrl": "https://cginterest.com",
       "articles": [
+        {
+          "id": "https://cginterest.com/?p=75107",
+          "author": ".me",
+          "description": "2026年12月24日（現地時間）- イリノイ大学アーバナ・シャンペーン校の研究者は、レンダリング画像のノイズを除去するAI「DEYES」の論文を公開しました。 DEYES とは CyclesやRenderManなどのパ […]",
+          "link": "https://cginterest.com/2026/12/30/deyes/",
+          "publishedOn": "2026-12-30T10:27:00.000Z",
+          "wordCount": 570,
+          "title": "レンダリングのノイズ除去AI「DEYES」公開！Blender標準のデノイザーとの比較も",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/deyes-renderman-candles.mp4",
+            "length": "567699",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/deyes-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=75119",
+          "author": ".me",
+          "description": "2026年12月26日（現地時間）- 実写映像からカメラの動きを解析するBlender向けアドオン「MotionMaster 3D」のバージョン2.0がリリースされました。 MotionMaster 3D とは Moti […]",
+          "link": "https://cginterest.com/2026/12/30/motionmaster-3d-2-0/",
+          "publishedOn": "2026-12-30T08:04:40.000Z",
+          "wordCount": 494,
+          "title": "ボタン1つでAIマスク＆カメラ解析！Blenderアドオン「MotionMaster 3D 2.0」リリース",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/Motionmaster-3D-Auto-Solve1.mp4",
+            "length": "353079",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/motionmaster-3d-2-0-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=75081",
+          "author": ".me",
+          "description": "2026年12月27日（現地時間）- 中国科学技術大学などの研究チームは、AIエージェントがBlenderで実務レベルの3D制作をこなせるかを67の課題で測るベンチマーク「BlenderWorks」を論文で発表しました。 […]",
+          "link": "https://cginterest.com/2026/12/30/blenderworks/",
+          "publishedOn": "2026-12-30T04:42:14.000Z",
+          "wordCount": 489,
+          "title": "AIはBlenderの実務をこなせる？67課題で比べたベンチマーク「BlenderWorks」",
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/blenderworks-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=75024",
+          "author": ".me",
+          "description": "2026年12月17日（現地時間）- ペンシルベニア大学とMetaの研究チームは、簡単な指示で群衆を演出できる手法「CrowdDirector」の論文を公開しました。 CrowdDirector とは CrowdDire […]",
+          "link": "https://cginterest.com/2026/12/30/crowddirector/",
+          "publishedOn": "2026-12-30T03:02:35.000Z",
+          "wordCount": 402,
+          "title": "Meta、簡単な指示で群衆を演出できる「CrowdDirector」の論文を公開",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/crowddirector-overview.mp4",
+            "length": "0",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/crowddirector-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=75065",
+          "author": ".me",
+          "description": "2026年12月17日（現地時間）- Planetside Softwareは、自然環境の制作・レンダリングソフト「Terragen」の新バージョンとなる「Terragen 4.9」をリリースしました。 Terragen […]",
+          "link": "https://cginterest.com/2026/12/30/terragen-4-9/",
+          "publishedOn": "2026-12-30T02:22:49.000Z",
+          "wordCount": 568,
+          "title": "Terragen 4.9 がリリース！雪や苔の付き方制御、群衆の色分け、SkyはVDBの雲に対応",
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/terragen-4-9-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=74979",
+          "author": ".me",
+          "description": "2026年12月28日（現地時間）- 動画生成AIを開発するSand.aiは、映像と音声を同時に生成する動画生成AI「MAGI-2」のモデルの重みを、Hugging Faceで公開しました。 MAGI-2 とは MAGI […]",
+          "link": "https://cginterest.com/2026/12/30/magi-2/",
+          "publishedOn": "2026-12-30T02:00:58.000Z",
+          "wordCount": 498,
+          "title": "音声つき動画生成AI「MAGI-2」の重みが公開！有志ノードで家庭用GPUでも動作",
+          "enclosure": {
+            "url": "https://cginterest.com/wp-content/uploads/2026/12/Magi-2-Paintings1.mp4",
+            "length": "439131",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/magi-2-eyecatch.webp"
+        },
+        {
+          "id": "https://cginterest.com/?p=74972",
+          "author": ".me",
+          "description": "期間限定で無料となっているEpicのマーケットプレイスFABの無料コンテンツの紹介です。 Epic Games の統合マーケットプレイスFABでは、クリエイターとのパートナーシップによって、2週間ごとに選ばれたコンテンツ […]",
+          "link": "https://cginterest.com/2026/12/30/fab-free-2027-01-12/",
+          "publishedOn": "2026-12-29T22:23:00.000Z",
+          "wordCount": 500,
+          "title": "【期間限定無料】2027年1月12日までの FAB 無料コンテンツをチェック！",
+          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/FABfreecontet20270112.webp"
+        },
         {
           "id": "https://cginterest.com/?p=74947",
           "author": ".me",
@@ -8342,26 +8422,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/metatailor-3-eyecatch-v2.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=70351",
-          "author": ".me",
-          "description": "今月発売、2026年11月以降に発売予定*のあるCG関連書籍を紹介するコーナーです(Amazon調べ)。 CGソフトの入門本、テクニック本、アートブック、リファレンス（参考資料）、その他気になるおすすめ書籍を紹介していき […]",
-          "link": "https://cginterest.com/2026/11/30/2026%e5%b9%b411%e6%9c%88%e7%99%ba%e5%a3%b2%e3%81%aecg%e9%96%a2%e9%80%a3%e6%9b%b8%e7%b1%8d%e3%82%92%e3%83%81%e3%82%a7%e3%83%83%e3%82%af%ef%bc%81/",
-          "publishedOn": "2026-11-30T08:10:51.000Z",
-          "wordCount": 2153,
-          "title": "2026年11月発売のCG関連書籍をチェック！",
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/bookcorner-2026-12.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=70356",
-          "author": ".me",
-          "description": "2026年11月23日（現地時間）- 3D生成AIサービス「Meshy」は、Pro・Premium・Ultraの年間プランが最大50%オフになるブラックフライデーセールを開始しました。 セール概要 今回のセールでは、Pr […]",
-          "link": "https://cginterest.com/2026/11/30/meshy-black-friday-2026/",
-          "publishedOn": "2026-11-30T08:01:05.000Z",
-          "wordCount": 358,
-          "title": "【最大50%オフ】Meshy のブラックフライデーセールが開催中（12月2日まで）",
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/11/meshy-black-friday-2026-eyecatch.webp"
         }
       ]
     },

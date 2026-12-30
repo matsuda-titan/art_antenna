@@ -12,6 +12,26 @@
       "siteUrl": "https://cgbox.jp",
       "articles": [
         {
+          "id": "https://cgbox.jp/?p=66428",
+          "author": "kasahara",
+          "description": "こんばんは！ 今回は、写真1枚からPBRマテリアルを作ってモデルに適用できるBlenderアドオン「Image to PBR」を紹介します。 Image to PBR Image to PBRは、石畳や木の床などを撮った […]",
+          "link": "https://cgbox.jp/2026/12/30/news-addon-image-to-pbr/",
+          "publishedOn": "2026-12-30T03:01:17.000Z",
+          "wordCount": 2007,
+          "title": "【アドオン紹介】Image to PBR – 写真1枚から5種類のマップを生成！Blenderで凹凸や粗さを見ながら調整",
+          "imageUrl": "https://cgbox.jp/wp-content/uploads/2026/12/image_processing20261229-2-efc20g.png"
+        },
+        {
+          "id": "https://cgbox.jp/?p=66427",
+          "author": "kasahara",
+          "description": "こんばんは！ 今回は、部屋の寸法や間取り図をもとに、家具までそろった室内を作れるBlenderアドオン「InteriorLab」を紹介します。 InteriorLab InteriorLabは、部屋の内寸を入力したり、D […]",
+          "link": "https://cgbox.jp/2026/12/30/news-addon-interiorlab/",
+          "publishedOn": "2026-12-30T02:53:05.000Z",
+          "wordCount": 1979,
+          "title": "【アドオン紹介】InteriorLab – 間取り図から部屋を立ち上げ、ドアや窓の位置に合わせて家具を自動配置！",
+          "imageUrl": "https://cgbox.jp/wp-content/uploads/2026/12/image_processing20261226-2-4xci44-1.jpeg"
+        },
+        {
           "id": "https://cgbox.jp/?p=66410",
           "author": "kasahara",
           "description": "こんばんは！ 今回は、雲の中で光が何度も散乱すると、影の色や明るさがどう変わるかを比べられる無料Webデモ「Neural Clouds」を紹介します。 Neural Clouds 「Neural Clouds」は、海に浮 […]",
@@ -640,21 +660,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://cgbox.jp/wp-content/uploads/2026/12/image_processing20261129-2-ch0dyd.png"
-        },
-        {
-          "id": "https://cgbox.jp/?p=66058",
-          "author": "kasahara",
-          "description": "こんばんは！ 今回はアドオンの「Real City Generator」を紹介します。 こちらのリンクがアドオンの商品ページになります。 Real City Generator 「Real City Generator」 […]",
-          "link": "https://cgbox.jp/2026/11/30/news-addon-real-city-generator/",
-          "publishedOn": "2026-11-30T04:09:40.000Z",
-          "wordCount": 2039,
-          "title": "【アドオン紹介】Real City Generator – 実際の地図データからリアルな街並みを自動生成できるアドオン！",
-          "enclosure": {
-            "url": "https://cgbox.jp/wp-content/uploads/2026/11/hannko-3.mp4",
-            "length": "0",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://cgbox.jp/wp-content/uploads/2026/11/image_processing20261127-2-1wmg7y.jpeg"
         }
       ]
     },
@@ -669,6 +674,126 @@
       "feedUrl": "https://3dnchu.com/feed/",
       "siteUrl": "https://3dnchu.com",
       "articles": [
+        {
+          "id": "https://3dnchu.com/?p=1072904",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Hideki Suzuki氏（ @K240 ）が、Houdini SolarisなどのUSD対応アプリケーション内でUnreal Engineをレンダラーとして利用できる「hdUE」を2026年10月27日にオープンソース公開しました！",
+          "link": "https://3dnchu.com/archives/hdue/",
+          "publishedOn": "2026-12-30T03:00:39.000Z",
+          "wordCount": 7783,
+          "title": "hdUE | Houdini Solaris上でUnreal Engine 5のLumen＆パストレーサーを利用できるHydraレンダーデリゲートがオープンソース公開！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/hdue-github-eyecatch.webp",
+            "length": "7274",
+            "type": "image/jpg"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/hdue-github-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1072942",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Maniook氏（ @Micha05561388 ）がモデリング後のエッジの分割数を手軽に変更できるBlender向けアドオン「MeshRoll」をリリースしました！",
+          "link": "https://3dnchu.com/archives/meshroll/",
+          "publishedOn": "2026-12-30T02:51:25.000Z",
+          "wordCount": 7743,
+          "title": "MeshRoll | モデリング済みメッシュのエッジ分割数をマウスホイールで増減できるBlenderアドオン！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/meshroll-news-pickup-review.mp4",
+            "length": "731392",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/meshroll-eyecatch-review.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1072735",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Daniel Eskandar氏、Ilya A. Petrov氏らによる研究「COSMI（COmpositional Synthesis of Multi-Object Interactions）」が公開されています。人と物体との接触を考慮しながら複数の動作をひとつのモーションに合成する技術です。",
+          "link": "https://3dnchu.com/archives/cosmi/",
+          "publishedOn": "2026-12-30T02:50:56.000Z",
+          "wordCount": 7811,
+          "title": "COSMI | 人物と最大5個の物体の動きをテキストから同時に生成するAIモーション生成技術！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/cosmi-news-pickup-review.mp4",
+            "length": "3433863",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/cosmi-eyecatch-review.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1072765",
+          "author": "Ymt3D -3dnchu-",
+          "description": "2026年11月25日、LUCAS氏（ @lucas_VTuber ）がVRMモデルを活用したVTuber配信向けのソフト「Vpoyo」を正式リリース！12月18日には小物をカスタマイズ出来るVpoyo Craftなどを追加した1.1.0が公開されています。",
+          "link": "https://3dnchu.com/archives/vpoyo/",
+          "publishedOn": "2026-12-30T02:46:47.000Z",
+          "wordCount": 7731,
+          "title": "Vpoyo 1.1.0 | VRMモデルをLive2D風に動かして配信！ポーズや小物も自在に調整出来るVTuber向けトラッキングソフト",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/vpoyo-eyecatch-review.webp",
+            "length": "1416632",
+            "type": "image/jpg"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/vpoyo-eyecatch-review.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1072890",
+          "author": "Ymt3D -3dnchu-",
+          "description": "2026年12月、Pablo Igarza氏がVFX向けのGPU粒子シミュレーター「Granularity」を公開！Windows単体アプリとBlenderアドオンが用意されており、最新の0.3.5ではAMD製GPUにも対応しました。",
+          "link": "https://3dnchu.com/archives/granularity/",
+          "publishedOn": "2026-12-30T02:46:09.000Z",
+          "wordCount": 7702,
+          "title": "Granularity 0.3.5 | 砂・布・柔らかい物体・破壊表現をGPUでリアルタイムにシミュレーション！Blender連携にも対応する無料＆オープンソースツール",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/granularity-eyecatch.webp",
+            "length": "619632",
+            "type": "image/jpg"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/granularity-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1072936",
+          "author": "Ymt3D -3dnchu-",
+          "description": "2026年12月20日、茨城県の公立中学校で技術科を教える川俣純氏が、授業での活用を想定した無料3D CAD「JKCAD」をGitHubで公開しました！HTMLファイル1つで動作し、インストールやログインなしで利用できます。",
+          "link": "https://3dnchu.com/archives/jkcad/",
+          "publishedOn": "2026-12-30T02:45:13.000Z",
+          "wordCount": 7811,
+          "title": "JKCAD V5.40 | 中学校の授業向けに開発！HTMLファイル1つでオフライン動作する無料の3D CADツール",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/jkcad-news-pickup.mp4",
+            "length": "1519050",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/jkcad-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1072939",
+          "author": "Ymt3D -3dnchu-",
+          "description": "2026年12月26日、Blender ProceduralによるBlender向けテクスチャペイントアドオン「Alchemy Painter」がリリースされました。スマートマテリアルやレイヤー、物理ブラシを搭載し、12月28日にはバージョン1.1.2が公開されています！",
+          "link": "https://3dnchu.com/archives/alchemy-painter/",
+          "publishedOn": "2026-12-30T02:43:51.000Z",
+          "wordCount": 7777,
+          "title": "Alchemy Painter 1.1.2 | スマートマテリアルや物理ブラシを搭載したBlender向けレイヤーベースのテクスチャペイントアドオン！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/alchemy-painter-eyecatch-review.webp",
+            "length": "1325004",
+            "type": "image/jpg"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/alchemy-painter-eyecatch-review.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1072943",
+          "author": "Ymt3D -3dnchu-",
+          "description": "2026年12月29日、Yu-muimi氏（ @Yu_muimi ）が、GPUを用いた物理シミュレーションと進化計算でブラの設計を探索する取り組み「evolved-bra」を公開しました！",
+          "link": "https://3dnchu.com/archives/evolved-bra/",
+          "publishedOn": "2026-12-30T02:40:32.000Z",
+          "wordCount": 7743,
+          "title": "evolved-bra | 有限要素法と進化計算で揺れを抑えながら締め付けを軽減するブラ設計を自動探索！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/evolved-bra-news-pickup-review.mp4",
+            "length": "895772",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/evolved-bra-eyecatch-review.webp"
+        },
         {
           "id": "https://3dnchu.com/?p=1072922",
           "author": "Ymt3D -3dnchu-",
@@ -2465,36 +2590,6 @@
           "wordCount": 775,
           "title": "Motion And Design、チュートリアル動画「Morph Any Object in Cinema 4D」公開　シミュレーションとモーフィングを組み合わせた形状変化 - ニュース",
           "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/12/Cinema4D_morph-01-thumb-1920x1080-91605.jpg"
-        },
-        {
-          "id": "https://cgworld.jp/flashnews/03-26011-maya2027.3.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/flashnews/03-26011-maya2027.3.html",
-          "publishedOn": "2026-11-30T08:00:00.000Z",
-          "wordCount": 767,
-          "title": "Maya 2027.3リリース―外部AIと連携するMCPサーバーを導入、ダイナミック ジオメトリ アトリビュートのテクスチャワークフローも強化 - ニュース",
-          "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/11/maya_2027_03_cover-thumb-1920x1080-91391.jpg"
-        },
-        {
-          "id": "https://cgworld.jp/special-feature/2026.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/special-feature/2026.html",
-          "publishedOn": "2026-11-30T06:45:00.000Z",
-          "wordCount": 755,
-          "title": "モリサワ新書体2026、フォントガレージ的「推しフォント」はどれ？映像・ゲームでの実用性を聞く - スペシャルコンテンツ",
-          "imageUrl": "https://cgworld.jp/special-feature/assets_c/2026/11/a5e8ef317a10279d382b9e1923ab3cc789ad0e9a-thumb-1456x838-91117.jpg"
-        },
-        {
-          "id": "https://cgworld.jp/flashnews/02-2611-toyota5.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/flashnews/02-2611-toyota5.html",
-          "publishedOn": "2026-11-30T05:19:53.000Z",
-          "wordCount": 808,
-          "title": "トヨタ、映像クリエイターとの共創プロジェクト第5弾「TOYOTA DESIGN WAY篇」を始動！ 3車種の映像素材356点とオリジナル楽曲12曲を無償提供 - ニュース",
-          "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/11/2611-toyotamain-thumb-600x340-91537.jpg"
         }
       ]
     },
@@ -2568,6 +2663,16 @@
       "feedUrl": "https://modelinghappy.com/feed",
       "siteUrl": "https://modelinghappy.com",
       "articles": [
+        {
+          "id": "https://modelinghappy.com/?p=73622",
+          "author": "modelinghappy",
+          "description": "Mocaply Blender Proceduralさんが、人物を撮影した１本の動画から体全体の動きに加えて、指の動きや顔の表情まで手持ちのキャラクターに付ける事が出来るBlender用アドオン、Mocaplyをリリース\nThe post Mocaply – 人物を撮影した１本の動画から全身に加えて指の動きや表情までキャラクターに付けられるBlender用アドオン！3ドルのセール価格 first appeared on 3DCG最新情報サイト MODELING HAPPY.",
+          "link": "https://modelinghappy.com/archives/73622",
+          "publishedOn": "2026-12-30T03:41:45.000Z",
+          "wordCount": 4558,
+          "title": "Mocaply – 人物を撮影した１本の動画から全身に加えて指の動きや表情までキャラクターに付けられるBlender用アドオン！3ドルのセール価格",
+          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/12/2026_12_30_Mocaply_01.jpeg"
+        },
         {
           "id": "https://modelinghappy.com/?p=73614",
           "author": "modelinghappy",
@@ -3407,26 +3512,6 @@
           "wordCount": 3064,
           "title": "FashionCraft ー 型紙を描いて縫い合わせ、3Dモデルの洋服を作成出来る無料ソフトが公開",
           "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/12/2026_12_01_FashionCraft_00.jpeg"
-        },
-        {
-          "id": "https://modelinghappy.com/?p=72088",
-          "author": "modelinghappy",
-          "description": "PatchFlow PatchFlowは、モデルの表面に線を描き、四角ポリゴンの配置をプレビューしながらリトポロジーできるBlender用アドオンです。作りたい範囲の境界を描いて、ポリゴンの流れを指定すると、その形に合う\nThe post PatchFlow – 線を描いて四角形ポリゴンの流れを調整できるBlender用リトポロジーアドオン first appeared on 3DCG最新情報サイト MODELING HAPPY.",
-          "link": "https://modelinghappy.com/archives/72088",
-          "publishedOn": "2026-11-30T13:08:44.000Z",
-          "wordCount": 3046,
-          "title": "PatchFlow – 線を描いて四角形ポリゴンの流れを調整できるBlender用リトポロジーアドオン",
-          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/11/2026_11_30_PatchFlow_00.jpeg"
-        },
-        {
-          "id": "https://modelinghappy.com/?p=72082",
-          "author": "modelinghappy",
-          "description": "ShelfHistory ShelfHistoryは、PointLights for entertainment｜島添 聡（PMドクター）さんが作成した、Mayaで押したシェルフボタンを履歴として一か所に並べ、クリックし\nThe post ShelfHistory – 押したシェルフボタンを履歴に並べて再実行できるMaya用ツール first appeared on 3DCG最新情報サイト MODELING HAPPY.",
-          "link": "https://modelinghappy.com/archives/72082",
-          "publishedOn": "2026-11-30T05:00:45.000Z",
-          "wordCount": 3092,
-          "title": "ShelfHistory – 押したシェルフボタンを履歴に並べて再実行できるMaya用ツール",
-          "imageUrl": "https://modelinghappy.com/wp-content/uploads/2026/11/2026_11_30_ShelfHistory_00.jpeg"
         }
       ]
     },
@@ -3435,6 +3520,21 @@
       "feedUrl": "https://zenn.dev/topics/shader/feed",
       "siteUrl": "https://zenn.dev/topics/shader",
       "articles": [
+        {
+          "id": "https://zenn.dev/zero_0r0/articles/9b5dab64823332",
+          "author": "ゼロ",
+          "description": "シェーダーに慣れるために、練習問題や解説の教材をAI（Claude）に作ってもらって勉強しています。せっかくなので、それをサイトの形にして「シェーダー道場」という名前で公開しました。ブラウザでGLSLを書いて、Unityでシェーダーを書く前に書き方に慣れるためのサイトです。 トップ画面。案内役の影山ヒカリと一緒に進めます 私自身もまだ勉強の途中で、全部の問題は解けておらず、まだ非公開になっている問題もあります。問題と解説も、サイトのコードも、ほぼすべてAIに作ってもらったものなので、間違いがあるかもしれません。Webの知識もあまりありません。この記事は、得意でない人間がAIとどう進めたか...",
+          "link": "https://zenn.dev/zero_0r0/articles/9b5dab64823332",
+          "publishedOn": "2026-12-30T00:33:02.000Z",
+          "wordCount": 883,
+          "title": "【AI×個人開発】シェーダーに慣れるための教材をAIに作ってもらい、サイトにして公開した話",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--YN8B90mi--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590AI%25C3%2597%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2580%2591%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2581%25AB%25E6%2585%25A3%25E3%2582%258C%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E6%2595%2599%25E6%259D%2590%25E3%2582%2592AI%25E3%2581%25AB%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%2582%25E3%2582%2589%25E3%2581%2584%25E3%2580%2581%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25A6%25E5%2585%25AC%25E9%2596%258B%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BC%25E3%2583%25AD%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE2MGRkYmVhOTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--YN8B90mi--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590AI%25C3%2597%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2580%2591%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2581%25AB%25E6%2585%25A3%25E3%2582%258C%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E6%2595%2599%25E6%259D%2590%25E3%2582%2592AI%25E3%2581%25AB%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%2582%25E3%2582%2589%25E3%2581%2584%25E3%2580%2581%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25A6%25E5%2585%25AC%25E9%2596%258B%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BC%25E3%2583%25AD%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE2MGRkYmVhOTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
         {
           "id": "https://zenn.dev/gmcky139/articles/cd531e9b53c755",
           "author": "gmcky139",
@@ -3897,6 +3997,36 @@
       "feedUrl": "https://zenn.dev/topics/3dcg/feed",
       "siteUrl": "https://zenn.dev/topics/3dcg",
       "articles": [
+        {
+          "id": "https://zenn.dev/sekaitools/articles/e71de36aefb979",
+          "author": "セカイツールズ",
+          "description": "同じ1枚の画像を2×2に並べたところ。左から「そのまま」「ずらして混ぜる」「ミラー」。数値は下で説明する段差の指標 画像生成AIや写真から作った素材を服・床・壁に貼ると、Tiling を上げたとたんに四角い切れ目が出ます。Photoshop の「スクロール（オフセット）」＋スタンプで直すのが定番ですが、毎回手でやるのは面倒です。 そこで Canvas と Float32Array だけで、次の3つをブラウザ内で処理するコードを書きました（外部ライブラリなし）。 大きな明るさのむら（片側だけ暗い、など）を消す 端どうしがつながるようにする（2方式） 明るさから高さ・ノーマルマップを作る 上...",
+          "link": "https://zenn.dev/sekaitools/articles/e71de36aefb979",
+          "publishedOn": "2026-12-29T20:31:00.000Z",
+          "wordCount": 1560,
+          "title": "シームレステクスチャの作り方をブラウザだけで：ずらして混ぜる・ミラーを段差の数値で比べた",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s---zd92ok2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%25A0%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2586%25E3%2582%25AF%25E3%2582%25B9%25E3%2583%2581%25E3%2583%25A3%25E3%2581%25AE%25E4%25BD%259C%25E3%2582%258A%25E6%2596%25B9%25E3%2582%2592%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25EF%25BC%259A%25E3%2581%259A%25E3%2582%2589%25E3%2581%2597%25E3%2581%25A6%25E6%25B7%25B7%25E3%2581%259C%25E3%2582%258B%25E3%2583%25BB%25E3%2583%259F%25E3%2583%25A9%25E3%2583%25BC%25E3%2582%2592%25E6%25AE%25B5%25E5%25B7%25AE%25E3%2581%25AE%25E6%2595%25B0%25E5%2580%25A4%25E3%2581%25A7%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BB%25E3%2582%25AB%25E3%2582%25A4%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%25BA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTFd1a2hfUWpXd0NiXzIybThPbmJyTnltNmdNQUg4S1QtNXFfVmFtLV82YUZQQVlnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s---zd92ok2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%25A0%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2586%25E3%2582%25AF%25E3%2582%25B9%25E3%2583%2581%25E3%2583%25A3%25E3%2581%25AE%25E4%25BD%259C%25E3%2582%258A%25E6%2596%25B9%25E3%2582%2592%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25EF%25BC%259A%25E3%2581%259A%25E3%2582%2589%25E3%2581%2597%25E3%2581%25A6%25E6%25B7%25B7%25E3%2581%259C%25E3%2582%258B%25E3%2583%25BB%25E3%2583%259F%25E3%2583%25A9%25E3%2583%25BC%25E3%2582%2592%25E6%25AE%25B5%25E5%25B7%25AE%25E3%2581%25AE%25E6%2595%25B0%25E5%2580%25A4%25E3%2581%25A7%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BB%25E3%2582%25AB%25E3%2582%25A4%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%25BA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTFd1a2hfUWpXd0NiXzIybThPbmJyTnltNmdNQUg4S1QtNXFfVmFtLV82YUZQQVlnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
+          "id": "https://zenn.dev/rainy_fuwa/articles/ea0b9689c9fd3a",
+          "author": "れにー",
+          "description": "甘夏たづさCUUNE素体 邪神の眷属ズ プロキシーカミーリヤ 上述のものをくっつけて.vsfavatarとして出力する アバター本体 Blender Unity 推奨バージョンはCurrent Unity Version UniVRM VNyan本体＆SDK Nalulululuna VRMSpringBoneTool & VRMSkirtTool AポーズをTポーズに変更するアドオン VRoidに触れてVRMを書き出して遊ぶ VRChatに登録してアバターをアップロード＆改変 Blenderでの1キー、3キー、5キー、7キー、Hキー、Alt + Hキー、Ctrl + Zキー、Tabキー...",
+          "link": "https://zenn.dev/rainy_fuwa/articles/ea0b9689c9fd3a",
+          "publishedOn": "2026-12-29T10:30:19.000Z",
+          "wordCount": 858,
+          "title": "個人的なアバター改変の一連の流れ",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--63DSc3jh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E7%259A%2584%25E3%2581%25AA%25E3%2582%25A2%25E3%2583%2590%25E3%2582%25BF%25E3%2583%25BC%25E6%2594%25B9%25E5%25A4%2589%25E3%2581%25AE%25E4%25B8%2580%25E9%2580%25A3%25E3%2581%25AE%25E6%25B5%2581%25E3%2582%258C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%258C%25E3%2581%25AB%25E3%2583%25BC%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzdhMmJlMTA5NDEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--63DSc3jh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E7%259A%2584%25E3%2581%25AA%25E3%2582%25A2%25E3%2583%2590%25E3%2582%25BF%25E3%2583%25BC%25E6%2594%25B9%25E5%25A4%2589%25E3%2581%25AE%25E4%25B8%2580%25E9%2580%25A3%25E3%2581%25AE%25E6%25B5%2581%25E3%2582%258C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%258C%25E3%2581%25AB%25E3%2583%25BC%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzdhMmJlMTA5NDEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
         {
           "id": "https://zenn.dev/lime_ivy/articles/codex-blender-aaa",
           "author": "らいむ",
@@ -5060,6 +5190,16 @@
       "siteUrl": "https://qiita.com",
       "articles": [
         {
+          "id": "https://qiita.com/kei013144/items/aa5a45ee7d36f20dd25a",
+          "author": null,
+          "description": "前回の「Unityで「蹴ると砕けるガラス」を表現してみた」の続きです。\n\nキャラクターが鉄の柱を蹴ると、当たった場所から2,000粒の火花が飛び散るエフェクトをUnityで作りました。火花は重力で落ち、床で跳ねて、赤く暗くなりながら消えます。\n前回は、蹴ると砕けるガラスを作...",
+          "link": "https://qiita.com/kei013144/items/aa5a45ee7d36f20dd25a",
+          "publishedOn": "2026-12-29T22:44:07.000Z",
+          "wordCount": 2279,
+          "title": "Unityで「蹴ると飛び散る火花」を表現してみた",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyNzg3MjY4JTJGNDk0YzFiMTU1MTM4NGM5NDkzZmQ4NDZmMzM2M2JkMzc3YzNhYzY5NiUyRmxhcmdlLnBuZyUzRjE3OTg1NDE3NjI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTA3NzczYjUzOGU4NDBmNDExZjc2YTcyMzM2N2YyZTA4%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D06f038a97b5a4099c9e74835141f8629?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VW5pdHklRTMlODElQTclRTMlODAlOEMlRTglQjklQjQlRTMlODIlOEIlRTMlODElQTglRTklQTMlOUIlRTMlODElQjMlRTYlOTUlQTMlRTMlODIlOEIlRTclODElQUIlRTglOEElQjElRTMlODAlOEQlRTMlODIlOTIlRTglQTElQTglRTclOEYlQkUlRTMlODElOTclRTMlODElQTYlRTMlODElQkYlRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz01MTU0NDJjYjUwMjY1NDA5MWJmNTJkYTQzZGRlZDdlYw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrZWkwMTMxNDQmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1jNzM2MDgwNTllMmQ0MTFmMTY1ODM5ODljMDE4MDA0NQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=accdb86d08ac22c4f11ea677ae022b93"
+        },
+        {
           "id": "https://qiita.com/kei013144/items/5b61d6447bc9a03c6618",
           "author": null,
           "description": "キャラクターの回し蹴りで、ガラスと鏡が合計1,030枚の破片に砕けるエフェクトをUnityで作りました。破片にも、周りの景色がリアルタイムに映り込みます。\n蹴った瞬間に飛び散る火花は、破片とは別の仕組みで動かしています。今回はガラスに絞り、火花は次回の記事で説明します。\n...",
@@ -5258,26 +5398,6 @@
           "wordCount": 1930,
           "title": "シェーダーバリアント入門 第 1 回｜仕組みと、本数の数え方（Unity 6.3 LTS）",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM4NDk3JTJGODdkZTM1MzAyMzNkYTg5NTZlNTk4ZDQzODE0YzI1NTg1YzYxNWRmZSUyRnhfbGFyZ2UucG5nJTNGMTc5NTY2MDEwND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MjkzZTU4YjNmZjNjYTE3ZmVhOTIxYjJmNTFkYmI4OTk%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZhMDk0MmJiMjdmMjQ2ODhhOGVlZjdmMmM0NjBhOTE3OGY4NDYzNDYxJTJGb3JpZ2luYWwuanBnJTNGMTc4ODc2NjU4OD9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz01YjE0MDZmZjU2ZTZkOGRkNmE1MDk0MzhmY2VhNTM4Yw%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D79470e5b71193dc4d80ed58c8275e14d?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUI3JUUzJTgyJUE3JUUzJTgzJUJDJUUzJTgzJTgwJUUzJTgzJUJDJUUzJTgzJTkwJUUzJTgzJUFBJUUzJTgyJUEyJUUzJTgzJUIzJUUzJTgzJTg4JUU1JTg1JUE1JUU5JTk2JTgwJTIwJUU3JUFDJUFDJTIwMSUyMCVFNSU5QiU5RSVFRiVCRCU5QyVFNCVCQiU5NSVFNyVCNSU4NCVFMyU4MSVCRiVFMyU4MSVBOCVFMyU4MCU4MSVFNiU5QyVBQyVFNiU5NSVCMCVFMyU4MSVBRSVFNiU5NSVCMCVFMyU4MSU4OCVFNiU5NiVCOSVFRiVCQyU4OFVuaXR5JTIwNi4zJTIwTFRTJUVGJUJDJTg5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OTNkNjU2NTYwZmM1YjhlODI4MDA3N2NiMjYyMTBlYzk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBlbnNhcGlhX3RtJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZGEzYWYxMTUxMTg4ZjI0ZjhhYTA3Njc5ZjE3ZjM3ZGY&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=RU5TQVBJQSBFbmdpbmVlcmluZ-agquW8j-S8muekvg&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%233A3C3C&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=314b0b099e21b6c85d0b13bed7f5d4bb"
-        },
-        {
-          "id": "https://qiita.com/YYYGame/items/8b8c82844ce4ee21d661",
-          "author": null,
-          "description": "キーワード10個でバリアント1024個 — URPシェーダーの切替をfloat分岐に変えた話\n対応環境：Unity 6000.3.13f1、URP 17.3.0\n重ね着せ式のオーバーレイシェーダーを作っていたとき、切替がどんどん増えた。発光ラインの形がオフ込みで4種類、状...",
-          "link": "https://qiita.com/YYYGame/items/8b8c82844ce4ee21d661",
-          "publishedOn": "2026-11-30T14:05:49.000Z",
-          "wordCount": 1812,
-          "title": "キーワード10個でバリアント1024個 — URPシェーダーの切替をfloat分岐に変えた話",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSm9VZWZ3MDliRXZ4RmNMZnJHUnVxOGxWUXg3OWQxa0s4clU2VlAzZ09GUWxYOGdKdyUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1lOWNjNGIxZmM4MWVhMmZiY2EyMjUyZjBkOTFhNDNhMg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8742580d33e47730d96f7793430d225c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUFEJUUzJTgzJUJDJUUzJTgzJUFGJUUzJTgzJUJDJUUzJTgzJTg5MTAlRTUlODAlOEIlRTMlODElQTclRTMlODMlOTAlRTMlODMlQUElRTMlODIlQTIlRTMlODMlQjMlRTMlODMlODgxMDI0JUU1JTgwJThCJTIwJUUyJTgwJTk0JTIwVVJQJUUzJTgyJUI3JUUzJTgyJUE3JUUzJTgzJUJDJUUzJTgzJTgwJUUzJTgzJUJDJUUzJTgxJUFFJUU1JTg4JTg3JUU2JTlCJUJGJUUzJTgyJTkyZmxvYXQlRTUlODglODYlRTUlQjIlOTAlRTMlODElQUIlRTUlQTQlODklRTMlODElODglRTMlODElOUYlRTglQTklQjEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1kNGMxZjNjZmU2NTg2YTUxMTI3MDdhNjY4NDVhY2FiZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBZWVlHYW1lJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MDNjZWU0ZGE2ZmIyYmI2NmVmODFjOTJhNmMxYTFjZWQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a10b420adc706da3bcceba67a3d8191b"
-        },
-        {
-          "id": "https://qiita.com/yuri_tsukimi/items/d87aa9596d05f0668592",
-          "author": null,
-          "description": "本文\nジオメトリシェーダでは，入力のプリミティブ1つあたりに出力する頂点数を maxvertexcount() で指定します．\n頂点数の上限は，頂点数 x 出力構造体の要素数 <= 1024 となるように設定します．\n例えば，GPU Instancing 対応で VR 対...",
-          "link": "https://qiita.com/yuri_tsukimi/items/d87aa9596d05f0668592",
-          "publishedOn": "2026-11-30T11:37:06.000Z",
-          "wordCount": 1536,
-          "title": "【Unity】ジオメトリシェーダの MaxVertexCount の決め方",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzODI1NzczJTJGZTUzOGI2MGJkYTY3M2ZhOWQwMTdhMzg5NThlNDhiM2ZhOGYwMzg5MyUyRnhfbGFyZ2UucG5nJTNGMTcxOTQ5Njg2OT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NWVlZTJmYTQ3NTJiMzIzYzZlZmVlYjU4YjAxM2JkMGY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3df90dbd88583f43550ea58fa52f9c0f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwVW5pdHklRTMlODAlOTElRTMlODIlQjglRTMlODIlQUElRTMlODMlQTElRTMlODMlODglRTMlODMlQUElRTMlODIlQjclRTMlODIlQTclRTMlODMlQkMlRTMlODMlODAlRTMlODElQUUlMjBNYXhWZXJ0ZXhDb3VudCUyMCVFMyU4MSVBRSVFNiVCMSVCQSVFMyU4MiU4MSVFNiU5NiVCOSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTMzMmY0Y2M1OGNkOWEwMmI1MjU4ZTdkOWEzMGU2NTFi&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5dXJpX3RzdWtpbWkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05YzI3NzViZmUxZjg2OTI3MTc0ODM0YTY1YWQ3MWY0MQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=57fa25426a01830b3b45bc09d9011436"
         }
       ]
     },
@@ -5381,6 +5501,16 @@
       "siteUrl": "https://qiita.com",
       "articles": [
         {
+          "id": "https://qiita.com/kei013144/items/aa5a45ee7d36f20dd25a",
+          "author": null,
+          "description": "前回の「Unityで「蹴ると砕けるガラス」を表現してみた」の続きです。\n\nキャラクターが鉄の柱を蹴ると、当たった場所から2,000粒の火花が飛び散るエフェクトをUnityで作りました。火花は重力で落ち、床で跳ねて、赤く暗くなりながら消えます。\n前回は、蹴ると砕けるガラスを作...",
+          "link": "https://qiita.com/kei013144/items/aa5a45ee7d36f20dd25a",
+          "publishedOn": "2026-12-29T22:44:07.000Z",
+          "wordCount": 2279,
+          "title": "Unityで「蹴ると飛び散る火花」を表現してみた",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyNzg3MjY4JTJGNDk0YzFiMTU1MTM4NGM5NDkzZmQ4NDZmMzM2M2JkMzc3YzNhYzY5NiUyRmxhcmdlLnBuZyUzRjE3OTg1NDE3NjI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTA3NzczYjUzOGU4NDBmNDExZjc2YTcyMzM2N2YyZTA4%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D06f038a97b5a4099c9e74835141f8629?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VW5pdHklRTMlODElQTclRTMlODAlOEMlRTglQjklQjQlRTMlODIlOEIlRTMlODElQTglRTklQTMlOUIlRTMlODElQjMlRTYlOTUlQTMlRTMlODIlOEIlRTclODElQUIlRTglOEElQjElRTMlODAlOEQlRTMlODIlOTIlRTglQTElQTglRTclOEYlQkUlRTMlODElOTclRTMlODElQTYlRTMlODElQkYlRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz01MTU0NDJjYjUwMjY1NDA5MWJmNTJkYTQzZGRlZDdlYw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrZWkwMTMxNDQmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1jNzM2MDgwNTllMmQ0MTFmMTY1ODM5ODljMDE4MDA0NQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=accdb86d08ac22c4f11ea677ae022b93"
+        },
+        {
           "id": "https://qiita.com/kei013144/items/5b61d6447bc9a03c6618",
           "author": null,
           "description": "キャラクターの回し蹴りで、ガラスと鏡が合計1,030枚の破片に砕けるエフェクトをUnityで作りました。破片にも、周りの景色がリアルタイムに映り込みます。\n蹴った瞬間に飛び散る火花は、破片とは別の仕組みで動かしています。今回はガラスに絞り、火花は次回の記事で説明します。\n...",
@@ -5459,16 +5589,6 @@
           "wordCount": 1930,
           "title": "シェーダーバリアント入門 第 1 回｜仕組みと、本数の数え方（Unity 6.3 LTS）",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM4NDk3JTJGODdkZTM1MzAyMzNkYTg5NTZlNTk4ZDQzODE0YzI1NTg1YzYxNWRmZSUyRnhfbGFyZ2UucG5nJTNGMTc5NTY2MDEwND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MjkzZTU4YjNmZjNjYTE3ZmVhOTIxYjJmNTFkYmI4OTk%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZhMDk0MmJiMjdmMjQ2ODhhOGVlZjdmMmM0NjBhOTE3OGY4NDYzNDYxJTJGb3JpZ2luYWwuanBnJTNGMTc4ODc2NjU4OD9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz01YjE0MDZmZjU2ZTZkOGRkNmE1MDk0MzhmY2VhNTM4Yw%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D79470e5b71193dc4d80ed58c8275e14d?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUI3JUUzJTgyJUE3JUUzJTgzJUJDJUUzJTgzJTgwJUUzJTgzJUJDJUUzJTgzJTkwJUUzJTgzJUFBJUUzJTgyJUEyJUUzJTgzJUIzJUUzJTgzJTg4JUU1JTg1JUE1JUU5JTk2JTgwJTIwJUU3JUFDJUFDJTIwMSUyMCVFNSU5QiU5RSVFRiVCRCU5QyVFNCVCQiU5NSVFNyVCNSU4NCVFMyU4MSVCRiVFMyU4MSVBOCVFMyU4MCU4MSVFNiU5QyVBQyVFNiU5NSVCMCVFMyU4MSVBRSVFNiU5NSVCMCVFMyU4MSU4OCVFNiU5NiVCOSVFRiVCQyU4OFVuaXR5JTIwNi4zJTIwTFRTJUVGJUJDJTg5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OTNkNjU2NTYwZmM1YjhlODI4MDA3N2NiMjYyMTBlYzk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBlbnNhcGlhX3RtJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZGEzYWYxMTUxMTg4ZjI0ZjhhYTA3Njc5ZjE3ZjM3ZGY&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=RU5TQVBJQSBFbmdpbmVlcmluZ-agquW8j-S8muekvg&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%233A3C3C&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=314b0b099e21b6c85d0b13bed7f5d4bb"
-        },
-        {
-          "id": "https://qiita.com/YYYGame/items/8b8c82844ce4ee21d661",
-          "author": null,
-          "description": "キーワード10個でバリアント1024個 — URPシェーダーの切替をfloat分岐に変えた話\n対応環境：Unity 6000.3.13f1、URP 17.3.0\n重ね着せ式のオーバーレイシェーダーを作っていたとき、切替がどんどん増えた。発光ラインの形がオフ込みで4種類、状...",
-          "link": "https://qiita.com/YYYGame/items/8b8c82844ce4ee21d661",
-          "publishedOn": "2026-11-30T14:05:49.000Z",
-          "wordCount": 1812,
-          "title": "キーワード10個でバリアント1024個 — URPシェーダーの切替をfloat分岐に変えた話",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSm9VZWZ3MDliRXZ4RmNMZnJHUnVxOGxWUXg3OWQxa0s4clU2VlAzZ09GUWxYOGdKdyUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1lOWNjNGIxZmM4MWVhMmZiY2EyMjUyZjBkOTFhNDNhMg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8742580d33e47730d96f7793430d225c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUFEJUUzJTgzJUJDJUUzJTgzJUFGJUUzJTgzJUJDJUUzJTgzJTg5MTAlRTUlODAlOEIlRTMlODElQTclRTMlODMlOTAlRTMlODMlQUElRTMlODIlQTIlRTMlODMlQjMlRTMlODMlODgxMDI0JUU1JTgwJThCJTIwJUUyJTgwJTk0JTIwVVJQJUUzJTgyJUI3JUUzJTgyJUE3JUUzJTgzJUJDJUUzJTgzJTgwJUUzJTgzJUJDJUUzJTgxJUFFJUU1JTg4JTg3JUU2JTlCJUJGJUUzJTgyJTkyZmxvYXQlRTUlODglODYlRTUlQjIlOTAlRTMlODElQUIlRTUlQTQlODklRTMlODElODglRTMlODElOUYlRTglQTklQjEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1kNGMxZjNjZmU2NTg2YTUxMTI3MDdhNjY4NDVhY2FiZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBZWVlHYW1lJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MDNjZWU0ZGE2ZmIyYmI2NmVmODFjOTJhNmMxYTFjZWQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a10b420adc706da3bcceba67a3d8191b"
         }
       ]
     },
@@ -5772,6 +5892,21 @@
       "siteUrl": "https://zenn.dev/topics/glsl",
       "articles": [
         {
+          "id": "https://zenn.dev/zero_0r0/articles/9b5dab64823332",
+          "author": "ゼロ",
+          "description": "シェーダーに慣れるために、練習問題や解説の教材をAI（Claude）に作ってもらって勉強しています。せっかくなので、それをサイトの形にして「シェーダー道場」という名前で公開しました。ブラウザでGLSLを書いて、Unityでシェーダーを書く前に書き方に慣れるためのサイトです。 トップ画面。案内役の影山ヒカリと一緒に進めます 私自身もまだ勉強の途中で、全部の問題は解けておらず、まだ非公開になっている問題もあります。問題と解説も、サイトのコードも、ほぼすべてAIに作ってもらったものなので、間違いがあるかもしれません。Webの知識もあまりありません。この記事は、得意でない人間がAIとどう進めたか...",
+          "link": "https://zenn.dev/zero_0r0/articles/9b5dab64823332",
+          "publishedOn": "2026-12-30T00:33:02.000Z",
+          "wordCount": 883,
+          "title": "【AI×個人開発】シェーダーに慣れるための教材をAIに作ってもらい、サイトにして公開した話",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--YN8B90mi--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590AI%25C3%2597%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2580%2591%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2581%25AB%25E6%2585%25A3%25E3%2582%258C%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E6%2595%2599%25E6%259D%2590%25E3%2582%2592AI%25E3%2581%25AB%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%2582%25E3%2582%2589%25E3%2581%2584%25E3%2580%2581%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25A6%25E5%2585%25AC%25E9%2596%258B%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BC%25E3%2583%25AD%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE2MGRkYmVhOTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--YN8B90mi--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590AI%25C3%2597%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2580%2591%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%25E3%2581%25AB%25E6%2585%25A3%25E3%2582%258C%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E6%2595%2599%25E6%259D%2590%25E3%2582%2592AI%25E3%2581%25AB%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%2582%25E3%2582%2589%25E3%2581%2584%25E3%2580%2581%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25A6%25E5%2585%25AC%25E9%2596%258B%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BC%25E3%2583%25AD%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE2MGRkYmVhOTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
           "id": "https://zenn.dev/gmcky139/articles/cd531e9b53c755",
           "author": "gmcky139",
           "description": "この記事は名工大 Advent Calendar 2026の21日目の記事です。 だいたい１年おきぐらいのペースで誰かしらが擦っているレイマーチング解説記事ですがね。いいじゃないですか、擦りまくっていきましょう。記事の数だけ入口があるんですよ。 ３次元のデータ構造を画面に描くと言っても、その手法は様々です。一般的にレンダリングと呼ばれる工程であり、レイトレーシングなどがゲーマーの間で知られている手法なのではないでしょうか。レイマーチングも広義にはレイトレーシングの一種です。その名の通り、レイ（光線）をマーチング（行進）させることで、物体との交差を判定します。 うだうだした原理説明の前に、...",
@@ -5952,6 +6087,16 @@
       "feedUrl": "https://note.com/hashtag/Houdini/rss",
       "siteUrl": "https://note.com/hashtag/Houdini",
       "articles": [
+        {
+          "id": "https://note.com/ohayo_modeler/n/n9199237c52e6",
+          "author": null,
+          "description": "今年は怒涛のAIラッシュでしたね。\n分野を問わず、AIの話題が尽きない一年でした。\n私の中でも、今後の人生観や生き方を考えさせられる一年でした。\n続きをみる",
+          "link": "https://note.com/ohayo_modeler/n/n9199237c52e6",
+          "publishedOn": "2026-12-30T03:34:47.000Z",
+          "wordCount": 590,
+          "title": "2026を振り返って",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/358290488/rectangle_large_type_2_e49fd6f0af00d6826a54c9ff5d0de557.png?width=800"
+        },
         {
           "id": "https://note.com/alive_bobcat1617/n/n0eea5cc480d8",
           "author": null,
@@ -8225,6 +8370,16 @@
       "feedUrl": "https://matsuda-titan.github.io/ArtResourceAIDiff/feed.xml",
       "siteUrl": "https://matsuda-titan.github.io/ArtResourceAIDiff/",
       "articles": [
+        {
+          "id": "20261229T212146682714Z",
+          "author": null,
+          "description": "動画: MAGI-2.5 ／ 読み上げ: NeuTTS Mini 1 ／ 音楽・効果音: HappyShrimp 2.0",
+          "link": "https://matsuda-titan.github.io/ArtResourceAIDiff/?u=20261229T212146682714Z",
+          "publishedOn": "2026-12-29T21:21:46.000Z",
+          "wordCount": 600,
+          "title": "3件の更新",
+          "imageUrl": null
+        },
         {
           "id": "20261229T013515309267Z",
           "author": null,

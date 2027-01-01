@@ -2,10 +2,185 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2027-01-01T04:35:35.702Z</updated>
+    <updated>2027-01-01T16:12:39.125Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ClaudeCodeとBlenderを活用した3D動画生成]]></title>
+        <id>https://zenn.dev/cvl/articles/claude-code-blender-3d-video</id>
+        <link href="https://zenn.dev/cvl/articles/claude-code-blender-3d-video"/>
+        <updated>2027-01-01T15:16:26.000Z</updated>
+        <summary type="html"><![CDATA[Claude Code に Python のコードを書いてもらい、Blender で 3D のショート動画を作りました。高さ 5mm のドミノを 1.5 倍ずつ大きくしていき、30 枚目で 639m になるドミノ倒しです。 できた動画（GIF 用に小さくして、コマ数と色を減らしています） 動画生成 AI は使っていません。ドミノの動きは物理の計算で、猫・家・街の形も、光も、カメラの動きも、すべてコードで書いてあります。Blender は画面を開かず、コマンドから動かしています。 この記事で書くことは次の 6 つです。 全体の流れ そのまま動かせる最小の例（2 つのスクリプトで約 110 ...]]></summary>
+        <author>
+            <name>cvl</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[photoshop28.0.1で生成塗りつぶしや生成拡張などの生成AI機能をまとめてオフにする機能が追加されました！]]></title>
+        <id>https://modelinghappy.com/?p=73786</id>
+        <link href="https://modelinghappy.com/archives/73786"/>
+        <updated>2027-01-01T12:46:42.000Z</updated>
+        <summary type="html"><![CDATA[Adobe Photoshop 生成 AI 機能のオン／オフを切り替える 2026年12月22日に追加されたphotoshop28.0.1で、Photoshopで生成塗りつぶしや生成拡張などを使用したくない場合に、環境設
+The post photoshop28.0.1で生成塗りつぶしや生成拡張などの生成AI機能をまとめてオフにする機能が追加されました！ first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RT-Splatting | 車の窓ガラスの映り込みと透過を鮮明に再現！反射・透明度・色まで編集出来る3D Gaussian Splatting技術！]]></title>
+        <id>https://3dnchu.com/?p=1073614</id>
+        <link href="https://3dnchu.com/archives/rt-splatting/"/>
+        <updated>2027-01-01T12:06:58.000Z</updated>
+        <summary type="html"><![CDATA[北京大学のJi Shi氏らによる、車の窓ガラスなどの反射と透過を個別に再現・編集出来る3D Gaussian Splatting技術「RT-Splatting」のコードとデータセットが公開されています！ CVPR 2026 Highlight論文です。]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DreamLite2 | スマホ上で1024px画像を約2秒で生成！画像編集や複数画像の合成にも対応する軽量AIモデル！コードとモデルが公開]]></title>
+        <id>https://3dnchu.com/?p=1073790</id>
+        <link href="https://3dnchu.com/archives/dreamlite2/"/>
+        <updated>2027-01-01T12:06:01.000Z</updated>
+        <summary type="html"><![CDATA[ByteDance、南京大学、ユニバーシティ・カレッジ・ロンドンの研究チームが、スマートフォンなどの端末上で高速に画像生成・編集が可能な軽量AIモデル「DreamLite2」の推論コードと学習済みモデルを公開しました。]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Crayon Humans v0.1.0 | ブラウザで3D人体キャラを作成＆衣装制作・スカルプト・2000以上のアニメーションに対応！無料＆オープンソース]]></title>
+        <id>https://3dnchu.com/?p=1073804</id>
+        <link href="https://3dnchu.com/archives/crayon-humans/"/>
+        <updated>2027-01-01T11:50:38.000Z</updated>
+        <summary type="html"><![CDATA[2027年1月1日、Tushar氏（ @TusharXo ）らCrayonが、ブラウザベースの3Dキャラクター作成・アニメーション編集ツール「Crayon Humans v0.1.0」をオープンソースで公開しました。]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NVIDIA SimReady Assets | 食品や日用品から産業機器まで3,285点の3Dモデルが無料配布中！物理シミュレーション向けのUSD形式で商用利用可能！]]></title>
+        <id>https://3dnchu.com/?p=1073805</id>
+        <link href="https://3dnchu.com/archives/nvidia-simready-assets/"/>
+        <updated>2027-01-01T11:49:13.000Z</updated>
+        <summary type="html"><![CDATA[NVIDIAがHugging Faceで提供している3Dアセットライブラリ「NVIDIA SimReady Assets」。食品や家具、工業設備など3,285点の3DアセットをUSD形式で配布しています。CC BY 4.0ライセンスで、クレジット表記などの条件を満たせば商用利用も可能です。]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CoSplat | 少数の写真から細部まで整った3Dメッシュを高速再構築する2D Gaussian Splatting技術！コードと学習済みモデルが公開]]></title>
+        <id>https://3dnchu.com/?p=1073797</id>
+        <link href="https://3dnchu.com/archives/cosplat/"/>
+        <updated>2027-01-01T11:38:46.000Z</updated>
+        <summary type="html"><![CDATA[Fance Wei氏ら西北工業大学・長安大学・華中科技大学の研究チームが、少数の複数視点画像から高速かつ高精度に3D表面を再構築する研究技術「CoSplat」を公開しました。]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MatDuet | 画像やテキストから編集可能なBlenderのプロシージャルマテリアルをAIエージェントで生成！ICLR 2027 採択技術！]]></title>
+        <id>https://3dnchu.com/?p=1073811</id>
+        <link href="https://3dnchu.com/archives/matduet/"/>
+        <updated>2027-01-01T11:20:33.000Z</updated>
+        <summary type="html"><![CDATA[Stanford UniversityのChong Zeng氏（ @iam_NCJ ）らが、画像やテキストをもとにBlenderで編集可能なプロシージャルマテリアルを生成する「MatDuet」のコードを公開しました！ICLR 2027 採択技術です。]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[環境を作ってAI連携ワークフローを構築してみた：Muse × Claude × ユーザーの分担とGit/MR運用]]></title>
+        <id>https://qiita.com/nemu_taro/items/498df8eac9b9cddf0c61</id>
+        <link href="https://qiita.com/nemu_taro/items/498df8eac9b9cddf0c61"/>
+        <updated>2027-01-01T10:05:51.000Z</updated>
+        <summary type="html"><![CDATA[はじめに
+前回の記事で、個人用AIエージェントの Muse から自宅PCへ最小権限で接続し、スマホから指示してGPUレンダリングやビルドをさせる環境を作った話を書きました。
+今回は、その環境の上で、Muse・Claude・ユーザーの3者で連携するワークフローを構築し、実際...]]></summary>
+        <author>
+            <name>Shaderタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[claymation – ブラウザで描いた落書きが立体的な粘土になって動き出す！好きな文字を入れてコマ撮り風の動画を作成出来る無料サイト！]]></title>
+        <id>https://modelinghappy.com/?p=73775</id>
+        <link href="https://modelinghappy.com/archives/73775"/>
+        <updated>2027-01-01T08:47:50.000Z</updated>
+        <summary type="html"><![CDATA[claymation ブラウザ上でマウスや指を使って絵を描くと、描いた形がぷっくりと膨らんで粘土のキャラクターになり、コマ撮り風のアニメーションを作成出来る無料サイト「claymation」が公開されています。 難しい操
+The post claymation – ブラウザで描いた落書きが立体的な粘土になって動き出す！好きな文字を入れてコマ撮り風の動画を作成出来る無料サイト！ first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Omniscient Virtual Camera | iPhoneやiPadを動かしてBlenderのカメラをリアルタイム操作＆モーションを記録できる新機能！]]></title>
+        <id>https://3dnchu.com/?p=1073038</id>
+        <link href="https://3dnchu.com/archives/omniscient-virtual-camera/"/>
+        <updated>2027-01-01T08:22:20.000Z</updated>
+        <summary type="html"><![CDATA[Stellaxis OÜによるiOS向け3Dカメラトラッキング＆LiDARスキャンアプリ「Omniscient」に、Blenderのカメラをリアルタイムに操作・記録できるVirtual Camera機能が登場しています！]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Texel Decal Packer | 大量のデカールをまとめてアトラス化し描画負荷やVRAM使用量を削減できるUE5向けプラグイン！]]></title>
+        <id>https://3dnchu.com/?p=1073054</id>
+        <link href="https://3dnchu.com/archives/texel-decal-packer/"/>
+        <updated>2027-01-01T08:16:53.000Z</updated>
+        <summary type="html"><![CDATA[Gatyh InteractiveによるUnreal Engine向けデカール最適化ツール「Texel Decal Packer」がFabで公開されています！]]></summary>
+        <author>
+            <name>Ymt3D -3dnchu-</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】The Destruction Library – レンガの壁や窓ガラスが砕ける瞬間をBlenderに！317点の破壊表現を収録]]></title>
+        <id>https://cgbox.jp/?p=66434</id>
+        <link href="https://cgbox.jp/2027/01/01/news-addon-the-destruction-library/"/>
+        <updated>2027-01-01T07:51:14.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回は、壁が崩れたり、窓ガラスが砕けたりする表現をシーンに追加できるBlenderアドオン「The Destruction Library」を紹介します。 The Destruction Library T […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】FabricPlay – 布をつかんで破く、インクをこぼす、燃やす！マウス操作をBlenderでアニメーションに]]></title>
+        <id>https://cgbox.jp/?p=66436</id>
+        <link href="https://cgbox.jp/2027/01/01/news-addon-fabricplay/"/>
+        <updated>2027-01-01T07:49:30.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回は、布を引っ張って破いたり、インクを染み込ませたりする様子をマウス操作で作れるBlenderアドオン「FabricPlay」を紹介します。 FabricPlay FabricPlayは、Blenderの […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【CGニュース】Griffith – 日本のアニメ制作に特化した無料のWeb絵コンテ制作ツール！]]></title>
+        <id>https://cgbox.jp/?p=66241</id>
+        <link href="https://cgbox.jp/2027/01/01/cgnews-griffith/"/>
+        <updated>2027-01-01T07:43:34.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回はCG制作ツールの「Griffith」を紹介します。 こちらのリンクがツールの公式ページになります。 Griffith 「Griffith」は、日本のアニメ制作に合わせたWebブラウザ上で動作する絵コン […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】AutoFaces – 顔写真1枚から表情リグ付きの3Dモデルを作成！髪型や輪郭もBlenderで調整]]></title>
+        <id>https://cgbox.jp/?p=66431</id>
+        <link href="https://cgbox.jp/2027/01/01/news-addon-autofaces/"/>
+        <updated>2027-01-01T07:41:28.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回は、1枚の顔写真をもとに、表情を動かせる頭部モデルを作れるBlenderアドオン「AutoFaces」を紹介します。 AutoFaces AutoFacesは、正面から撮ったポートレートをもとに、顔の形 […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Oshibana 2D – VRMをドラッグ＆ドロップするだけでパーツ分けから動き付けまで自動でLive2Dモデルを作成出来る無料ツール！]]></title>
+        <id>https://modelinghappy.com/?p=73766</id>
+        <link href="https://modelinghappy.com/archives/73766"/>
+        <updated>2027-01-01T06:32:23.000Z</updated>
+        <summary type="html"><![CDATA[Oshibana 2D studioyebisuさんが、VRoid Studioなどから書き出したVRMファイルをドラッグ＆ドロップするだけで、パーツ分けから動き付けまで自動で行い、配信用のLive2Dモデルを作成出来る
+The post Oshibana 2D – VRMをドラッグ＆ドロップするだけでパーツ分けから動き付けまで自動でLive2Dモデルを作成出来る無料ツール！ first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[2件の更新]]></title>
         <id>20270101T041544749828Z</id>
@@ -7310,162 +7485,6 @@ The post LPlayer – EXRのレイヤーやAOV、動画・3Dモデルをまとめ
         <summary type="html"><![CDATA[2026年12月2日（現地時間）- CLO Virtual Fashionは、3D衣装デザインソフト「CLO」の最新バージョン「CLO 2026.2」をリリースしました。 主な新機能 今回のバージョンには60の強化が盛り […]]]></summary>
         <author>
             <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【アドオン紹介】cvELD Cloth Pull Brush – 衣服をブラシで引っ張りながら自然なシワやたるみを作成できるアドオン！]]></title>
-        <id>https://cgbox.jp/?p=66062</id>
-        <link href="https://cgbox.jp/2026/12/03/news-addon-cveld-cloth-pull-brush/"/>
-        <updated>2026-12-03T03:41:16.000Z</updated>
-        <summary type="html"><![CDATA[こんばんは！ 今回はアドオンの「cvELD Cloth Pull Brush」を紹介します。 こちらのリンクがアドオンの商品ページになります。 cvELD Cloth Pull Brush 「cvELD Cloth Pu […]]]></summary>
-        <author>
-            <name>kasahara</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[シェーダーバリアント入門 第 4 回｜初めて描くときのカクつきを、ウォームアップで起動時に移す（Unity 6.3 LTS）]]></title>
-        <id>https://qiita.com/ensapia_tm/items/9a2a4fbe8925a1f905bf</id>
-        <link href="https://qiita.com/ensapia_tm/items/9a2a4fbe8925a1f905bf"/>
-        <updated>2026-12-03T02:05:06.000Z</updated>
-        <summary type="html"><![CDATA[全 4 回の 4 回目。仕組みと本数の数え方は第 1 回、宣言の選び方と書き方は第 2 回、ビルドでの減らし方は第 3 回に書いた。
-環境は Unity 6000.3.13f1、macOS（Metal）、Built-in の新規プロジェクト。本文の数字は、断りがない限り、...]]></summary>
-        <author>
-            <name>Shaderタグが付けられた新着記事 - Qiita</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[シェーダーバリアント入門 第 3 回｜ビルドで減らす、減らしすぎてピンクになったら（Unity 6.3 LTS）]]></title>
-        <id>https://qiita.com/ensapia_tm/items/0b74afde40feeee66c6b</id>
-        <link href="https://qiita.com/ensapia_tm/items/0b74afde40feeee66c6b"/>
-        <updated>2026-12-03T02:04:46.000Z</updated>
-        <summary type="html"><![CDATA[全 4 回の 3 回目。仕組みと本数の数え方は第 1 回、宣言の選び方と書き方は第 2 回に書いた。初めて描くときのカクつきは第 4 回で扱う。
-環境は Unity 6000.3.13f1、macOS（Metal）。Built-in の新規プロジェクトと、URP 17.3...]]></summary>
-        <author>
-            <name>Shaderタグが付けられた新着記事 - Qiita</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[シェーダーバリアント入門 第 2 回｜宣言の選び方と、増やさない書き方（Unity 6.3 LTS）]]></title>
-        <id>https://qiita.com/ensapia_tm/items/0a0ccbe557aa4119a85d</id>
-        <link href="https://qiita.com/ensapia_tm/items/0a0ccbe557aa4119a85d"/>
-        <updated>2026-12-03T02:04:23.000Z</updated>
-        <summary type="html"><![CDATA[全 4 回の 2 回目。仕組みと本数の数え方は第 1 回に書いた。ビルドでの減らし方は第 3 回、初めて描くときのカクつきは第 4 回で扱う。
-対象は Unity 6.3 LTS（6000.3）。仕様の説明は公式マニュアルに基づき、該当ページへリンクした。本数と、「試した...]]></summary>
-        <author>
-            <name>Shaderタグが付けられた新着記事 - Qiita</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[シェーダーバリアント入門 第 2 回｜宣言の選び方と、増やさない書き方（Unity 6.3 LTS）]]></title>
-        <id>https://qiita.com/ensapia_tm/items/0a0ccbe557aa4119a85d</id>
-        <link href="https://qiita.com/ensapia_tm/items/0a0ccbe557aa4119a85d"/>
-        <updated>2026-12-03T02:04:23.000Z</updated>
-        <summary type="html"><![CDATA[全 4 回の 2 回目。仕組みと本数の数え方は第 1 回に書いた。ビルドでの減らし方は第 3 回、初めて描くときのカクつきは第 4 回で扱う。
-対象は Unity 6.3 LTS（6000.3）。仕様の説明は公式マニュアルに基づき、該当ページへリンクした。本数と、「試した...]]></summary>
-        <author>
-            <name>HLSLタグが付けられた新着記事 - Qiita</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[全国CG講師求人情報まとめ。授業内容、使用ツール、ギャランティを一挙紹介 【2026年12月更新、20校掲載中】 - スペシャルコンテンツ]]></title>
-        <id>https://cgworld.jp/special-feature/recruit-cgteacher-202604.html</id>
-        <link href="https://cgworld.jp/special-feature/recruit-cgteacher-202604.html"/>
-        <updated>2026-12-03T00:12:00.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ink Studio – 絵の具のような混色や漫画制作、最大16人の共同お絵描きができる無料ペイントソフト]]></title>
-        <id>https://modelinghappy.com/?p=72140</id>
-        <link href="https://modelinghappy.com/archives/72140"/>
-        <updated>2026-12-03T00:00:40.000Z</updated>
-        <summary type="html"><![CDATA[Ink Studio 公式サイト Ink Studioは、イラストや漫画を描ける無料のペイントソフトです。油絵の具を重ねたような厚みのあるブラシや、絵の具に近い色の混ざり方が特徴で、友達と同じキャンバスを使って一緒に描く
-The post Ink Studio – 絵の具のような混色や漫画制作、最大16人の共同お絵描きができる無料ペイントソフト first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
-        <author>
-            <name>modelinghappy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[sn_non-planar – Blenderで3Dプリンターのノズルの動きを設計して、波模様や格子模様の花瓶を作れるアドオン]]></title>
-        <id>https://modelinghappy.com/?p=72124</id>
-        <link href="https://modelinghappy.com/archives/72124"/>
-        <updated>2026-12-02T23:53:17.000Z</updated>
-        <summary type="html"><![CDATA[sn_non-planar sn_non-planarは、Blenderで3Dプリンターのノズルの動きを設計し、波模様や格子模様を印刷できるアドオンです。 ノズルを印刷中に上下させることで、積み重ねた樹脂の線そのものを波
-The post sn_non-planar – Blenderで3Dプリンターのノズルの動きを設計して、波模様や格子模様の花瓶を作れるアドオン first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
-        <author>
-            <name>modelinghappy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[限界まで軽いパーティクルエンジンへの挑戦：決定論的パーティクルエンジン「Kunai」の設計]]></title>
-        <id>https://zenn.dev/kiankinakomochi/articles/kunai-deterministic-particle-engine</id>
-        <link href="https://zenn.dev/kiankinakomochi/articles/kunai-deterministic-particle-engine"/>
-        <updated>2026-12-02T23:43:31.000Z</updated>
-        <summary type="html"><![CDATA[図 1. Kunai で再生したエフェクト（左からヒットの火花、焚き火、花火、花びら）。いずれも Unity 標準のパーティクルシステム（Shuriken）で作成し、Kunai 用に変換したもの。 現在、個人で制作しているゲームのために、独自のパーティクルエンジン「Kunai」を開発しました。開発中のゲームでは、アクションの斬撃や背景の環境演出から UI の装飾まで、あらゆる場面でパーティクルを使う予定です。今はまだプロトタイプ段階ですが、開発が進んでエフェクトの種類と同時発生数が増えていけば、いずれパフォーマンスを圧迫することは目に見えています。 エフェクトが大量に増えてから、1 つず...]]></summary>
-        <author>
-            <name>Anju</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[サイバーエージェント、『Unity パフォーマンスチューニング ティップス 2026』を無料公開　モバイルゲーム開発の知見を350ページ超の一冊に - ニュース]]></title>
-        <id>https://cgworld.jp/flashnews/01-202612-CA-UnityTips.html</id>
-        <link href="https://cgworld.jp/flashnews/01-202612-CA-UnityTips.html"/>
-        <updated>2026-12-02T23:17:58.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[KIRI Engine 4.4 で360度動画からガウシアンスプラットを作れるように]]></title>
-        <id>https://cginterest.com/?p=70619</id>
-        <link href="https://cginterest.com/2026/12/03/kiri-engine-4-4/"/>
-        <updated>2026-12-02T23:02:00.000Z</updated>
-        <summary type="html"><![CDATA[2026年11月25日（現地時間）- KIRI Innovationsは、スマートフォンとWebブラウザで使える3Dスキャンアプリ「KIRI Engine」のバージョン4.4をリリースし、Webアプリで360度カメラの動 […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unity Spark のクローズドベータが開始！ブラウザーでAIとゲームを作って公開]]></title>
-        <id>https://cginterest.com/?p=70638</id>
-        <link href="https://cginterest.com/2026/12/03/unity-spark-closed-beta/"/>
-        <updated>2026-12-02T22:13:00.000Z</updated>
-        <summary type="html"><![CDATA[2026年12月2日（現地時間）- Unity Technologiesは、プロンプトとWebのエディターを使ってブラウザー上でゲームを作り、公開できる新サービス「Unity Spark」のクローズドベータを開始しました […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Comparison of subjective methods, with and without explicit reference, for quality assessment of 3D graphics(2019)]]></title>
-        <id>https://qiita.com/matumu20/items/fc4691ab072865953e32</id>
-        <link href="https://qiita.com/matumu20/items/fc4691ab072865953e32"/>
-        <updated>2026-12-02T22:11:53.000Z</updated>
-        <summary type="html"><![CDATA[Comparison of subjective methods, with and without explicit reference, for quality assessment of 3D graphics(Yana Nehmé, 2019)
-
-3行要約
-
-...]]></summary>
-        <author>
-            <name>3DCGタグが付けられた新着記事 - Qiita</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Three.jsで幻想的な夜の風景を描く]]></title>
-        <id>https://qiita.com/fujimiya-dev/items/1bd4cec77458f2c97dbe</id>
-        <link href="https://qiita.com/fujimiya-dev/items/1bd4cec77458f2c97dbe"/>
-        <updated>2026-12-02T22:05:20.000Z</updated>
-        <summary type="html"><![CDATA[© 2026 Fujimiya. All rights reserved.
-当記事は参考資料として公開しています。コードや内容の無断での複製・再利用はご遠慮ください。
-
-はじめに
-ポートフォリオサイトのトップ画面に、Three.jsで夜の風景を描きました。
-
-サイト...]]></summary>
-        <author>
-            <name>GLSLタグが付けられた新着記事 - Qiita</name>
         </author>
     </entry>
 </feed>

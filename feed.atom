@@ -2,10 +2,144 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://matsuda-titan.github.io/art_antenna/index.html</id>
     <title>osmos::feed</title>
-    <updated>2027-01-01T16:12:39.125Z</updated>
+    <updated>2027-01-02T03:59:52.746Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://matsuda-titan.github.io/art_antenna/index.html"/>
     <link rel="self" href="https://matsuda-titan.github.io/art_antenna/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】Easy Photo to 3D – 写真1枚からUV展開済みの3Dモデルを生成！Blenderで四角面の数や質感の解像度も調整]]></title>
+        <id>https://cgbox.jp/?p=66505</id>
+        <link href="https://cgbox.jp/2027/01/02/news-addon-easy-photo-to-3d/"/>
+        <updated>2027-01-02T03:19:53.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回は、写真1枚からテクスチャ付きの3Dモデルを作れるBlenderアドオン「Easy Photo to 3D」を紹介します。 Easy Photo to 3D Easy Photo to 3Dは、写真に写 […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】PlaneSketch – 描いた輪郭をそのまま立体に！窓や通気口を並べて一度に切り抜けるBlenderアドオン]]></title>
+        <id>https://cgbox.jp/?p=66435</id>
+        <link href="https://cgbox.jp/2027/01/02/news-addon-planesketch/"/>
+        <updated>2027-01-02T03:11:17.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回は、平面に描いた輪郭を押し出したり、モデルを好きな形に切り抜いたりできるBlenderアドオン「PlaneSketch」を紹介します。 PlaneSketch PlaneSketchは、モデルの表面や空 […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【アドオン紹介】Measure Master – Blenderで直線距離と曲面に沿った長さを測り分け、寸法入りの画像を出力！]]></title>
+        <id>https://cgbox.jp/?p=66470</id>
+        <link href="https://cgbox.jp/2027/01/02/news-addon-measure-master/"/>
+        <updated>2027-01-02T03:07:23.000Z</updated>
+        <summary type="html"><![CDATA[こんばんは！ 今回は、棚の内寸や、丸みを帯びた部品の縁の長さをモデル上で測れるBlenderアドオン「Measure Master」を紹介します。 Measure Master Measure Masterは、Blend […]]]></summary>
+        <author>
+            <name>kasahara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blender 5.2 LTS で実体六角穴ボルト・Micro-Bevel・パネル溝を BMesh で水密プロシージャル生成する実装]]></title>
+        <id>https://qiita.com/shiroi1229/items/0a850a9571cee1746f96</id>
+        <link href="https://qiita.com/shiroi1229/items/0a850a9571cee1746f96"/>
+        <updated>2027-01-02T03:02:43.000Z</updated>
+        <summary type="html"><![CDATA[ハードサーフェスモデルで一番「それっぽさ」を左右するのは、派手なシルエットよりもエッジの細いハイライト・実体ボルトの落とし影・面取りされたパネル溝です。
+毎回これらを手作業で作ってブーリアンで破綻させるのがつらかったので、自分の Blender 5.2 LTS 制作パイプラ...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MatDuet – １枚の画像や文章からAIがBlenderのシェーダーノードを自動作成！作成済みの242種類のマテリアルも無料ダウンロード可能！]]></title>
+        <id>https://modelinghappy.com/?p=73809</id>
+        <link href="https://modelinghappy.com/archives/73809"/>
+        <updated>2027-01-02T02:57:09.000Z</updated>
+        <summary type="html"><![CDATA[MatDuet スタンフォード大学やカリフォルニア大学サンディエゴ校、NVIDIAの研究チームが、１枚の画像や入力した文章を元に、Blenderで後から模様の大きさや光沢具合などを変更出来るマテリアルを作成する研究、Ma
+The post MatDuet – １枚の画像や文章からAIがBlenderのシェーダーノードを自動作成！作成済みの242種類のマテリアルも無料ダウンロード可能！ first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[three.jsの絵は、同じ場面を48回描いて平均するだけで写真に近づく]]></title>
+        <id>https://qiita.com/NSamurai/items/5f7bf6a1f75c3ad72984</id>
+        <link href="https://qiita.com/NSamurai/items/5f7bf6a1f75c3ad72984"/>
+        <updated>2027-01-02T02:17:44.000Z</updated>
+        <summary type="html"><![CDATA[three.js で作った物は、形も色も合っているのに、どこか作り物に見えます。影のふちが全部同じ硬さで、物と床が接している所が明るく、手前から奥まで全部にピントが合っているからです。
+どれも別々の対策がありますが、まとめて片づく方法がありました。条件を少しずつ変えながら同...]]></summary>
+        <author>
+            <name>CGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[three.jsの絵は、同じ場面を48回描いて平均するだけで写真に近づく]]></title>
+        <id>https://qiita.com/NSamurai/items/5f7bf6a1f75c3ad72984</id>
+        <link href="https://qiita.com/NSamurai/items/5f7bf6a1f75c3ad72984"/>
+        <updated>2027-01-02T02:17:44.000Z</updated>
+        <summary type="html"><![CDATA[three.js で作った物は、形も色も合っているのに、どこか作り物に見えます。影のふちが全部同じ硬さで、物と床が接している所が明るく、手前から奥まで全部にピントが合っているからです。
+どれも別々の対策がありますが、まとめて片づく方法がありました。条件を少しずつ変えながら同...]]></summary>
+        <author>
+            <name>GLSLタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Edge Trims – Blenderで服の袖口やスカートの裾を自動検出して90種類以上のフリルやレース、リボンを追加出来るアドオン！無料体験版あり]]></title>
+        <id>https://modelinghappy.com/?p=73794</id>
+        <link href="https://modelinghappy.com/archives/73794"/>
+        <updated>2027-01-02T01:40:11.000Z</updated>
+        <summary type="html"><![CDATA[BOOTH　Edge Trims Surcenさんが、Blenderで服の襟や袖口、スカートの裾などを自動で検出して、フリルやレース、リボンなどを追加出来るアドオン、Edge Trims 1.0をリリースしました。 追加
+The post Edge Trims – Blenderで服の袖口やスカートの裾を自動検出して90種類以上のフリルやレース、リボンを追加出来るアドオン！無料体験版あり first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
+        <author>
+            <name>modelinghappy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blender 5.2 LTS → Unreal Engine 5.8 の水密マルチ凸包 UCX_* コリジョン自動生成とロスレス一括エクスポート実装]]></title>
+        <id>https://qiita.com/shiroi1229/items/92263896aabfdf3b2c63</id>
+        <link href="https://qiita.com/shiroi1229/items/92263896aabfdf3b2c63"/>
+        <updated>2027-01-02T01:40:06.000Z</updated>
+        <summary type="html"><![CDATA[Blender 5.2 で作った複数パーツ構成のハードサーフェスや建築アセットを Unreal Engine 5.8 へ渡すとき、毎回同じ事故が起きます。
+
+100 部品あるアセットに手動で UCX_* コリジョンを作るだけで半日消える
+元のメッシュをそのまま凸包化すると、...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blender 5.2 LTS でテクセル密度 10.24 px/cm を厳密正規化し、曲率・Cavity AO を頂点カラー（AegisMask）へ自動ベイクする Python/NumPy 実装]]></title>
+        <id>https://qiita.com/shiroi1229/items/53a876911ac6dbf24d54</id>
+        <link href="https://qiita.com/shiroi1229/items/53a876911ac6dbf24d54"/>
+        <updated>2027-01-02T01:34:51.000Z</updated>
+        <summary type="html"><![CDATA[Blender 5.2 LTS × UE 5.8 でハードサーフェスや建築アセットを量産していると、毎回同じところで手が止まります。
+
+パーツごとにテクセル密度がバラついて、近づいた箇所だけテクスチャがボケる
+エッジの摩耗やボルト周辺の汚れ（Cavity AO）を毎回手塗り...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft「TRELLIS.3」は3D生成AIを変えるか？勝率85.6%の技術解剖と本音]]></title>
+        <id>https://qiita.com/bonefi5/items/36ea6fc1ea88e0a181c0</id>
+        <link href="https://qiita.com/bonefi5/items/36ea6fc1ea88e0a181c0"/>
+        <updated>2027-01-01T23:48:55.000Z</updated>
+        <summary type="html"><![CDATA[3D生成AIはこれまで、「ガチャを回して気に入るモデルが出るまで祈る」世界でした。Microsoft Researchが発表した TRELLIS.3 は、3D VAE（変分オートエンコーダー）を撤廃し、AIエージェントと連携して部分編集・高解像度化・パーツ分解を劣化なしで...]]></summary>
+        <author>
+            <name>3DCGタグが付けられた新着記事 - Qiita</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3DCG｜過去作品を見直す②（はじめてのBlender編）]]></title>
+        <id>https://note.com/amanoja_nekko/n/n3875bb75e98d</id>
+        <link href="https://note.com/amanoja_nekko/n/n3875bb75e98d"/>
+        <updated>2027-01-01T22:36:23.000Z</updated>
+        <summary type="html"><![CDATA[2019年にMayaのライセンスが切れて、Blenderに逃亡した頃の時代です。
+モデリングのチュートリアルはBlenderのほうが多かったので、勉強しようと思いました。
+↓Sketchfabで、3Dモデルをぐるぐる回して見られます↓
+続きをみる]]></summary>
+        <author>
+            <name>#substancepainterタグ</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ClaudeCodeとBlenderを活用した3D動画生成]]></title>
         <id>https://zenn.dev/cvl/articles/claude-code-blender-3d-video</id>
@@ -7393,98 +7527,6 @@ The post Garment Studio – Blenderで型紙を描いて服を縫い、キャラ
 続きを読む]]></summary>
         <author>
             <name>Ymt3D -3dnchu-</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【サイコム】「これからも"サイコムイズム"をなくさないでほしい」  MORIEが10年間、サイコムを選び続ける理由｜Boost with Sycom #09 - スペシャルコンテンツ]]></title>
-        <id>https://cgworld.jp/special-feature/202611-sycom-morie.html</id>
-        <link href="https://cgworld.jp/special-feature/202611-sycom-morie.html"/>
-        <updated>2026-12-03T13:50:43.000Z</updated>
-        <summary type="html"><![CDATA[月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[LPlayer – EXRのレイヤーやAOV、動画・3Dモデルをまとめて確認できる商用利用可能な無料ビューア]]></title>
-        <id>https://modelinghappy.com/?p=72159</id>
-        <link href="https://modelinghappy.com/archives/72159"/>
-        <updated>2026-12-03T13:29:11.000Z</updated>
-        <summary type="html"><![CDATA[LPlayer LPlayerは、連番画像や動画、音声、3Dモデルを一つのタイムラインで確認できる、VFX・アニメーション制作向けの無料ビューアです。 複数のレイヤーやAOVが入ったOpenEXRをそのまま開く事が可能で
-The post LPlayer – EXRのレイヤーやAOV、動画・3Dモデルをまとめて確認できる商用利用可能な無料ビューア first appeared on 3DCG最新情報サイト MODELING HAPPY.]]></summary>
-        <author>
-            <name>modelinghappy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[#16【V-Ray】もっと使いこなす！　品質と効率を上げるオススメ6機能 - 連載]]></title>
-        <id>https://cgworld.jp/regular/202612-cgw338-tr16.html</id>
-        <link href="https://cgworld.jp/regular/202612-cgw338-tr16.html"/>
-        <updated>2026-12-03T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[V-Rayには、レンダリング品質を高める機能だけでなく、制作効率やデータ管理を支える機能も多彩に備わっています。それぞれの特性を理解すれば、シーンの規模や用途に応じたワークフローを組み立てられます。  今回は前編に引き続き、株式会社オークの山内裕二さんと共に、日々の制作で何気なく使っている機能のしくみや役割をご紹介します！]]></summary>
-        <author>
-            <name>CGWORLD</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SynthEyes 2027 がリリース！歪みをNukeで再現、AI操作、頭のメッシュ自動作成など]]></title>
-        <id>https://cginterest.com/?p=70731</id>
-        <link href="https://cginterest.com/2026/12/03/syntheyes-2027/"/>
-        <updated>2026-12-03T11:16:28.000Z</updated>
-        <summary type="html"><![CDATA[2026年12月2日（現地時間）- Boris FXは、3Dトラッキング（マッチムーブ）ソフト「SynthEyes」の最新バージョン「SynthEyes 2027」をリリースしました。 SynthEyes 2027 につ […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[簡単でいいので自動VJシステムを作りたかった]]></title>
-        <id>https://zenn.dev/wwwave/articles/a284abfb94f2c9</id>
-        <link href="https://zenn.dev/wwwave/articles/a284abfb94f2c9"/>
-        <updated>2026-12-03T08:48:20.000Z</updated>
-        <summary type="html"><![CDATA[この記事は、社内アドベントカレンダー12/3の記事です。 弊社では退勤後にオフィスのリラクゼーションスペースでDJをする謎の同好会が存在しています。DJだけでも十分楽しい同好会なのですが、せっかくなら映像も欲しいよね、スクリーンもあるし、といった話をよくしていました。ただ、弊社にはDJできる人はいてもVJ（DJに合わせて映像流したりエフェクトかけたりする人）できる人がいません。そこで、とりあえず寂しくない程度の映像を自動で流すシステムを作ることにしました。 寂しくない程度に、と言っても適当に作った映像を流しているだけではYouTubeとかの映像を流しているのと変わりません。せっかくなので...]]></summary>
-        <author>
-            <name>ささみ</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[カプコンRE:2026の講演動画15本が公開、パストレーシングやVFXの裏側を学べる]]></title>
-        <id>https://cginterest.com/?p=70716</id>
-        <link href="https://cginterest.com/2026/12/03/capcom-re2026-talks/"/>
-        <updated>2026-12-03T08:18:09.000Z</updated>
-        <summary type="html"><![CDATA[2026年11月13日・20日 – カプコンは、10月2日に東京で開いた技術カンファレンス「CAPCOM オープンカンファレンス RE:2026」の講演動画15本を、YouTubeの「カプコン技研」チャンネル […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【PR】CGWORLD 2026 CREATIVE CONFERENCE | 全セッションが公開！国内最大級のCGクリエイター向けイベントが2026年12月6日に東京・有明で無料開催！3D人的注目セッションもピックアップ！ #CGWCC2026]]></title>
-        <id>https://3dnchu.com/?p=1070550</id>
-        <link href="https://3dnchu.com/archives/cgwcc2026/"/>
-        <updated>2026-12-03T07:37:32.000Z</updated>
-        <summary type="html"><![CDATA[2026年12月6日（日）に東京・有明にて、国内最大級のCGクリエイター向けイベント「CGWORLD 2026 クリエイティブカンファレンス」が開催されます！全セッションの情報が出揃いましたので、3D人的に気になるセッションもピックアップしてご紹介します！ CGWORLD 2026 クリエイティブカ […]
-続きを読む]]></summary>
-        <author>
-            <name>Ymt3D -3dnchu-</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[サイバーエージェント、Unity 6の最適化本を無料公開！AIコーディング向けのスキルも]]></title>
-        <id>https://cginterest.com/?p=70712</id>
-        <link href="https://cginterest.com/2026/12/03/unity-performance-tuning-tips-2026/"/>
-        <updated>2026-12-03T07:28:30.000Z</updated>
-        <summary type="html"><![CDATA[2026年11月11日 – サイバーエージェントは、Unity 6世代のパフォーマンスチューニングを全21章にまとめた書籍『Unity パフォーマンスチューニング ティップス 2026』を、WebとPDFで無 […]]]></summary>
-        <author>
-            <name>.me</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CLO 2026.2 がリリース！紐の結び目や留め具、リアルなレザー表現、ファスナーアニメーションなど]]></title>
-        <id>https://cginterest.com/?p=70700</id>
-        <link href="https://cginterest.com/2026/12/03/clo-2026-2/"/>
-        <updated>2026-12-03T07:01:24.000Z</updated>
-        <summary type="html"><![CDATA[2026年12月2日（現地時間）- CLO Virtual Fashionは、3D衣装デザインソフト「CLO」の最新バージョン「CLO 2026.2」をリリースしました。 主な新機能 今回のバージョンには60の強化が盛り […]]]></summary>
-        <author>
-            <name>.me</name>
         </author>
     </entry>
 </feed>

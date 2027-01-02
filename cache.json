@@ -815,6 +815,126 @@
       "siteUrl": "https://3dnchu.com",
       "articles": [
         {
+          "id": "https://3dnchu.com/?p=1073954",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Max Liebscher氏（ @maxliebscher ）が開発している、Three.js向けのプロシージャルな空・天候表現ライブラリ「AllWeatherJS」がアップデート！ブラウザ上で雲の中を飛び回れるデモが公開されています！WebGPU・WebGL 2対応でMITライセンスです。",
+          "link": "https://3dnchu.com/archives/allweatherjs/",
+          "publishedOn": "2027-01-02T13:44:01.000Z",
+          "wordCount": 7990,
+          "title": "AllWeatherJS 0.3.0 | ボリューム雲の中を自由飛行！雨・雪・嵐・雷などリアルタイムの天候表現を実装出来るThree.js向け無料＆オープンソースライブラリ！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/allweatherjs-news-pickup.mp4",
+            "length": "3459984",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/allweatherjs-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1073928",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Davi Soares氏らによる、1本の映像から3Dカメラの動き、物体や人体のトラッキングデータを生成出来る無料＆オープンソースツール「MOV.3D 0.5.0」が公開されています！Apple Silicon Mac向けのフル機能に加え、独自のトラッカーを搭載したWindows版も開発されています。",
+          "link": "https://3dnchu.com/archives/mov-3d/",
+          "publishedOn": "2027-01-02T12:10:23.000Z",
+          "wordCount": 7720,
+          "title": "MOV.3D 0.5.0 | 1本の映像からカメラ・物体・人体のトラッキングや4D Gaussian Splattingを生成！無料＆オープンソースの映像解析ツール！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/mov-3d-news-pickup.mp4",
+            "length": "2790463",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/mov-3d-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1073918",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Ekrem Edali氏（eedali）が開発する、3Dモデリングからアニメーション・レンダリング・動画編集までをカバーするRust製の統合型3D＆2D制作ソフト「Rust3D」のバージョン0.4.1が公開されました！MCPを介してAIエージェントからも操作可能です。",
+          "link": "https://3dnchu.com/archives/rust3d/",
+          "publishedOn": "2027-01-02T12:02:31.000Z",
+          "wordCount": 7879,
+          "title": "Rust3D 0.4.1 | モデリング・スカルプトから動画編集まで統合！AIエージェントとのMCP連携にも対応するRust製の無料＆オープンソース3Dソフト！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/rust3d-news-pickup.mp4",
+            "length": "898625",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/rust3d-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1073915",
+          "author": "Ymt3D -3dnchu-",
+          "description": "ブリストル大学、アストン大学、XYZ Embodied AI、香港科技大学（広州）のGuoxi Huang氏らによる、動的シーンの再構築・描画技術「Flash4DGS」のコードと16シーンの学習済みデータが公開されています！ICLR 2027採択技術です。",
+          "link": "https://3dnchu.com/archives/flash4dgs/",
+          "publishedOn": "2027-01-02T12:02:09.000Z",
+          "wordCount": 7750,
+          "title": "Flash4DGS | 複数視点の映像から動く4D Gaussian Splattingを構築！高速描画とデータの軽量化を両立するオープンソース技術！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/flash4dgs-news-pickup.mp4",
+            "length": "3486356",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/flash4dgs-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1073910",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Huawei、上海交通大学、華中科技大学の研究チームによる、入力画像の細かな文字や模様を保ちながらPBRテクスチャ付き3Dモデルを生成する研究技術「SUPRA-Tex」のコードと学習済みモデルが公開されています！ICLR 2027採択技術です。",
+          "link": "https://3dnchu.com/archives/supra-tex/",
+          "publishedOn": "2027-01-02T12:01:23.000Z",
+          "wordCount": 7770,
+          "title": "SUPRA-Tex | 1枚の画像から文字や模様も忠実に再現したPBRテクスチャ付き3Dモデルを生成！既存メッシュのテクスチャ生成にも対応！コードとモデルが公開！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/supra-tex-eyecatch.webp",
+            "length": "305456",
+            "type": "image/jpg"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/supra-tex-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1073872",
+          "author": "Ymt3D -3dnchu-",
+          "description": "Microsoft Research（ @MSFTResearch ）と清華大学・中国科学技術大学の研究チームが、3Dモデルの新規生成から部分編集やディテール追加までを単一モデルで行う研究技術「TRELLIS.3」を発表！形状生成用の推論コードが公開されました。",
+          "link": "https://3dnchu.com/archives/trellis-3/",
+          "publishedOn": "2027-01-02T11:52:48.000Z",
+          "wordCount": 7779,
+          "title": "TRELLIS.3 | 指定した部分だけの再生成やパーツ分割・大規模シーンの拡張も可能なMicrosoftの3D生成AI！推論コード公開！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/trellis-3-news-pickup.mp4",
+            "length": "4171554",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/trellis-3-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1073902",
+          "author": "Ymt3D -3dnchu-",
+          "description": "KAIST（韓国科学技術院）とNAVER LABSのYoungju Na氏らによる、ガラス面・透過する光・反射する光を個別に扱い、透明な物体を含む3Dシーンを再構築する研究技術「GLINT」のコードが公開されています！CVPR 2026 Oral発表・Best Paper Award候補の研究です。",
+          "link": "https://3dnchu.com/archives/glint/",
+          "publishedOn": "2027-01-02T11:51:54.000Z",
+          "wordCount": 7715,
+          "title": "GLINT | ガラス越しの物体や映り込みを分離して3Dシーンを高精度に再構築するGaussian Splatting技術！オープンソース",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/glint-news-pickup.mp4",
+            "length": "3044601",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/glint-eyecatch.webp"
+        },
+        {
+          "id": "https://3dnchu.com/?p=1073905",
+          "author": "Ymt3D -3dnchu-",
+          "description": "フリードリヒ・2チェ氏（ @slot_asuna_ai ）が、ブラウザ上で3Dキャラクターの髪をカット・スタイリング出来る理美容体験シミュレーター「CutGPT — powered by Hairium」を公開しました！",
+          "link": "https://3dnchu.com/archives/cutgpt/",
+          "publishedOn": "2027-01-02T11:50:08.000Z",
+          "wordCount": 7715,
+          "title": "CutGPT | ブラウザで3Dキャラクターの髪をカット＆スタイリング！理美容体験シミュレーターが公開！",
+          "enclosure": {
+            "url": "https://3dnchu.com/wp-content/uploads/cutgpt-news-pickup.mp4",
+            "length": "1977720",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://3dnchu.com/wp-content/uploads/cutgpt-eyecatch.webp"
+        },
+        {
           "id": "https://3dnchu.com/?p=1073614",
           "author": "Ymt3D -3dnchu-",
           "description": "北京大学のJi Shi氏らによる、車の窓ガラスなどの反射と透過を個別に再現・編集出来る3D Gaussian Splatting技術「RT-Splatting」のコードとデータセットが公開されています！ CVPR 2026 Highlight論文です。",
@@ -2253,66 +2373,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "https://3dnchu.com/wp-content/uploads/JFlow-v1.0.webp"
-        },
-        {
-          "id": "https://3dnchu.com/?p=1070684",
-          "author": "Ymt3D -3dnchu-",
-          "description": "Michael Kinsey氏（ @MichaelKinsey3D ）が、スクリーンスペースでリアルタイムディスプレイスメントとコンタクトシャドウを実現するUnreal Engine 5向けプラグイン「MK SSDM Plus 1.0（MK SSDM+）」をリリースしました！ MK SSDM Plu […]\n続きを読む",
-          "link": "https://3dnchu.com/archives/mk-ssdm-plus-1-0/",
-          "publishedOn": "2026-12-04T00:53:41.000Z",
-          "wordCount": 7830,
-          "title": "MK SSDM Plus 1.0 | Nanite＆テッセレーション不要！ポリゴン数を増やさずリアルなシルエットの凹凸とコンタクトシャドウを表現できるUnreal Engine 5プラグイン！",
-          "enclosure": {
-            "url": "https://3dnchu.com/wp-content/uploads/mk-ssdm-plus-1-0.webp",
-            "length": "1706360",
-            "type": "image/jpg"
-          },
-          "imageUrl": "https://3dnchu.com/wp-content/uploads/mk-ssdm-plus-1-0.webp"
-        },
-        {
-          "id": "https://3dnchu.com/?p=1070653",
-          "author": "Ymt3D -3dnchu-",
-          "description": "2026年11月24日、インペリアル・カレッジ・ロンドンのEmirhan Bilgiç氏、Rıza Alp Güler氏による、1枚の人物画像から3D衣服モデルを高速生成する技術「TERZI（Three-dimensional Garment Generation and Retargeting v […]\n続きを読む",
-          "link": "https://3dnchu.com/archives/terzi/",
-          "publishedOn": "2026-12-03T18:39:27.000Z",
-          "wordCount": 7727,
-          "title": "TERZI | 1枚の人物画像から衣服を独立した3Dメッシュとして高速生成！異なる体型やポーズへのリターゲティングにも対応する技術！",
-          "enclosure": {
-            "url": "https://3dnchu.com/wp-content/uploads/TERZI-.webp",
-            "length": "1591492",
-            "type": "image/jpg"
-          },
-          "imageUrl": "https://3dnchu.com/wp-content/uploads/TERZI-.webp"
-        },
-        {
-          "id": "https://3dnchu.com/?p=1070619",
-          "author": "Ymt3D -3dnchu-",
-          "description": "VFXスーパーバイザーのTheodor Flo-Groeneboom氏（Stx VFX）が、様々な物理シミュレーションを組み合わせてエフェクトを制作できるBlenderアドオン「Flo-Dynamics 1.0」をSuperhiveでリリースしました！ Flo-Dynamics 1.0 Flo-Dy […]\n続きを読む",
-          "link": "https://3dnchu.com/archives/flo-dynamics-1-0/",
-          "publishedOn": "2026-12-03T17:00:55.000Z",
-          "wordCount": 7675,
-          "title": "Flo-Dynamics 1.0 | 水・炎・煙・砂・布・破壊などを組み合わせてGPU物理シミュレーションが可能なノードベースのBlenderアドオン！無料デモ版も公開！",
-          "enclosure": {
-            "url": "https://3dnchu.com/wp-content/uploads/flo-dynamics-1-0-1.webp",
-            "length": "1456730",
-            "type": "image/jpg"
-          },
-          "imageUrl": "https://3dnchu.com/wp-content/uploads/flo-dynamics-1-0-1.webp"
-        },
-        {
-          "id": "https://3dnchu.com/?p=1070337",
-          "author": "Ymt3D -3dnchu-",
-          "description": "ノルウェー科学技術大学のDinh Minh Nguyen氏と、Carl Zeiss AGのMalte Avenhaus氏、Thomas Lindemeier氏が、複数視点の画像から物体の形状と材質を推定する研究手法「GS-2M」を発表しました。ソースコードは2025年9月に初公開され、論文はEuro […]\n続きを読む",
-          "link": "https://3dnchu.com/archives/gs-2m/",
-          "publishedOn": "2026-12-03T16:54:30.000Z",
-          "wordCount": 7861,
-          "title": "GS-2M | 光沢のある物体を複数視点の画像から3Dメッシュに復元！形状と材質を同時に推定する3DGS研究",
-          "enclosure": {
-            "url": "https://3dnchu.com/wp-content/uploads/GS-2M.png",
-            "length": "69775",
-            "type": "image/jpg"
-          },
-          "imageUrl": "https://3dnchu.com/wp-content/uploads/GS-2M.png"
         }
       ]
     },
@@ -3030,26 +3090,6 @@
           "wordCount": null,
           "title": "『遷移圏見聞録』の異界を自分の足で歩く~3DCGと360°映像を融合したXR体験『Mobilis Frontier ー追憶の忘都ー』の開発手法~ - ニュース",
           "imageUrl": null
-        },
-        {
-          "id": "https://cgworld.jp/article/202612-digicon6.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/article/202612-digicon6.html",
-          "publishedOn": "2026-12-04T00:46:00.000Z",
-          "wordCount": 868,
-          "title": "アジア14の国・地域から全642作品がエントリー。日本のクリエイターが活躍した第28回「DigiCon6 ASIA Awards」授賞式 - 特集",
-          "imageUrl": "https://cgworld.jp/article/assets_c/2026/12/1d744a99e50ffb909250cb0ee3df1d82bbf40978-thumb-1000x507-91843.jpg"
-        },
-        {
-          "id": "https://cgworld.jp/flashnews/01-202612-Aqueduct.html",
-          "author": null,
-          "description": "月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関する国内外さまざまな話題をお届けします。",
-          "link": "https://cgworld.jp/flashnews/01-202612-Aqueduct.html",
-          "publishedOn": "2026-12-03T23:30:20.000Z",
-          "wordCount": 748,
-          "title": "「Aqueduct」日本語版公開　AIエージェント連携にも対応するブラウザベースのプロシージャルマテリアル制作ツール - ニュース",
-          "imageUrl": "https://cgworld.jp/flashnews/assets_c/2026/12/Aqueduct-01-thumb-1675x942-91831.jpg"
         }
       ]
     },
@@ -4493,6 +4533,21 @@
       "siteUrl": "https://zenn.dev/topics/3dcg",
       "articles": [
         {
+          "id": "https://zenn.dev/fnamuoo/articles/d0d96b3c78112c",
+          "author": "fnamu",
+          "description": "sample (1倍速) playground 上記のURLにおいて、ツールバーの歯車マークから「EDITOR」のチェックを外せばウィンドウいっぱいに表示できます。歯車マークから「FULLSCREEN」を選べば全画面表示になります。 操作 ドラッグ：見る角度を変える ホイール：近づく・離れる くらげをクリック：驚いて逃げる ソース ローカルで動かす場合、上記ソースに加え、別途 git 内の 136/js を ./js として配置してください。 スカイツリー近くの水族館のくらげのニュースを見て、再現したくなりました。 完成した水槽。すべてプログラムで描いています この記事では、くらげらしく...",
+          "link": "https://zenn.dev/fnamuoo/articles/d0d96b3c78112c",
+          "publishedOn": "2027-01-02T12:00:05.000Z",
+          "wordCount": 770,
+          "title": "Babylon.js：ミズクラゲ",
+          "enclosure": {
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--ChmEYkOg--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Babylon.js%25EF%25BC%259A%25E3%2583%259F%25E3%2582%25BA%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25B2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:fnamu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzlINGwtMEpXNk5URF9ORmMybEZ0VDJuVG4zSU1WX2c0WG5OejVzNXhwbXBhcnB3PXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "length": "0",
+            "type": "false"
+          },
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--ChmEYkOg--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Babylon.js%25EF%25BC%259A%25E3%2583%259F%25E3%2582%25BA%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25B2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:fnamu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzlINGwtMEpXNk5URF9ORmMybEZ0VDJuVG4zSU1WX2c0WG5OejVzNXhwbXBhcnB3PXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
           "id": "https://zenn.dev/cvl/articles/claude-code-blender-3d-video",
           "author": "cvl",
           "description": "Claude Code に Python のコードを書いてもらい、Blender で 3D のショート動画を作りました。高さ 5mm のドミノを 1.5 倍ずつ大きくしていき、30 枚目で 639m になるドミノ倒しです。 できた動画（GIF 用に小さくして、コマ数と色を減らしています） 動画生成 AI は使っていません。ドミノの動きは物理の計算で、猫・家・街の形も、光も、カメラの動きも、すべてコードで書いてあります。Blender は画面を開かず、コマンドから動かしています。 この記事で書くことは次の 6 つです。 全体の流れ そのまま動かせる最小の例（2 つのスクリプトで約 110 ...",
@@ -5285,6 +5340,16 @@
       "siteUrl": "https://qiita.com",
       "articles": [
         {
+          "id": "https://qiita.com/shiroi1229/items/af52b59134f7ca4c0ab1",
+          "author": null,
+          "description": "Blender 5.2 LTS と Unreal Engine 5.8 を行き来しながらハードサーフェスや SF アセットを作っていると、モデリングが終わったあとの**「ルックデブ・メッシュ修復・エクスポート直前の破綻チェック」**で何度も足を止められます。\n私自身、64万...",
+          "link": "https://qiita.com/shiroi1229/items/af52b59134f7ca4c0ab1",
+          "publishedOn": "2027-01-02T10:54:49.000Z",
+          "wordCount": 5501,
+          "title": "Blender 5.2 LTS でテクスチャVRAM 0MBの光学ゴボ照明＋自動メッシュ修復＋OpenPBR/glTF 2.0検証を実装して実測した話（64万三角ポッドでコントラスト+29.5%・修復5.13ms）",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDUzNTIzNCUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc5NTA5MjU1NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9N2MxZjhlMWE3NzE3ZTYyZTg0MWRlZDFkN2NlZmI0N2Q%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D9416d9d6f455f3e5575fd520acbf2767?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QmxlbmRlciUyMDUuMiUyMExUUyUyMCVFMyU4MSVBNyVFMyU4MyU4NiVFMyU4MiVBRiVFMyU4MiVCOSVFMyU4MyU4MSVFMyU4MyVBM1ZSQU0lMjAwTUIlRTMlODElQUUlRTUlODUlODklRTUlQUQlQTYlRTMlODIlQjQlRTMlODMlOUMlRTclODUlQTclRTYlOTglOEUlRUYlQkMlOEIlRTglODclQUElRTUlOEIlOTUlRTMlODMlQTElRTMlODMlODMlRTMlODIlQjclRTMlODMlQTUlRTQlQkYlQUUlRTUlQkUlQTklRUYlQkMlOEJPcGVuUEJSJTJGZ2xURiUyMDIuMCVFNiVBNCU5QyVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWY0NzcwOTFlZThiYjlhYTM5ZTBkY2RjMmU3ZTg2MGMx&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaGlyb2kxMjI5JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NjZkOTE5M2ZkMjdiMmQxZTVlNGQyY2Q3ZWM4NWIzMGM&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=816f20a077bda497e2e9085934360157"
+        },
+        {
           "id": "https://qiita.com/shiroi1229/items/0a850a9571cee1746f96",
           "author": null,
           "description": "ハードサーフェスモデルで一番「それっぽさ」を左右するのは、派手なシルエットよりもエッジの細いハイライト・実体ボルトの落とし影・面取りされたパネル溝です。\n毎回これらを手作業で作ってブーリアンで破綻させるのがつらかったので、自分の Blender 5.2 LTS 制作パイプラ...",
@@ -5663,16 +5728,6 @@
           "wordCount": 1865,
           "title": "Visual Attention in Computer Graphics(2014)  前半",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyOTgxNjYwJTJGOTViNDExMjY5MmU5NDc5M2U2NTY5ODQ5MzdmM2I4ZjliMmE3MDc2YSUyRmxhcmdlLnBuZyUzRjE2Njg2MDM2MDk_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWE1ZTgxNGYzYWQ2OTFjZmM4MWVmYjBlODkwMzg4NjNk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8413ff53550e252f32b1e2767e3ec5f8?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VmlzdWFsJTIwQXR0ZW50aW9uJTIwaW4lMjBDb21wdXRlciUyMEdyYXBoaWNzJTI4MjAxNCUyOSUyMCUyMCVFNSU4OSU4RCVFNSU4RCU4QSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWEyMDY0NWFjOWY3MzE3NjA0Y2JmOTJhYWVjYmMzZjhm&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYXR1bXUyMCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTc0MTM1NTIzNDg4Mzg2ODg1NDRmM2M4MDU1OGMwZTI3&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=1cc85fa6ca118aff3bcceb1db1be0156"
-        },
-        {
-          "id": "https://qiita.com/matumu20/items/782a289f39e0b3b549d4",
-          "author": null,
-          "description": "Selecting texture resolution using a task-specific visibility metric(Daniele Giunchi, 2019)\n\n3行要約\n\n本研究では、ゲームエンジンのレンダリングにおいて、視覚的な品質を維持...",
-          "link": "https://qiita.com/matumu20/items/782a289f39e0b3b549d4",
-          "publishedOn": "2026-12-03T22:11:00.000Z",
-          "wordCount": 932,
-          "title": "Selecting texture resolution using a task-specific visibility metric(2019)",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyOTgxNjYwJTJGOTViNDExMjY5MmU5NDc5M2U2NTY5ODQ5MzdmM2I4ZjliMmE3MDc2YSUyRmxhcmdlLnBuZyUzRjE2Njg2MDM2MDk_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWE1ZTgxNGYzYWQ2OTFjZmM4MWVmYjBlODkwMzg4NjNk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8413ff53550e252f32b1e2767e3ec5f8?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9U2VsZWN0aW5nJTIwdGV4dHVyZSUyMHJlc29sdXRpb24lMjB1c2luZyUyMGElMjB0YXNrLXNwZWNpZmljJTIwdmlzaWJpbGl0eSUyMG1ldHJpYyUyODIwMTklMjklMjAmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0yNzg5NjA2NTVjOTE1MzM1ZDE4OWU5ZDc4NTNhZTEyOQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYXR1bXUyMCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTc0MTM1NTIzNDg4Mzg2ODg1NDRmM2M4MDU1OGMwZTI3&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f43daa7b487ee0de1e903c56fdfbfde8"
         }
       ]
     },
@@ -5699,6 +5754,26 @@
       "feedUrl": "https://qiita.com/tags/shader/feed",
       "siteUrl": "https://qiita.com",
       "articles": [
+        {
+          "id": "https://qiita.com/_SG_/items/0243dd3f8e845048530e",
+          "author": null,
+          "description": "はじめに\n最近、グラフィックスに興味が出てきたので、いろいろと触っています。\n今回はノーマルマップを自前で実装してみました。メッシュの形を変えずに、テクスチャと光の計算で凹凸を表現できるのが面白く、実装した内容をまとめてみます。\n当たり前の内容かもしれませんが、何卒よろし...",
+          "link": "https://qiita.com/_SG_/items/0243dd3f8e845048530e",
+          "publishedOn": "2027-01-02T13:04:53.000Z",
+          "wordCount": 1776,
+          "title": "自前でノーマルマップ実装してみた",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MjM3NjY5JTJGMzg4YzUxN2YzNzFjMzQyNzRjM2FjZTkxNGI1NzAyYWQyMDFhYzRmMyUyRmxhcmdlLnBuZyUzRjE3NjEyNjY3NzY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWRjN2E5YTU0MDM5ZDA4NmUxN2JmMTk2MGNhMDRhMzI3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dbbffddc30c13151bb21d2221f5ab27d6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JTg3JUFBJUU1JTg5JThEJUUzJTgxJUE3JUUzJTgzJThFJUUzJTgzJUJDJUUzJTgzJTlFJUUzJTgzJUFCJUUzJTgzJTlFJUUzJTgzJTgzJUUzJTgzJTk3JUU1JUFFJTlGJUU4JUEzJTg1JUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OGJkMWM4NWNkMDQ5M2NiOGMxNWVjMGYxODIxZmI5M2E&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBfU0dfJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9OGQ4NDdjYTlhNzlkYzJlN2U0ODc2MjQwZDcxYWNlNGU&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=9db3280882a2003bcf2a75f4855afafe"
+        },
+        {
+          "id": "https://qiita.com/shiroi1229/items/af52b59134f7ca4c0ab1",
+          "author": null,
+          "description": "Blender 5.2 LTS と Unreal Engine 5.8 を行き来しながらハードサーフェスや SF アセットを作っていると、モデリングが終わったあとの**「ルックデブ・メッシュ修復・エクスポート直前の破綻チェック」**で何度も足を止められます。\n私自身、64万...",
+          "link": "https://qiita.com/shiroi1229/items/af52b59134f7ca4c0ab1",
+          "publishedOn": "2027-01-02T10:54:49.000Z",
+          "wordCount": 5501,
+          "title": "Blender 5.2 LTS でテクスチャVRAM 0MBの光学ゴボ照明＋自動メッシュ修復＋OpenPBR/glTF 2.0検証を実装して実測した話（64万三角ポッドでコントラスト+29.5%・修復5.13ms）",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDUzNTIzNCUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc5NTA5MjU1NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9N2MxZjhlMWE3NzE3ZTYyZTg0MWRlZDFkN2NlZmI0N2Q%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D9416d9d6f455f3e5575fd520acbf2767?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QmxlbmRlciUyMDUuMiUyMExUUyUyMCVFMyU4MSVBNyVFMyU4MyU4NiVFMyU4MiVBRiVFMyU4MiVCOSVFMyU4MyU4MSVFMyU4MyVBM1ZSQU0lMjAwTUIlRTMlODElQUUlRTUlODUlODklRTUlQUQlQTYlRTMlODIlQjQlRTMlODMlOUMlRTclODUlQTclRTYlOTglOEUlRUYlQkMlOEIlRTglODclQUElRTUlOEIlOTUlRTMlODMlQTElRTMlODMlODMlRTMlODIlQjclRTMlODMlQTUlRTQlQkYlQUUlRTUlQkUlQTklRUYlQkMlOEJPcGVuUEJSJTJGZ2xURiUyMDIuMCVFNiVBNCU5QyVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWY0NzcwOTFlZThiYjlhYTM5ZTBkY2RjMmU3ZTg2MGMx&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaGlyb2kxMjI5JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NjZkOTE5M2ZkMjdiMmQxZTVlNGQyY2Q3ZWM4NWIzMGM&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=816f20a077bda497e2e9085934360157"
+        },
         {
           "id": "https://qiita.com/nemu_taro/items/498df8eac9b9cddf0c61",
           "author": null,
@@ -5887,6 +5962,16 @@
       "siteUrl": "https://qiita.com",
       "articles": [
         {
+          "id": "https://qiita.com/_SG_/items/0243dd3f8e845048530e",
+          "author": null,
+          "description": "はじめに\n最近、グラフィックスに興味が出てきたので、いろいろと触っています。\n今回はノーマルマップを自前で実装してみました。メッシュの形を変えずに、テクスチャと光の計算で凹凸を表現できるのが面白く、実装した内容をまとめてみます。\n当たり前の内容かもしれませんが、何卒よろし...",
+          "link": "https://qiita.com/_SG_/items/0243dd3f8e845048530e",
+          "publishedOn": "2027-01-02T13:04:53.000Z",
+          "wordCount": 1776,
+          "title": "自前でノーマルマップ実装してみた",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MjM3NjY5JTJGMzg4YzUxN2YzNzFjMzQyNzRjM2FjZTkxNGI1NzAyYWQyMDFhYzRmMyUyRmxhcmdlLnBuZyUzRjE3NjEyNjY3NzY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWRjN2E5YTU0MDM5ZDA4NmUxN2JmMTk2MGNhMDRhMzI3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dbbffddc30c13151bb21d2221f5ab27d6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JTg3JUFBJUU1JTg5JThEJUUzJTgxJUE3JUUzJTgzJThFJUUzJTgzJUJDJUUzJTgzJTlFJUUzJTgzJUFCJUUzJTgzJTlFJUUzJTgzJTgzJUUzJTgzJTk3JUU1JUFFJTlGJUU4JUEzJTg1JUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OGJkMWM4NWNkMDQ5M2NiOGMxNWVjMGYxODIxZmI5M2E&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBfU0dfJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9OGQ4NDdjYTlhNzlkYzJlN2U0ODc2MjQwZDcxYWNlNGU&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=9db3280882a2003bcf2a75f4855afafe"
+        },
+        {
           "id": "https://qiita.com/itsakeyfut/items/eccae777786b88695a1c",
           "author": null,
           "description": "はじめに\nいきなりですが、ゲーム画面はどうやって描かれているか知っていますか？\nUnity や Unreal Engine を使っていると、画面の 1 ピクセルに色を置く処理を自分で書くことはまずありません。\nこの記事では、C と SDL3 を使って 1 ピクセルずつ自分...",
@@ -5970,6 +6055,16 @@
       "feedUrl": "https://qiita.com/tags/hlsl/feed",
       "siteUrl": "https://qiita.com",
       "articles": [
+        {
+          "id": "https://qiita.com/_SG_/items/0243dd3f8e845048530e",
+          "author": null,
+          "description": "はじめに\n最近、グラフィックスに興味が出てきたので、いろいろと触っています。\n今回はノーマルマップを自前で実装してみました。メッシュの形を変えずに、テクスチャと光の計算で凹凸を表現できるのが面白く、実装した内容をまとめてみます。\n当たり前の内容かもしれませんが、何卒よろし...",
+          "link": "https://qiita.com/_SG_/items/0243dd3f8e845048530e",
+          "publishedOn": "2027-01-02T13:04:53.000Z",
+          "wordCount": 1776,
+          "title": "自前でノーマルマップ実装してみた",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MjM3NjY5JTJGMzg4YzUxN2YzNzFjMzQyNzRjM2FjZTkxNGI1NzAyYWQyMDFhYzRmMyUyRmxhcmdlLnBuZyUzRjE3NjEyNjY3NzY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWRjN2E5YTU0MDM5ZDA4NmUxN2JmMTk2MGNhMDRhMzI3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dbbffddc30c13151bb21d2221f5ab27d6?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JTg3JUFBJUU1JTg5JThEJUUzJTgxJUE3JUUzJTgzJThFJUUzJTgzJUJDJUUzJTgzJTlFJUUzJTgzJUFCJUUzJTgzJTlFJUUzJTgzJTgzJUUzJTgzJTk3JUU1JUFFJTlGJUU4JUEzJTg1JUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OGJkMWM4NWNkMDQ5M2NiOGMxNWVjMGYxODIxZmI5M2E&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBfU0dfJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9OGQ4NDdjYTlhNzlkYzJlN2U0ODc2MjQwZDcxYWNlNGU&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=9db3280882a2003bcf2a75f4855afafe"
+        },
         {
           "id": "https://qiita.com/kei013144/items/aa5a45ee7d36f20dd25a",
           "author": null,
@@ -6226,16 +6321,6 @@
           "wordCount": 3630,
           "title": "全 30 回のシェーダー講座を、TypeScript のデータとテストで組み立てた話",
           "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjEzMDYzMzM1NiUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz00NTNmMGEzOGIwOWVkYzg5MDU0MzIyYjU3NzJjOTYwZg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D23cdfc94970b1c9ea3bde7d164f71cc7?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JTIwJUU1JTg1JUE4JTIwMzAlMjAlRTUlOUIlOUUlRTMlODElQUUlRTMlODIlQjclRTMlODIlQTclRTMlODMlQkMlRTMlODMlODAlRTMlODMlQkMlRTglQUMlOUIlRTUlQkElQTclRTMlODIlOTIlRTMlODAlODFUeXBlU2NyaXB0JTIwJUUzJTgxJUFFJUUzJTgzJTg3JUUzJTgzJUJDJUUzJTgyJUJGJUUzJTgxJUE4JUUzJTgzJTg2JUUzJTgyJUI5JUUzJTgzJTg4JUUzJTgxJUE3JUU3JUI1JTg0JUUzJTgxJUJGJUU3JUFCJThCJUUzJTgxJUE2JUUzJTgxJTlGJUU4JUE5JUIxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MTg1Zjc3MjM3NzczNmIzNDg3MTM3ZGFmOGVkY2EyYWI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB1bno0NyZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTk3ZWY0MGEyZTliMmU3ZTQ2ZDgxOWRlMzRjMzZkYzM3&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=6e0e1642a76872eba302f7934a3b41b4"
-        },
-        {
-          "id": "https://qiita.com/hisaakinagase/items/76f97c3739cf434af29e",
-          "author": null,
-          "description": "この記事は 博報堂テクノロジーズ Advent Calendar 2026 4日目の記事です。\n\nはじめに\n博報堂テクノロジーズの長瀬です。\n普段は広告メディア領域のPdM／PMとデータエンジニアリングの仕事をしている傍ら、プライベートではメディアアート作品制作や...",
-          "link": "https://qiita.com/hisaakinagase/items/76f97c3739cf434af29e",
-          "publishedOn": "2026-12-03T22:09:16.000Z",
-          "wordCount": 2733,
-          "title": "【TouchDesigner】公式MCP「TDMCP」をClaudeで使う：導入から作例まで",
-          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYxNDgzOTglMkZhNTllNDhiZTcwYWY3MzM4MGMwOGZjYTQwMWZmOWI5ZGY2YTFlN2Q2JTJGeF9sYXJnZS5wbmclM0YxNzk0MTQwODY4P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0yODAyZDc4MWI0NDBlYTQyNTMxNzU5ZmJmYTkwY2M0Nw%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY5YThlMGQ5ZDQwNTZkMDhhMDBlYTRjYmYxOGVkNGU4NDVkMzFkM2Y3JTJGb3JpZ2luYWwuanBnJTNGMTY4NzIzNzE3OD9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz00NDU2OTg3YjM1OTU5MDkxZDMyMDY0YzE2NWQzYzI5Yw%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D4769b32e3e9ae768f46860e40e5b89e0?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwVG91Y2hEZXNpZ25lciVFMyU4MCU5MSVFNSU4NSVBQyVFNSVCQyU4Rk1DUCVFMyU4MCU4Q1RETUNQJUUzJTgwJThEJUUzJTgyJTkyQ2xhdWRlJUUzJTgxJUE3JUU0JUJEJUJGJUUzJTgxJTg2JUVGJUJDJTlBJUU1JUIwJThFJUU1JTg1JUE1JUUzJTgxJThCJUUzJTgyJTg5JUU0JUJEJTlDJUU0JUJFJThCJUUzJTgxJUJFJUUzJTgxJUE3JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZDNjZDliYjEwYmU5NzAwYmEzZTgzY2ExMWY1MDk2YzA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBoaXNhYWtpbmFnYXNlJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MWJiMWExODA1NTZiM2JmMzJjMTU0MmU4MDUwMTA3Mjg&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=5qCq5byP5Lya56S-5Y2a5aCx5aCC44OG44Kv44OO44Ot44K444O844K6&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%233A3C3C&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=5fd8b0d61ca08a13ec4541c930ebadaf"
         }
       ]
     },
@@ -8691,21 +8776,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/pillowfort-eyecatch.webp"
-        },
-        {
-          "id": "https://cginterest.com/?p=70851",
-          "author": ".me",
-          "description": "2026年12月1日（現地時間）- Robert McNeel & Associatesは、NURBSを中心とした3Dモデリングソフト「Rhino（Rhinoceros）」の最新バージョン「Rhino 9」を正式 […]",
-          "link": "https://cginterest.com/2026/12/04/rhino-9/",
-          "publishedOn": "2026-12-03T22:52:00.000Z",
-          "wordCount": 569,
-          "title": "Rhino 9 がリリース！AIで操作、Grasshopper 2 同梱、モデルと連動する図面など",
-          "enclosure": {
-            "url": "https://cginterest.com/wp-content/uploads/2026/12/rhino9-shadows-v8.mp4,afterUrl:https://cginterest.com/wp-content/uploads/2026/12/rhino9-shadows-v9.mp4",
-            "length": "0",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://cginterest.com/wp-content/uploads/2026/12/rhino-9-eyecatch.webp"
         }
       ]
     },
